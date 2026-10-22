@@ -664,90 +664,109 @@ export default function Home({ id }: { id: string }) {
         </div>
       </section>
 
-      {/* Interactive CTAs Section */}
-      <section className="py-24 bg-gradient-to-b from-neutral/40 to-neutral border-t border-b border-gray-100 relative overflow-hidden">
-        {/* Subtle background decoration */}
-        <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-80 h-80 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-10 right-10 w-64 h-64 bg-red-600/5 rounded-full blur-3xl pointer-events-none" />
+      {/* Full-Scale Immersive CTA Section (Light Mode) */}
+      <section className="py-28 md:py-36 bg-neutral border-t border-b border-gray-100 relative overflow-hidden">
+        {/* Background ambient lighting */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[150px] pointer-events-none" />
+        <div className="absolute top-10 right-10 w-80 h-80 bg-blue-600/5 rounded-full blur-[120px] pointer-events-none" />
 
-        <div className="max-w-5xl mx-auto px-6 relative z-10">
+        <div className="max-w-7xl mx-auto px-6 relative z-10">
           <motion.div 
             initial={{ opacity: 0.35, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+            transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+            className="text-center max-w-3xl mx-auto mb-16"
           >
-            <div className="bg-white p-6 sm:p-8 lg:p-10 rounded-[20px] sm:rounded-[32px] border border-gray-100 shadow-xl relative">
-              <div className="text-center max-w-xl mx-auto mb-6 sm:mb-8">
-                <h3 className="text-lg sm:text-2xl font-black text-secondary italic tracking-tight mb-2">
-                  ¿Listo para dar el primer paso?
+            <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/15 rounded-full px-5 py-2 w-fit mx-auto">
+              <Sparkles size={14} className="text-primary" />
+              <span className="text-[10px] font-black uppercase tracking-[0.25em]">Proceso de Admisión ICAAS</span>
+            </div>
+            <h2 style={{ fontSize: '48px', lineHeight: '48px' }} className="font-black text-secondary italic tracking-tight mb-6">
+              ¿Listo para dar el <span className="text-primary">primer paso?</span>
+            </h2>
+          </motion.div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            {/* CTA 1: WhatsApp Informes */}
+            <motion.a 
+               href="https://wa.me/529987510172?text=Hola!%20Me%20interesa%20obtener%20informes%20completos%20de%20las%20carreras%20de%20ICAAS%20Aviaci%C3%B3n."
+               target="_blank" 
+               rel="noopener noreferrer"
+               whileHover={{ y: -6, scale: 1.02 }}
+               transition={{ duration: 0.3 }}
+               className="flex flex-col justify-between p-8 rounded-[32px] bg-white border border-gray-100 hover:border-primary/40 transition-all group shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl relative overflow-hidden"
+            >
+              <div className="absolute top-0 right-0 w-32 h-32 bg-emerald-500/5 rounded-full blur-2xl pointer-events-none" />
+              <div>
+                <div className="bg-emerald-50 text-emerald-600 p-4 rounded-2xl w-fit group-hover:bg-[#25D366] group-hover:text-white transition-colors mb-6 shadow-sm">
+                  <MessageCircle className="w-7 h-7" />
+                </div>
+                <span className="text-[10px] font-black uppercase tracking-widest text-primary block mb-2">Canal Directo</span>
+                <h3 className="text-xl font-black tracking-tight text-secondary group-hover:text-primary transition-colors mb-3">
+                  1. Chatea con un Asesor
                 </h3>
-                <p className="text-xs sm:text-sm text-gray-500 leading-relaxed">
-                  Elige el canal de contacto preferido de nuestros aspirantes para iniciar tu inscripción o agendar una cita rápida con nuestro equipo de admisiones.
+                <p className="text-xs sm:text-sm text-gray-500 font-light leading-relaxed mb-6">
+                  Atención personalizada inmediata por WhatsApp. Resuelve dudas sobre costos, planes de pago y becas disponibles hoy mismo.
                 </p>
               </div>
-              
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 sm:gap-4">
-                {/* CTA 1: WhatsApp Informes */}
-                <a 
-                   href="https://wa.me/529987510172?text=Hola!%20Me%20interesa%20obtener%20informes%20completos%20de%20las%20carreras%20de%20ICAAS%20Aviaci%C3%B3n."
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   className="flex flex-col items-start text-left gap-3 p-4 sm:p-5 rounded-xl sm:rounded-2xl hover:bg-neutral/40 transition-all border border-gray-100 hover:border-gray-200 group bg-neutral/20"
-                >
-                  <div className="bg-emerald-100 text-emerald-600 p-2 sm:p-2.5 rounded-lg sm:rounded-xl group-hover:bg-emerald-600 group-hover:text-white transition-colors shrink-0">
-                    <MessageCircle className="w-5 h-5" />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <h4 className="text-xs sm:text-sm font-black tracking-wider text-secondary group-hover:text-primary transition-colors">
-                      1. Chatea con un Asesor
-                    </h4>
-                    <p className="text-[11px] sm:text-xs text-gray-400 mt-1 leading-normal">
-                      Atención directa por WhatsApp. Pregunta sobre planes de pago, horarios y becas disponibles hoy.
-                    </p>
-                  </div>
-                </a>
-
-                {/* CTA 2: Flexibilidad Carreras */}
-                <a 
-                   href="#carreras"
-                   className="flex flex-col items-start text-left gap-3 p-4 sm:p-5 rounded-xl sm:rounded-2xl hover:bg-neutral/40 transition-all border border-gray-100 hover:border-gray-200 group bg-neutral/20"
-                >
-                  <div className="bg-primary/10 text-primary p-2 sm:p-2.5 rounded-lg sm:rounded-xl group-hover:bg-primary group-hover:text-white transition-colors shrink-0">
-                    <GraduationCap className="w-5 h-5" />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <h4 className="text-xs sm:text-sm font-black tracking-wider text-secondary group-hover:text-primary transition-colors">
-                      2. Selecciona tu carrera
-                    </h4>
-                    <p className="text-[11px] sm:text-xs text-gray-400 mt-1 leading-normal">
-                      Explora la carrera de Sobrecargo o de Oficial de Operaciones y descubre tu futuro ideal en el sector aéreo.
-                    </p>
-                  </div>
-                </a>
-
-                {/* CTA 3: Visitas Presenciales */}
-                <a 
-                   href="https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20visita%20para%20conocer%20sus%20instalaciones%20y%20el%20simulador%20en%20Canc%C3%BAn."
-                   target="_blank" 
-                   rel="noopener noreferrer"
-                   className="flex flex-col items-start text-left gap-3 p-4 sm:p-5 rounded-xl sm:rounded-2xl hover:bg-neutral/40 transition-all border border-gray-100 hover:border-gray-200 group bg-neutral/20"
-                >
-                  <div className="bg-indigo-100 text-indigo-600 p-2 sm:p-2.5 rounded-lg sm:rounded-xl group-hover:bg-indigo-600 group-hover:text-white transition-colors shrink-0">
-                    <Plane className="w-5 h-5" />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <h4 className="text-xs sm:text-sm font-black tracking-wider text-secondary group-hover:text-primary transition-colors">
-                      3. Agenda Visita a Nuestras Instalaciones
-                    </h4>
-                    <p className="text-[11px] sm:text-xs text-gray-400 mt-1 leading-normal">
-                      Ven a conocer nuestro simulador de cabina de Airbus A320 y recorre nuestras aulas presenciales en Cancún.
-                    </p>
-                  </div>
-                </a>
+              <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-emerald-600 group-hover:text-emerald-700 pt-4 border-t border-gray-100">
+                Iniciar chat en WhatsApp <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
               </div>
-            </div>
-          </motion.div>
+            </motion.a>
+
+            {/* CTA 2: Flexibilidad Carreras */}
+            <motion.a 
+               href="#carreras"
+               whileHover={{ y: -6, scale: 1.02 }}
+               transition={{ duration: 0.3 }}
+               className="flex flex-col justify-between p-8 rounded-[32px] bg-white border border-gray-100 hover:border-primary/40 transition-all group shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl relative overflow-hidden"
+            >
+              <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-2xl pointer-events-none" />
+              <div>
+                <div className="bg-primary/10 text-primary p-4 rounded-2xl w-fit group-hover:bg-primary group-hover:text-white transition-colors mb-6 shadow-sm">
+                  <GraduationCap className="w-7 h-7" />
+                </div>
+                <span className="text-[10px] font-black uppercase tracking-widest text-primary block mb-2">Oferta Académica</span>
+                <h3 className="text-xl font-black tracking-tight text-secondary group-hover:text-primary transition-colors mb-3">
+                  2. Selecciona tu Carrera
+                </h3>
+                <p className="text-xs sm:text-sm text-gray-500 font-light leading-relaxed mb-6">
+                  Explora nuestros programas oficiales para Sobrecargo de Aviación y Oficial de Operaciones con reconocimiento AFAC.
+                </p>
+              </div>
+              <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-primary group-hover:text-red-600 pt-4 border-t border-gray-100">
+                Ver planes de estudio <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+              </div>
+            </motion.a>
+
+            {/* CTA 3: Visitas Presenciales */}
+            <motion.a 
+               href="https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20visita%20para%20conocer%20sus%20instalaciones%20y%20el%20simulador%20en%20Canc%C3%BAn."
+               target="_blank" 
+               rel="noopener noreferrer"
+               whileHover={{ y: -6, scale: 1.02 }}
+               transition={{ duration: 0.3 }}
+               className="flex flex-col justify-between p-8 rounded-[32px] bg-white border border-gray-100 hover:border-primary/40 transition-all group shadow-[0_10px_30px_-15px_rgba(0,0,0,0.08)] hover:shadow-2xl relative overflow-hidden"
+            >
+              <div className="absolute top-0 right-0 w-32 h-32 bg-indigo-500/5 rounded-full blur-2xl pointer-events-none" />
+              <div>
+                <div className="bg-indigo-50 text-indigo-600 p-4 rounded-2xl w-fit group-hover:bg-indigo-600 group-hover:text-white transition-colors mb-6 shadow-sm">
+                  <Plane className="w-7 h-7" />
+                </div>
+                <span className="text-[10px] font-black uppercase tracking-widest text-primary block mb-2">Sede Cancún</span>
+                <h3 className="text-xl font-black tracking-tight text-secondary group-hover:text-primary transition-colors mb-3">
+                  3. Agenda Visita a Instalaciones
+                </h3>
+                <p className="text-xs sm:text-sm text-gray-500 font-light leading-relaxed mb-6">
+                  Ven a conocer nuestro simulador de cabina Airbus A320 y recorre nuestras aulas modernas ubicadas en Pabellón Bonampak.
+                </p>
+              </div>
+              <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-indigo-600 group-hover:text-indigo-700 pt-4 border-t border-gray-100">
+                Agendar cita presencial <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+              </div>
+            </motion.a>
+          </div>
         </div>
       </section>
 
