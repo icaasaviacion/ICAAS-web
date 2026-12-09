@@ -43,7 +43,7 @@ const NAV_LINKS = [
   ['/contacto', 'Contacto y admisiones'],
 ];
 
-const CONTACT_HTML = `<address>ICAAS Aviación · Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak, Cancún, Quintana Roo, México · WhatsApp y teléfono: <a href="https://wa.me/529987510172">998 751 0172</a> · Atención presencial lunes a viernes de 8:00 a 15:00 · WhatsApp y teléfono todos los días de 8:00 a 18:00 · Correo: <a href="mailto:hola@vuela-caas.com">hola@vuela-caas.com</a> · Instagram y Facebook: @icaascancun</address>`;
+const CONTACT_HTML = `<address>ICAAS Aviación · Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak, Cancún, Quintana Roo, México · WhatsApp y teléfono: <a href="https://wa.me/529987510172">998 751 0172</a> · Atención presencial lunes a viernes de 8:00 a 15:00 · WhatsApp y teléfono todos los días de 8:00 a 18:00 · Correo: <a href="mailto:hola@vuela-caas.com">hola@vuela-caas.com</a> · Instagram y Facebook: @icaascancun · <a href="/aviso-de-privacidad">Aviso de privacidad</a></address>`;
 
 function navHtml() {
   return `<nav aria-label="Secciones"><ul>${NAV_LINKS.map(
@@ -230,6 +230,16 @@ const PAGES = [
 <p>¿Tienes dudas sobre los costos, inscripciones o fechas de inicio? Escríbenos o agenda una cita en nuestras instalaciones de Cancún.</p>`,
   },
   {
+    route: '/aviso-de-privacidad',
+    priority: '0.3',
+    changefreq: 'yearly',
+    title: 'Aviso de Privacidad | ICAAS Aviación Cancún',
+    description:
+      'Aviso de privacidad integral de ICAAS AVIACIÓN S.A.S. de C.V.: datos que recabamos, finalidades, uso de cookies y cómo ejercer tus derechos ARCO.',
+    body: `<h1>Aviso de Privacidad</h1>
+<p>ICAAS AVIACIÓN S.A.S. de C.V., con domicilio en Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak, C.P. 77500, Cancún, Quintana Roo, es responsable del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares. Para ejercer sus derechos ARCO escriba a hola@vuela-caas.com.</p>`,
+  },
+  {
     route: '/blog',
     priority: '0.7',
     changefreq: 'weekly',
@@ -326,6 +336,92 @@ PAGES.find((p) => p.route === '/blog').body = `<h1>Blog de aviación ICAAS</h1>
 <ul>${blogs.map((b) => `<li><a href="/blog/${b.slug}">${esc(b.title)}</a> — ${esc(clip(b.excerpt, 200))}</li>`).join('')}</ul>`;
 
 // ---------------------------------------------------------------------------
+// Fichas de cursos: /cursos/<slug> (la página de Cursos abre la ficha al cargar)
+// ---------------------------------------------------------------------------
+const cursosSeo = JSON.parse(fs.readFileSync(path.resolve('src/data/cursos-seo.json'), 'utf-8'));
+const cursosSrc = fs.readFileSync(path.resolve('src/pages/Cursos.tsx'), 'utf-8');
+const strField = (block, name) => {
+  const m = block.match(new RegExp(`\\b${name}:\\s*"((?:[^"\\\\]|\\\\.)*)"`));
+  return m ? m[1].replace(/\\"/g, '"') : '';
+};
+const COURSES = cursosSrc
+  .split(/\n\s*\{\s*\n\s*id:\s*"/)
+  .slice(1)
+  .map((block) => {
+    const id = block.slice(0, block.indexOf('"'));
+    const seo = cursosSeo[id];
+    if (!seo) return null;
+    const paquetes = [...block.matchAll(/\{\s*label:\s*"([^"]+)",\s*price:\s*"([^"]+)"\s*\}/g)].map((m) => ({ label: m[1], price: m[2] }));
+    const listField = (name) => {
+      const m = block.match(new RegExp(`\\b${name}:\\s*\\[([\\s\\S]*?)\\]`));
+      return m ? [...m[1].matchAll(/"((?:[^"\\\\]|\\\\.)*)"/g)].map((x) => x[1]) : [];
+    };
+    return {
+      id, ...seo,
+      name: strField(block, 'title'),
+      tagline: strField(block, 'tagline'),
+      overview: strField(block, 'overviewDescription'),
+      audience: strField(block, 'targetAudience'),
+      format: strField(block, 'format'),
+      duracion: strField(block, 'duracion'),
+      requirements: listField('requirements'),
+      plan: listField('planEstudios'),
+      paquetes,
+      proximamente: /\bproximamente:\s*true/.test(block),
+    };
+  })
+  .filter(Boolean);
+
+const priceNumber = (p) => (p.match(/[\d,]+/) || ['0'])[0].replace(/,/g, '');
+
+for (const c of COURSES) {
+  PAGES.push({
+    route: `/cursos/${c.slug}`,
+    priority: c.proximamente ? '0.5' : '0.8',
+    changefreq: 'monthly',
+    title: c.title,
+    description: c.description,
+    jsonLdExtra: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Course',
+        name: c.name,
+        description: c.overview || c.description,
+        url: `${SITE}/cursos/${c.slug}`,
+        inLanguage: 'es-MX',
+        provider: { '@type': 'EducationalOrganization', name: 'ICAAS Aviación', sameAs: SITE },
+        hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'onsite', location: 'Cancún, Quintana Roo, México' },
+        ...(c.paquetes.length && !c.proximamente
+          ? {
+              offers: c.paquetes.map((p) => ({
+                '@type': 'Offer',
+                name: p.label,
+                price: priceNumber(p.price),
+                priceCurrency: 'MXN',
+                category: 'Paid',
+                availability: 'https://schema.org/InStock',
+                url: `${SITE}/cursos/${c.slug}`,
+              })),
+            }
+          : {}),
+      },
+      breadcrumb([['Inicio', `${SITE}/`], ['Cursos', `${SITE}/cursos`], [c.name, `${SITE}/cursos/${c.slug}`]]),
+    ],
+    body: `<h1>${esc(c.name)}${c.proximamente ? ' (próximamente)' : ''}</h1>
+<p>${esc(c.tagline)}</p>
+<p>${esc(c.overview)}</p>
+<h2>¿Para quién es?</h2><p>${esc(c.audience)}</p>
+<h2>Formato y duración</h2><p>${esc(c.format)}. ${esc(c.duracion)}.</p>
+${c.requirements.length ? `<h2>Requisitos</h2><ul>${c.requirements.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
+${c.plan.length ? `<h2>Contenido</h2><ul>${c.plan.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
+${c.paquetes.length ? `<h2>Paquetes y precios</h2><ul>${c.paquetes.map((p) => `<li>${esc(p.label)}: ${esc(p.price)}</li>`).join('')}</ul>` : ''}
+<p><a href="https://wa.me/529987510172">Solicita información por WhatsApp: 998 751 0172</a> · <a href="/cursos">Ver todos los cursos</a></p>`,
+  });
+}
+const cursosPage = PAGES.find((p) => p.route === '/cursos');
+cursosPage.body += `\n<h2>Fichas de cursos</h2><ul>${COURSES.map((c) => `<li><a href="/cursos/${c.slug}">${esc(c.name)}</a></li>`).join('')}</ul>`;
+
+// ---------------------------------------------------------------------------
 // Write files
 // ---------------------------------------------------------------------------
 const sitemap = [];
@@ -347,9 +443,10 @@ for (const p of PAGES) {
       },
       breadcrumb([['Inicio', `${SITE}/`], [p.course, url]]),
     ];
-  } else if (p.route !== '/') {
+  } else if (p.route !== '/' && !p.jsonLdExtra) {
     jsonLd = breadcrumb([['Inicio', `${SITE}/`], [p.title.split('|')[0].trim(), url]]);
   }
+  if (p.jsonLdExtra) jsonLd = [...(jsonLd ? [].concat(jsonLd) : []), ...p.jsonLdExtra];
   const faqs = p.faqs || [];
   if (faqs.length) jsonLd = [...(jsonLd ? [].concat(jsonLd) : []), faqLd(faqs)];
   const html = setBody(

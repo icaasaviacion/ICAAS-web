@@ -1,0 +1,37 @@
+{
+  "hora-de-simulador": {
+    "slug": "simulador-de-vuelo-cancun",
+    "title": "Simulador de Vuelo en Cancún por Hora | ICAAS",
+    "description": "Renta horas en nuestro entrenador sintético de vuelo en Cancún: práctica por instrumentos para pilotos o experiencia para aficionados. Sesiones de 1 hora."
+  },
+  "simulador-vr": {
+    "slug": "simulador-realidad-virtual-cancun",
+    "title": "Simulador de Vuelo en Realidad Virtual en Cancún | ICAAS",
+    "description": "Vive la experiencia de volar un avión con realidad virtual en Cancún. Sesiones de 1 hora para el público en general, sin experiencia previa."
+  },
+  "a320": {
+    "slug": "introduccion-airbus-a320",
+    "title": "Curso de Introducción al Airbus A320 en Cancún | ICAAS",
+    "description": "Curso de introducción al Airbus A320: filosofía Airbus, automatización, FMS y SOPs en entorno multicrew. Teoría y simulador en Cancún."
+  },
+  "ejecutivo": {
+    "slug": "sobrecargo-ejecutivo-vip",
+    "title": "Curso de Sobrecargo Ejecutivo VIP en Cancún | ICAAS",
+    "description": "Especialízate como sobrecargo de aviación ejecutiva y corporativa: servicio VIP, protocolo y seguridad a bordo. Curso en Cancún."
+  },
+  "crm": {
+    "slug": "curso-crm-aviacion",
+    "title": "Curso de CRM (Crew Resource Management) | ICAAS Cancún",
+    "description": "Curso de CRM para tripulaciones: comunicación, liderazgo, toma de decisiones y factores humanos en la operación aérea. ICAAS Cancún."
+  },
+  "cfit": {
+    "slug": "curso-cfit-aviacion",
+    "title": "Curso CFIT: Vuelo Controlado contra el Terreno | ICAAS",
+    "description": "Curso CFIT para prevenir el vuelo controlado contra el terreno: factores de riesgo, conciencia situacional y procedimientos. ICAAS Cancún."
+  },
+  "alar": {
+    "slug": "curso-alar-aviacion",
+    "title": "Curso ALAR: Aproximación y Aterrizaje | ICAAS Cancún",
+    "description": "Curso ALAR para reducir accidentes en aproximación y aterrizaje: aproximaciones estabilizadas, decisiones de go-around y CRM. ICAAS Cancún."
+  }
+}

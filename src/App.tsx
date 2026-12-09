@@ -29,6 +29,7 @@ const Cursos = withChunkReload(() => import('./pages/Cursos'));
 const Nosotros = withChunkReload(() => import('./pages/Nosotros'));
 const Contacto = withChunkReload(() => import('./pages/Contacto'));
 const Blog = withChunkReload(() => import('./pages/Blog'));
+const AvisoPrivacidad = withChunkReload(() => import('./pages/AvisoPrivacidad'));
 
 import { initGA, trackPageView, getMeasurementId } from './lib/analytics';
 
@@ -79,10 +80,12 @@ export default function App() {
               <Route path="/sobrecargo" element={<CareerLanding careerKey="sobrecargo" />} />
               <Route path="/oficial" element={<CareerLanding careerKey="oficial" />} />
               <Route path="/cursos" element={<Cursos id="page-cursos" />} />
+              <Route path="/cursos/:courseSlug" element={<Cursos id="page-cursos" />} />
               <Route path="/nosotros" element={<Nosotros id="page-nosotros" />} />
               <Route path="/contacto" element={<Contacto id="page-contacto" />} />
               <Route path="/blog" element={<Blog id="page-blog" isStandalone={true} />} />
               <Route path="/blog/:slug" element={<Blog id="page-blog-post" isStandalone={true} />} />
+              <Route path="/aviso-de-privacidad" element={<AvisoPrivacidad id="page-aviso-privacidad" />} />
               <Route path="*" element={<Home id="page-home" />} />
             </Routes>
           </Suspense>

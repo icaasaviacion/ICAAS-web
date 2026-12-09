@@ -3,6 +3,7 @@ import { Mail, Phone, MapPin, Facebook, Instagram, Plane, X } from 'lucide-react
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import logoImg from '../assets/images/logo-icaas-aviacion-cancun.webp';
+import AvisoPrivacidadContenido from './AvisoPrivacidadContenido';
 
 export default function Footer({ id }: { id: string }) {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
@@ -35,7 +36,7 @@ export default function Footer({ id }: { id: string }) {
         </div>
 
         <div>
-          <h4 className="text-lg font-bold mb-6 text-white text-left">Políticas de Privacidad</h4>
+          <h4 className="text-lg font-bold mb-6 text-white text-left">Aviso de Privacidad</h4>
           <p className="text-gray-400 text-xs leading-relaxed mb-4 text-left">
             Comprometidos con la protección de tus datos. Nuestra política garantiza el manejo ético y seguro de tu información personal.
           </p>
@@ -44,8 +45,9 @@ export default function Footer({ id }: { id: string }) {
               onClick={() => setIsPrivacyModalOpen(true)}
               className="text-primary hover:text-white transition-colors text-sm font-bold uppercase tracking-wider cursor-pointer"
             >
-              Leer políticas completas
+              Leer aviso completo
             </button>
+            <Link to="/aviso-de-privacidad" className="block mt-2 text-gray-500 hover:text-white transition-colors text-[10px] uppercase tracking-wider">vuela-icaas.com/aviso-de-privacidad</Link>
           </div>
         </div>
 
@@ -103,7 +105,7 @@ export default function Footer({ id }: { id: string }) {
               className="relative w-full max-w-2xl bg-secondary border border-gray-800 rounded-2xl shadow-2xl overflow-hidden flex flex-col max-h-[80vh]"
             >
               <div className="p-6 border-b border-gray-800 flex justify-between items-center bg-neutral/10">
-                <h3 className="text-xl font-bold uppercase tracking-tight text-white">Políticas de Privacidad</h3>
+                <h3 className="text-xl font-bold uppercase tracking-tight text-white">Aviso de Privacidad</h3>
                 <button 
                   onClick={() => setIsPrivacyModalOpen(false)}
                   className="p-2 hover:bg-white/10 rounded-full transition-colors text-gray-400 hover:text-white"
@@ -113,33 +115,7 @@ export default function Footer({ id }: { id: string }) {
               </div>
               <div className="p-8 overflow-y-auto custom-scrollbar">
                 <div className="prose prose-invert prose-sm max-w-none text-gray-400">
-                  <p className="mb-4">
-                    De conformidad con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares, **ICAAS Centro de Adiestramiento Aeronáutico del Sureste** pone a su disposición este aviso:
-                  </p>
-                  
-                  <h4 className="text-white font-bold mb-2 uppercase text-xs tracking-widest">1. Finalidad del tratamiento</h4>
-                  <p className="mb-4">
-                    Los datos personales recopilados serán utilizados exclusivamente para gestionar su inscripción, seguimiento académico, trámites ante la AFAC y comunicación de servicios relacionados con su formación aeronáutica.
-                  </p>
-
-                  <h4 className="text-white font-bold mb-2 uppercase text-xs tracking-widest">2. Datos Recabados</h4>
-                  <p className="mb-4">
-                    Podemos solicitar nombre completo, identificación oficial, CURP, comprobante de domicilio, datos de contacto y antecedentes educativos necesarios para el cumplimiento de los estándares de formación de pilotos y personal técnico.
-                  </p>
-
-                  <h4 className="text-white font-bold mb-2 uppercase text-xs tracking-widest">3. Seguridad</h4>
-                  <p className="mb-4">
-                    Implementamos medidas de seguridad administrativas, técnicas y físicas para proteger sus datos personales contra daño, pérdida, alteración o uso no autorizado.
-                  </p>
-
-                  <h4 className="text-white font-bold mb-2 uppercase text-xs tracking-widest">4. Derechos ARCO</h4>
-                  <p className="mb-4">
-                    Usted tiene derecho al **Acceso, Rectificación, Cancelación y Oposición** de sus datos. Para ejercerlos, puede contactarnos en **hola@vuela-caas.com** o directamente en nuestras instalaciones en Cancún.
-                  </p>
-
-                  <p className="mt-8 pt-6 border-t border-gray-800 text-[10px] uppercase tracking-widest color-gray-500">
-                    Última actualización: Mayo 2026
-                  </p>
+                  <AvisoPrivacidadContenido />
                 </div>
               </div>
               <div className="p-6 border-t border-gray-800 bg-neutral/5 flex justify-end">
