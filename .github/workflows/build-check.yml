@@ -1,0 +1,30 @@
+name: Build check (sin publicar)
+
+on:
+  push:
+    branches-ignore: ["main"]
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+      - run: npm install
+      - run: npm run build
+      - name: Verificar páginas generadas
+        run: |
+          for f in index.html sobrecargo.html oficial.html cursos.html nosotros.html contacto.html blog.html 404.html sitemap.xml; do
+            test -s "dist/$f" || { echo "Falta dist/$f"; exit 1; }
+          done
+          grep -q '<link rel="canonical" href="https://vuela-icaas.com/sobrecargo"' dist/sobrecargo.html
+          grep -c "<url>" dist/sitemap.xml
+          du -sh dist
