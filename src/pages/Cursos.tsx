@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from 'react';
+import { useParams, useNavigate } from 'react-router-dom';
+import cursosSeo from '../data/cursos-seo.json';
 import { motion, AnimatePresence } from 'motion/react';
 import { useSEO } from '../hooks/useSEO';
 import {   Plane, ShieldCheck, Target, Users, Sparkles, Zap, 
@@ -42,37 +44,6 @@ interface CourseType {
 export default function Cursos({ id }: { id: string }) {
   const [selectedCourse, setSelectedCourse] = useState<CourseType | null>(null);
   const [openFAQIndex, setOpenFAQIndex] = useState<number | null>(null);
-
-  useSEO({
-    title: "Cursos de Aviación y Simulador de Vuelo en Cancún | ICAAS",
-    description: "Cursos de aviación en Cancún: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT, ALAR, horas de entrenador sintético de vuelo y simulador VR.",
-    path: "/cursos",
-    structuredData: {
-      "@context": "https://schema.org",
-      "@type": "ItemList",
-      "name": "Cursos de Adiestramiento y Especialización Aeronáutica | ICAAS Cancún",
-      "description": "Lista de cursos académicos, temarios y programas de entrenamiento aeronáutico avanzado e interactivo en simuladores de vuelo comerciales.",
-      "url": "https://vuela-icaas.com/cursos",
-      "numberOfItems": 6,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Introducción al Airbus A320"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Transición de Cabina de Cristal (CRM, ALPA)"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Inglés de Aviación RTARI (ICAO Level)"
-        }
-      ]
-    }
-  });
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' as any });
@@ -339,6 +310,64 @@ export default function Cursos({ id }: { id: string }) {
     }
   ];
 
+  // --- Cada curso tiene su propia URL: /cursos/<slug> abre su ficha ---
+  const { courseSlug } = useParams();
+  const navigate = useNavigate();
+  const seoMap = cursosSeo as Record<string, { slug: string; title: string; description: string }>;
+  const slugOf = (course: CourseType) => seoMap[course.id]?.slug || course.id;
+
+  useEffect(() => {
+    if (!courseSlug) {
+      setSelectedCourse(null);
+      return;
+    }
+    const found = coursesList.find((c) => slugOf(c) === courseSlug) || null;
+    setSelectedCourse(found);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [courseSlug]);
+
+  const openCourse = (course: CourseType) =>
+    navigate(`/cursos/${slugOf(course)}`, { preventScrollReset: true });
+  const closeCourse = () => navigate('/cursos', { preventScrollReset: true });
+
+  const courseSeo = selectedCourse ? seoMap[selectedCourse.id] : undefined;
+
+  useSEO(
+    selectedCourse
+      ? {
+          title: courseSeo?.title || `${selectedCourse.title} | ICAAS Cancún`,
+          description: courseSeo?.description || selectedCourse.description,
+          path: `/cursos/${slugOf(selectedCourse)}`,
+          structuredData: {
+            "@context": "https://schema.org",
+            "@type": "Course",
+            "name": selectedCourse.title,
+            "description": selectedCourse.overviewDescription,
+            "url": `https://vuela-icaas.com/cursos/${slugOf(selectedCourse)}`,
+            "inLanguage": "es-MX",
+            "provider": { "@type": "EducationalOrganization", "name": "ICAAS Aviación", "sameAs": "https://vuela-icaas.com" }
+          }
+        }
+      : {
+          title: "Cursos de Aviación y Simulador de Vuelo en Cancún | ICAAS",
+          description: "Cursos de aviación en Cancún: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT, ALAR, horas de entrenador sintético de vuelo y simulador VR.",
+          path: "/cursos",
+          structuredData: {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": "Cursos de aviación | ICAAS Cancún",
+            "url": "https://vuela-icaas.com/cursos",
+            "numberOfItems": coursesList.length,
+            "itemListElement": coursesList.map((c, i) => ({
+              "@type": "ListItem",
+              "position": i + 1,
+              "name": c.title,
+              "url": `https://vuela-icaas.com/cursos/${slugOf(c)}`
+            }))
+          }
+        }
+  );
+
   // Group the lists
   const especialidades = coursesList.filter(c => c.category === 'especializacion');
   const periodicosCursos = coursesList.filter(c => c.category === 'periodicos');
@@ -442,7 +471,7 @@ export default function Cursos({ id }: { id: string }) {
                   </div>
 
                   <button
-                    onClick={() => setSelectedCourse(course)}
+                    onClick={() => openCourse(course)}
                     className="bg-primary text-white hover:bg-secondary rounded-xl px-5 py-3 text-[9px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5 shadow-md shadow-primary/20"
                   >
                     Ficha Técnica <ArrowRight size={12} />
@@ -531,7 +560,7 @@ export default function Cursos({ id }: { id: string }) {
                   </div>
 
                   <button
-                    onClick={() => setSelectedCourse(course)}
+                    onClick={() => openCourse(course)}
                     className="bg-white/10 text-white hover:bg-primary rounded-xl px-4 py-2.5 text-[9px] font-black uppercase tracking-wider transition-all flex items-center gap-1.5"
                   >
                     Detalles <ArrowRight size={12} />
@@ -608,7 +637,7 @@ export default function Cursos({ id }: { id: string }) {
                   </div>
 
                   <button
-                    onClick={() => setSelectedCourse(course)}
+                    onClick={() => openCourse(course)}
                     className="bg-white/10 text-white hover:bg-primary rounded-xl px-4 py-2.5 text-[9px] font-black uppercase tracking-wider transition-all flex items-center gap-1.5"
                   >
                     Detalles <ArrowRight size={12} />
@@ -751,7 +780,7 @@ export default function Cursos({ id }: { id: string }) {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               className="absolute inset-0 bg-black/85 backdrop-blur-md"
-              onClick={() => setSelectedCourse(null)}
+              onClick={closeCourse}
             />
 
             {/* Modal Body */}
@@ -768,7 +797,7 @@ export default function Cursos({ id }: { id: string }) {
 
               {/* Close Button Button */}
               <button
-                onClick={() => setSelectedCourse(null)}
+                onClick={closeCourse}
                 className="absolute top-6 right-6 z-30 bg-black/60 hover:bg-black/90 text-white/90 hover:text-white p-2.5 rounded-full transition-all border border-white/10"
                 aria-label="Cerrar Ficha Técnica"
               >
