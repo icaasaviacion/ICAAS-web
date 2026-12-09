@@ -15,23 +15,23 @@ import { trackEvent } from '../lib/analytics';
 import Blog from './Blog';
 
 // Import images from assets to allow Vite to bundle them correctly
-import heroImg from '../assets/images/regenerated_image_1777628071663_opt.webp';
-import a320Img from '../assets/images/regenerated_image_1777733588143_opt.webp';
-import ejecutivoImg from '../assets/images/regenerated_image_1777628075067_opt.webp';
-import genericImg from '../assets/images/regenerated_image_1777580804672_opt.webp';
-import sobrecargoImg from '../assets/images/regenerated_image_1777628071663_opt.webp';
-import oficialImg from '../assets/images/regenerated_image_1777626580593_opt.webp';
-import simuladorVRImg from '../assets/images/regenerated_image_1777904006862.webp';
-import horaSimuladorImg from '../assets/images/regenerated_image_1777927339271.webp';
-import fac1Img from '../assets/images/regenerated_image_1777904478940.webp'; 
-import fac2Img from '../assets/images/regenerated_image_1784055045581.webp';
-import fac3Img from '../assets/images/regenerated_image_1777925799329.webp';
-import fac4Img from '../assets/images/regenerated_image_1777628082337_opt.webp';
-import fac5Img from '../assets/images/regenerated_image_1777628083463_opt.webp';
-import fac6Img from '../assets/images/regenerated_image_1777733645280_opt.webp';
-import fac7Img from '../assets/images/regenerated_image_1784057664449.webp';
-import fac8Img from '../assets/images/regenerated_image_1784057669315.webp';
-import fac9Img from '../assets/images/regenerated_image_1784057672566.webp';
+import heroImg from '../assets/images/sobrecargos-de-aviacion-en-plataforma.webp';
+import a320Img from '../assets/images/cabina-airbus-a320-curso-introduccion.webp';
+import ejecutivoImg from '../assets/images/sobrecargo-ejecutivo-aviacion-privada.webp';
+import genericImg from '../assets/images/logo-icaas-aviacion-cancun.webp';
+import sobrecargoImg from '../assets/images/sobrecargos-de-aviacion-en-plataforma.webp';
+import oficialImg from '../assets/images/oficial-de-operaciones-plataforma-aeropuerto.webp';
+import simuladorVRImg from '../assets/images/simulador-de-realidad-virtual-vuelo-icaas.webp';
+import horaSimuladorImg from '../assets/images/entrenador-sintetico-de-vuelo-icaas-cancun.webp';
+import fac1Img from '../assets/images/aula-escuela-de-aviacion-cancun.webp'; 
+import fac2Img from '../assets/images/mockup-cabina-panel-de-servicio-pasajeros.webp';
+import fac3Img from '../assets/images/recepcion-icaas-escuela-de-aviacion.webp';
+import fac4Img from '../assets/images/laboratorio-de-computo-icaas-cancun.webp';
+import fac5Img from '../assets/images/mockup-cabina-asientos-de-pasajeros.webp';
+import fac6Img from '../assets/images/mockup-cabina-chaleco-salvavidas.webp';
+import fac7Img from '../assets/images/entrenador-sintetico-panel-de-instrumentos.webp';
+import fac8Img from '../assets/images/vista-pabellon-bonampak-cancun.webp';
+import fac9Img from '../assets/images/entrenador-sintetico-garmin-g1000.webp';
 
 export default function Home({ id }: { id: string }) {
   const navigate = useNavigate();

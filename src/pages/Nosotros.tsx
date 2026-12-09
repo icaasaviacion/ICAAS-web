@@ -8,20 +8,20 @@ import {   Award, Shield, Users, ArrowRight, CheckCircle2, Zap,
 import { LazyMap } from '../components/LazyMap';
 
 // Import local assets for building layout correctly
-import fac1Img from '../assets/images/regenerated_image_1777904478940.webp'; 
-import fac2Img from '../assets/images/regenerated_image_1784058114876.webp';
-import fac3Img from '../assets/images/regenerated_image_1777925799329.webp';
-import fac4Img from '../assets/images/regenerated_image_1777628082337_opt.webp';
-import fac5Img from '../assets/images/regenerated_image_1779992817546.webp';
-import fac6Img from '../assets/images/regenerated_image_1777733645280_opt.webp';
-import fac7Img from '../assets/images/regenerated_image_1777586277135_opt.webp';
+import fac1Img from '../assets/images/aula-escuela-de-aviacion-cancun.webp'; 
+import fac2Img from '../assets/images/entrenador-sintetico-panel-de-instrumentos-2.webp';
+import fac3Img from '../assets/images/recepcion-icaas-escuela-de-aviacion.webp';
+import fac4Img from '../assets/images/laboratorio-de-computo-icaas-cancun.webp';
+import fac5Img from '../assets/images/fachada-escuela-de-aviacion-icaas-cancun.webp';
+import fac6Img from '../assets/images/mockup-cabina-chaleco-salvavidas.webp';
+import fac7Img from '../assets/images/entrenador-sintetico-de-vuelo-icaas-cancun-2.webp';
 
 export default function Nosotros({ id }: { id: string }) {
   const [openFAQIndex, setOpenFAQIndex] = useState<number | null>(null);
   const [activeImageIdx, setActiveImageIdx] = useState<number | null>(null);
 
   useSEO({
-    title: "Nosotros y Convenios de Aviación | Escuela ICAAS Cancún",
+    title: "Nosotros: Escuela de Aviación en Cancún | ICAAS",
     description: "Conoce a ICAAS, escuela de aviación en Cancún liderando el adiestramiento aeronáutico del sureste. Nuestra historia, valores, simuladores y convenios con aerolíneas.",
     path: "/nosotros",
     structuredData: {
