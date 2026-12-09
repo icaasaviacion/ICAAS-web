@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Mail, Phone, MapPin, Facebook, Instagram, Plane, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import logoImg from '../assets/images/regenerated_image_1777580804672_opt.png';
+import logoImg from '../assets/images/regenerated_image_1777580804672_opt.webp';
 
 export default function Footer({ id }: { id: string }) {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
@@ -29,7 +29,7 @@ export default function Footer({ id }: { id: string }) {
           </p>
           <div className="flex gap-4 justify-start">
             <a href="https://www.facebook.com/share/1GbFY4fk4J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Facebook"><Facebook size={20} /></a>
-            <a href="https://www.instagram.com/icaascancun?igsh=MWRnN2F4aHcyMWUzcw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Instagram"><Instagram size={20} /></a>
+            <a href="https://www.instagram.com/icaascancun" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Instagram"><Instagram size={20} /></a>
             <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Google Maps"><MapPin size={20} /></a>
           </div>
         </div>
@@ -71,7 +71,7 @@ export default function Footer({ id }: { id: string }) {
             </li>
             <li className="flex items-center gap-3">
               <Phone size={20} className="text-primary shrink-0" />
-              <span>+52 998 751 0172</span>
+              <span>+52 998 874 5882</span>
             </li>
             <li className="flex items-center gap-3">
               <Mail size={20} className="text-primary shrink-0" />

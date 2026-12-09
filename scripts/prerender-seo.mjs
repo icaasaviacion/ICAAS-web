@@ -1,0 +1,387 @@
+/**
+ * Post-build SEO step for vuela-icaas.com
+ *
+ * GitHub Pages only serves real files. Without this step every route
+ * (/sobrecargo, /blog, …) is answered with 404.html, so Google treats
+ * them as missing pages. This script writes one HTML file per route with:
+ *   - its own <title>, description, canonical, Open Graph and JSON-LD
+ *   - the page's main text inside #root (React replaces it when it loads,
+ *     so the visible design does not change)
+ * It also regenerates sitemap.xml and a noindex 404.html.
+ *
+ * No dependencies: runs with plain Node after `vite build`.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+
+const SITE = 'https://vuela-icaas.com';
+const DIST = path.resolve('dist');
+const TODAY = new Date().toISOString().slice(0, 10);
+
+const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf-8');
+
+// ---------------------------------------------------------------------------
+// Helpers
+// ---------------------------------------------------------------------------
+const esc = (s) =>
+  String(s)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+
+const HIDDEN =
+  'position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:normal;border:0;';
+
+const NAV_LINKS = [
+  ['/', 'Inicio'],
+  ['/sobrecargo', 'Carrera de Sobrecargo de Aviación'],
+  ['/oficial', 'Carrera de Oficial de Operaciones'],
+  ['/cursos', 'Cursos, entrenador sintético y simulador VR'],
+  ['/nosotros', 'Nosotros e instalaciones'],
+  ['/blog', 'Blog de aviación'],
+  ['/contacto', 'Contacto y admisiones'],
+];
+
+const CONTACT_HTML = `<address>ICAAS Aviación · Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak, Cancún, Quintana Roo, México · WhatsApp y teléfono: <a href="https://wa.me/529988745882">998 874 5882</a> · Atención presencial lunes a viernes de 8:00 a 15:00 · WhatsApp y teléfono todos los días de 8:00 a 18:00 · Correo: <a href="mailto:hola@vuela-caas.com">hola@vuela-caas.com</a> · Instagram y Facebook: @icaascancun</address>`;
+
+function navHtml() {
+  return `<nav aria-label="Secciones"><ul>${NAV_LINKS.map(
+    ([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`
+  ).join('')}</ul></nav>`;
+}
+
+function setMeta(html, { title, description, url, image, ogType = 'website', jsonLd, noindex }) {
+  let out = html
+    .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`)
+    .replace(/<meta name="description" content="[^"]*"\s*\/?>/, `<meta name="description" content="${esc(description)}" />`)
+    .replace(/<link rel="canonical" href="[^"]*"\s*\/?>/, `<link rel="canonical" href="${url}" />`)
+    .replace(/<meta property="og:type" content="[^"]*"\s*\/?>/, `<meta property="og:type" content="${ogType}" />`)
+    .replace(/<meta property="og:title" content="[^"]*"\s*\/?>/, `<meta property="og:title" content="${esc(title)}" />`)
+    .replace(/<meta property="og:description" content="[^"]*"\s*\/?>/, `<meta property="og:description" content="${esc(description)}" />`)
+    .replace(/<meta property="og:url" content="[^"]*"\s*\/?>/, `<meta property="og:url" content="${url}" />`)
+    .replace(/<meta name="twitter:title" content="[^"]*"\s*\/?>/, `<meta name="twitter:title" content="${esc(title)}" />`)
+    .replace(/<meta name="twitter:description" content="[^"]*"\s*\/?>/, `<meta name="twitter:description" content="${esc(description)}" />`);
+  if (image) {
+    out = out
+      .replace(/<meta property="og:image" content="[^"]*"\s*\/?>/, `<meta property="og:image" content="${image}" />`)
+      .replace(/<meta name="twitter:image" content="[^"]*"\s*\/?>/, `<meta name="twitter:image" content="${image}" />`)
+      .replace(/\s*<meta property="og:image:(width|height)" content="[^"]*"\s*\/?>/g, '');
+  }
+  if (noindex) {
+    out = out
+      .replace(/<meta name="robots" content="[^"]*"\s*\/?>/, '<meta name="robots" content="noindex, follow" />')
+      .replace(/\s*<link rel="canonical" href="[^"]*"\s*\/?>/, '');
+  }
+  if (jsonLd) {
+    out = out.replace(
+      '</head>',
+      `  <script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>\n  </head>`
+    );
+  }
+  return out;
+}
+
+function setBody(html, inner) {
+  const block = `<!--SEO_PRERENDER--><div class="seo-prerender" style="${HIDDEN}">${inner}</div><!--/SEO_PRERENDER-->`;
+  if (/<!--SEO_PRERENDER-->[\s\S]*?<!--\/SEO_PRERENDER-->/.test(html)) {
+    return html.replace(/<!--SEO_PRERENDER-->[\s\S]*?<!--\/SEO_PRERENDER-->/, block);
+  }
+  // Fallback if the bundler stripped the comments
+  return html.replace(/<div id="root">[\s\S]*?<\/div>\s*(?=<script|<\/body>)/, `<div id="root">${block}</div>\n    `);
+}
+
+function writeRoute(route, html) {
+  if (route === '/') {
+    fs.writeFileSync(path.join(DIST, 'index.html'), html);
+    return;
+  }
+  const clean = route.replace(/^\//, '');
+  // GitHub Pages serves /ruta from ruta.html (200, no redirect) …
+  fs.mkdirSync(path.dirname(path.join(DIST, `${clean}.html`)), { recursive: true });
+  fs.writeFileSync(path.join(DIST, `${clean}.html`), html);
+  // … and /ruta/ from ruta/index.html (covers other hosts and trailing slashes)
+  fs.mkdirSync(path.join(DIST, clean), { recursive: true });
+  fs.writeFileSync(path.join(DIST, clean, 'index.html'), html);
+}
+
+const breadcrumb = (items) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: url })),
+});
+
+
+// ---------------------------------------------------------------------------
+// Static pages (keep titles/descriptions in sync with useSEO() in src/pages)
+// ---------------------------------------------------------------------------
+const PAGES = [
+  {
+    route: '/',
+    priority: '1.0',
+    changefreq: 'weekly',
+    title: 'ICAAS Aviación | Escuela de Aviación en Cancún ✈️',
+    description:
+      'Fórmate como Sobrecargo u Oficial de Operaciones en Cancún con ICAAS. Programas profesionales con altos estándares y simuladores. ¡Inicia tu carrera hoy!',
+    body: `<h1>ICAAS Escuela de aviación en Cancún.</h1>
+<p>Fórmate en ICAAS con programas diseñados para jóvenes que quieren trabajar en la industria aérea, crecer profesionalmente y construir una carrera con futuro.</p>
+<h2>Carreras de aviación en Cancún</h2>
+<ul>
+<li><a href="/sobrecargo">Sobrecargo de Aviación</a>: el corazón de la seguridad y el servicio en el cielo. Modalidad escolarizada (6 meses) y sabatina (10 meses).</li>
+<li><a href="/oficial">Oficial de Operaciones con capacidad RTAR</a> (despachador de vuelo): la precisión y estrategia detrás de cada vuelo.</li>
+</ul>
+<h2>Entrenamiento práctico</h2>
+<p>Horas de <a href="/cursos">entrenador sintético de vuelo</a>, simulador de realidad virtual inmersivo, mockup de cabina de pasajeros y cursos de especialización: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT y ALAR.</p>`,
+  },
+  {
+    route: '/sobrecargo',
+    priority: '0.9',
+    changefreq: 'monthly',
+    title: 'Sobrecargo de aviación en Cancún | ICAAS Aviación',
+    description:
+      'Estudia para Sobrecargo en ICAAS Aviación. Aprende habilidades de seguridad y servicio a bordo para trabajar en la industria aérea.',
+    course: 'Sobrecargo de Aviación',
+    body: `<h1>Sobrecargo de Aviación</h1>
+<p>El corazón de la seguridad y el servicio en el cielo.</p>
+<h2>¿Qué es un Sobrecargo de Aviación?</h2>
+<p>El Sobrecargo de Aviación (oficialmente Tripulante de Cabina de Pasajeros o TCP) es el profesional aeronáutico encargado primordialmente de salvaguardar la seguridad de los pasajeros a bordo de una aeronave y, de manera complementaria, de asegurar su máximo confort y servicio a bordo.</p>
+<h2>Entrenamiento en mockup de cabina de pasajeros</h2>
+<p>Vigilancia de seguridad a bordo, evacuación y manejo de crisis, primeros auxilios y servicio a bordo, practicados en un mockup de cabina con 12 asientos y half galley en Cancún.</p>
+<h2>Modalidades</h2>
+<ul><li>Escolarizada: 6 meses, lunes a viernes de 9:00 a 13:00.</li><li>Sabatina: 10 meses, sábados de 8:00 a 16:30.</li></ul>`,
+  },
+  {
+    route: '/oficial',
+    priority: '0.9',
+    changefreq: 'monthly',
+    title: 'Oficial de operaciones en Cancún | ICAAS Aviación',
+    description:
+      'Fórmate como Oficial de Operaciones en ICAAS Aviación y aprende sobre seguridad operacional y coordinación en operaciones aéreas.',
+    course: 'Oficial de Operaciones',
+    body: `<h1>Oficial de Operaciones</h1>
+<p>La precisión matemática y estrategia detrás de cada vuelo.</p>
+<h2>¿Qué es un Oficial de Operaciones con Capacidad RTAR?</h2>
+<p>El Oficial de Operaciones con Capacidad RTAR (internacionalmente conocido como Flight Dispatcher o Despachador de Vuelo) es la máxima autoridad terrestre responsable de la planificación y seguridad de los vuelos a cargo.</p>
+<h2>Entrenador sintético de vuelo</h2>
+<p>Planificación y rutas de navegación, cálculos de peso y balance, monitoreo del clima y meteorología, autorización y despacho operativo, practicados en nuestro entrenador sintético de vuelo en Cancún.</p>`,
+  },
+  {
+    route: '/cursos',
+    priority: '0.8',
+    changefreq: 'monthly',
+    title: 'Cursos de Aviación, Entrenador Sintético y Simulador VR | ICAAS Cancún',
+    description:
+      'Cursos de aviación en Cancún: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT, ALAR, horas de entrenador sintético de vuelo y simulador VR.',
+    body: `<h1>Cursos y especialización.</h1>
+<p>Expande tus capacidades técnicas, prepárate para los exigentes filtros de reclutamiento de aerolínea comercial, o especialízate en el sector ejecutivo. Brindamos programas con entrenadores sintéticos de última generación en Cancún.</p>
+<ul>
+<li>Introducción al Airbus A320</li>
+<li>Sobrecargo Ejecutivo VIP</li>
+<li>CRM (Crew Resource Management)</li>
+<li>CFIT (Vuelo Controlado contra el Terreno)</li>
+<li>ALAR (Reducción de Accidentes en Aproximación y Aterrizaje)</li>
+<li>Horas de entrenador sintético de vuelo</li>
+<li>Simulador VR inmersivo</li>
+</ul>`,
+  },
+  {
+    route: '/nosotros',
+    priority: '0.7',
+    changefreq: 'monthly',
+    title: 'Nosotros y Convenios de Aviación | Escuela ICAAS Cancún',
+    description:
+      'Conoce a ICAAS, escuela de aviación en Cancún liderando el adiestramiento aeronáutico del sureste. Nuestra historia, valores, simuladores y convenios con aerolíneas.',
+    body: `<h1>Nuestra Historia &amp; Excelencia.</h1>
+<p>Ubicada en la ciudad de Cancún, donde se encuentra uno de los principales aeropuertos internacionales del país, ICAAS nace como respuesta a la creciente demanda de adiestramiento aeronáutico especializado que cumpla con los estándares internacionales de seguridad y capacidad.</p>
+<h2>Ventajas al Ser Alumno</h2><h2>Pilares de ICAAS</h2><h2>Nuestras Instalaciones en Cancún</h2><h2>Preguntas Frecuentes</h2>`,
+  },
+  {
+    route: '/contacto',
+    priority: '0.8',
+    changefreq: 'monthly',
+    title: 'Admisiones y Contacto Directo de Aviación | ICAAS Cancún',
+    description:
+      'Ponte en contacto con ICAAS Aviación. Inicia tu proceso de inscripción para Sobrecargo u Oficial de Operaciones en Cancún. Llámanos o envíanos un mensaje.',
+    body: `<h1>Escríbenos &amp; Despega.</h1>
+<p>¿Tienes dudas sobre los costos, inscripciones o fechas de inicio? Escríbenos o agenda una cita en nuestras instalaciones de Cancún.</p>`,
+  },
+  {
+    route: '/blog',
+    priority: '0.7',
+    changefreq: 'weekly',
+    title: 'Blog de Aviación y Consejos del Sector Aéreo | ICAAS',
+    description:
+      'Lee artículos, noticias y guías de aviación con temática para Sobrecargos (Asistentes de Vuelo), Oficiales de Operación de Aeronaves y aspirantes de aviación en Cancún.',
+    body: null, // filled with the blog list below
+  },
+];
+
+// ---------------------------------------------------------------------------
+// Blog posts (parsed from src/data/blogs.ts without a TypeScript compiler)
+// ---------------------------------------------------------------------------
+const blogsSrc = fs.readFileSync(path.resolve('src/data/blogs.ts'), 'utf-8');
+const listMatch = blogsSrc.match(/const ALL_BLOGS:\s*BlogPost\[\]\s*=\s*\[([\s\S]*)\];/);
+if (!listMatch) {
+  console.error('[prerender-seo] Could not find ALL_BLOGS in src/data/blogs.ts');
+  process.exit(1);
+}
+
+function readField(block, name) {
+  const re = new RegExp(`\\b${name}:\\s*(['"\`])`);
+  const m = block.match(re);
+  if (!m) return null;
+  const quote = m[1];
+  let i = m.index + m[0].length;
+  let out = '';
+  while (i < block.length) {
+    const ch = block[i];
+    if (ch === '\\') { out += block[i + 1]; i += 2; continue; }
+    if (ch === quote) break;
+    out += ch; i++;
+  }
+  return out;
+}
+
+function resolveImage(block) {
+  const m = block.match(/\bimageUrl:\s*([^,\n]+)/);
+  if (!m) return `${SITE}/logo.png`;
+  let v = m[1].trim();
+  if (/^['"]/.test(v)) v = v.slice(1, -1);
+  if (/^https?:/.test(v)) return v;
+  if (v.startsWith('/')) return SITE + v;
+  // Imported variable -> find the hashed file in dist/assets
+  const imp = blogsSrc.match(new RegExp(`import\\s+${v}\\s+from\\s+['"]([^'"]+)['"]`));
+  if (imp) {
+    const base = path.basename(imp[1], path.extname(imp[1]));
+    const ext = path.extname(imp[1]);
+    try {
+      const hit = fs.readdirSync(path.join(DIST, 'assets')).find((f) => f.startsWith(base) && f.endsWith(ext));
+      if (hit) return `${SITE}/assets/${hit}`;
+    } catch { /* ignore */ }
+  }
+  return `${SITE}/logo.png`;
+}
+
+const MONTHS = { Jan: '01', Feb: '02', Mar: '03', Apr: '04', May: '05', Jun: '06', Jul: '07', Aug: '08', Sep: '09', Oct: '10', Nov: '11', Dec: '12' };
+function isoDate(d) {
+  const m = d && d.match(/(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})/);
+  return m ? `${m[3]}-${MONTHS[m[2]] || '01'}-${m[1].padStart(2, '0')}` : TODAY;
+}
+
+const blogs = listMatch[1]
+  .split(/\n\s{2}\{\s*\n\s*id:/)
+  .slice(1)
+  .map((block) => {
+    const slug = readField(block, 'slug');
+    const title = readField(block, 'title');
+    if (!slug || !title) return null;
+    return {
+      slug,
+      title,
+      seoTitle: readField(block, 'seoTitle'),
+      excerpt: readField(block, 'excerpt') || '',
+      content: readField(block, 'content') || '',
+      category: readField(block, 'category') || 'Aviación',
+      date: isoDate(readField(block, 'date')),
+      image: resolveImage(block),
+    };
+  })
+  .filter(Boolean)
+  .sort((a, b) => b.date.localeCompare(a.date));
+
+const clip = (s, n = 158) => {
+  const t = s.replace(/\s+/g, ' ').trim();
+  return t.length <= n ? t : t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…';
+};
+
+// Blog index body
+PAGES.find((p) => p.route === '/blog').body = `<h1>Blog de aviación ICAAS</h1>
+<ul>${blogs.map((b) => `<li><a href="/blog/${b.slug}">${esc(b.title)}</a> — ${esc(clip(b.excerpt, 200))}</li>`).join('')}</ul>`;
+
+// ---------------------------------------------------------------------------
+// Write files
+// ---------------------------------------------------------------------------
+const sitemap = [];
+
+for (const p of PAGES) {
+  const url = p.route === '/' ? `${SITE}/` : `${SITE}${p.route}`;
+  let jsonLd;
+  if (p.course) {
+    jsonLd = [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Course',
+        name: p.course,
+        description: p.description,
+        url,
+        inLanguage: 'es-MX',
+        provider: { '@type': 'EducationalOrganization', name: 'ICAAS Aviación', sameAs: SITE },
+        hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'onsite', location: 'Cancún, Quintana Roo, México' },
+      },
+      breadcrumb([['Inicio', `${SITE}/`], [p.course, url]]),
+    ];
+  } else if (p.route !== '/') {
+    jsonLd = breadcrumb([['Inicio', `${SITE}/`], [p.title.split('|')[0].trim(), url]]);
+  }
+  const html = setBody(
+    setMeta(template, { title: p.title, description: p.description, url, jsonLd }),
+    `${p.body}\n${navHtml()}\n${CONTACT_HTML}`
+  );
+  writeRoute(p.route, html);
+  sitemap.push({ loc: url, lastmod: TODAY, changefreq: p.changefreq, priority: p.priority });
+}
+
+for (const b of blogs) {
+  const url = `${SITE}/blog/${b.slug}`;
+  const title = b.seoTitle || `${b.title} | Blog ICAAS Aviación`;
+  const description = clip(b.excerpt);
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      headline: b.title.slice(0, 110),
+      description,
+      image: b.image,
+      datePublished: b.date,
+      dateModified: b.date,
+      inLanguage: 'es-MX',
+      mainEntityOfPage: url,
+      articleSection: b.category,
+      author: { '@type': 'Organization', name: 'ICAAS Aviación', url: SITE },
+      publisher: { '@type': 'Organization', name: 'ICAAS Aviación', logo: { '@type': 'ImageObject', url: `${SITE}/logo.png` } },
+    },
+    breadcrumb([['Inicio', `${SITE}/`], ['Blog', `${SITE}/blog`], [b.title, url]]),
+  ];
+  const content = /<h1[\s>]/i.test(b.content) ? b.content : `<h1>${esc(b.title)}</h1>${b.content}`;
+  const html = setBody(
+    setMeta(template, { title, description, url, image: b.image, ogType: 'article', jsonLd }),
+    `<article>${content}</article>\n${navHtml()}\n${CONTACT_HTML}`
+  );
+  writeRoute(`/blog/${b.slug}`, html);
+  sitemap.push({ loc: url, lastmod: b.date, changefreq: 'yearly', priority: '0.6' });
+  console.log(`[prerender-seo] blog: /blog/${b.slug}`);
+}
+
+// 404 page: keeps the SPA working for unknown links but tells Google not to index it
+const notFound = setBody(
+  setMeta(template, {
+    title: 'Página no encontrada | ICAAS Aviación',
+    description: 'La página que buscas no existe. Visita ICAAS, escuela de aviación en Cancún.',
+    url: `${SITE}/`,
+    noindex: true,
+  }),
+  `<h1>Página no encontrada</h1>${navHtml()}`
+);
+fs.writeFileSync(path.join(DIST, '404.html'), notFound);
+
+// sitemap.xml
+const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemap
+  .map((u) => `  <url>\n    <loc>${u.loc}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>\n  </url>`)
+  .join('\n')}
+</urlset>
+`;
+fs.writeFileSync(path.join(DIST, 'sitemap.xml'), xml);
+
+console.log(`[prerender-seo] ${PAGES.length} páginas + ${blogs.length} artículos + 404.html + sitemap.xml (${sitemap.length} URLs)`);

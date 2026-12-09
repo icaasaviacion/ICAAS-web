@@ -15,23 +15,23 @@ import { trackEvent } from '../lib/analytics';
 import Blog from './Blog';
 
 // Import images from assets to allow Vite to bundle them correctly
-import heroImg from '../assets/images/regenerated_image_1777628071663_opt.jpg';
-import a320Img from '../assets/images/regenerated_image_1777733588143_opt.jpg';
-import ejecutivoImg from '../assets/images/regenerated_image_1777628075067_opt.jpg';
-import genericImg from '../assets/images/regenerated_image_1777580804672_opt.png';
-import sobrecargoImg from '../assets/images/regenerated_image_1777628071663_opt.jpg';
-import oficialImg from '../assets/images/regenerated_image_1777626580593_opt.jpg';
-import simuladorVRImg from '../assets/images/regenerated_image_1777904006862.jpg';
-import horaSimuladorImg from '../assets/images/regenerated_image_1777927339271.png';
-import fac1Img from '../assets/images/regenerated_image_1777904478940.jpg'; 
-import fac2Img from '../assets/images/regenerated_image_1784055045581.jpg';
-import fac3Img from '../assets/images/regenerated_image_1777925799329.jpg';
-import fac4Img from '../assets/images/regenerated_image_1777628082337_opt.jpg';
-import fac5Img from '../assets/images/regenerated_image_1777628083463_opt.jpg';
-import fac6Img from '../assets/images/regenerated_image_1777733645280_opt.jpg';
-import fac7Img from '../assets/images/regenerated_image_1784057664449.png';
-import fac8Img from '../assets/images/regenerated_image_1784057669315.png';
-import fac9Img from '../assets/images/regenerated_image_1784057672566.png';
+import heroImg from '../assets/images/regenerated_image_1777628071663_opt.webp';
+import a320Img from '../assets/images/regenerated_image_1777733588143_opt.webp';
+import ejecutivoImg from '../assets/images/regenerated_image_1777628075067_opt.webp';
+import genericImg from '../assets/images/regenerated_image_1777580804672_opt.webp';
+import sobrecargoImg from '../assets/images/regenerated_image_1777628071663_opt.webp';
+import oficialImg from '../assets/images/regenerated_image_1777626580593_opt.webp';
+import simuladorVRImg from '../assets/images/regenerated_image_1777904006862.webp';
+import horaSimuladorImg from '../assets/images/regenerated_image_1777927339271.webp';
+import fac1Img from '../assets/images/regenerated_image_1777904478940.webp'; 
+import fac2Img from '../assets/images/regenerated_image_1784055045581.webp';
+import fac3Img from '../assets/images/regenerated_image_1777925799329.webp';
+import fac4Img from '../assets/images/regenerated_image_1777628082337_opt.webp';
+import fac5Img from '../assets/images/regenerated_image_1777628083463_opt.webp';
+import fac6Img from '../assets/images/regenerated_image_1777733645280_opt.webp';
+import fac7Img from '../assets/images/regenerated_image_1784057664449.webp';
+import fac8Img from '../assets/images/regenerated_image_1784057669315.webp';
+import fac9Img from '../assets/images/regenerated_image_1784057672566.webp';
 
 export default function Home({ id }: { id: string }) {
   const navigate = useNavigate();
@@ -51,12 +51,12 @@ export default function Home({ id }: { id: string }) {
       "url": "https://vuela-icaas.com",
       "logo": "https://vuela-icaas.com/logo.png",
       "sameAs": [
-        "https://www.facebook.com/caas.cancun",
-        "https://www.instagram.com/caas.cancun"
+        "https://www.facebook.com/icaascancun",
+        "https://www.instagram.com/icaascancun"
       ],
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Av. Sayil, Smz 6, Central Sayil, Ofna 303",
+        "streetAddress": "Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak",
         "addressLocality": "Cancún",
         "addressRegion": "Quintana Roo",
         "postalCode": "77503",
@@ -64,7 +64,7 @@ export default function Home({ id }: { id: string }) {
       },
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+52-998-321-4712",
+        "telephone": "+52-998-874-5882",
         "contactType": "admissions",
         "areaServed": "MX",
         "availableLanguage": "Spanish"
@@ -182,7 +182,7 @@ export default function Home({ id }: { id: string }) {
       duracion: "24 Hrs. Teoría / 20 Hrs. Simulador",
       paquetes: [],
       image: a320Img,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Introducci%C3%B3n%20al%20A320."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Introducci%C3%B3n%20al%20A320."
     },
     {
       id: "ejecutivo",
@@ -209,7 +209,7 @@ export default function Home({ id }: { id: string }) {
       duracion: "8 horas en dos días",
       paquetes: [],
       image: ejecutivoImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Sobrecargo%20Ejecutivo."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Sobrecargo%20Ejecutivo."
     },
     {
       id: "crm",
@@ -230,7 +230,7 @@ export default function Home({ id }: { id: string }) {
       duracion: "8 Hrs.",
       paquetes: [],
       image: genericImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
     },
     {
       id: "cfit",
@@ -251,7 +251,7 @@ export default function Home({ id }: { id: string }) {
       duracion: "8 Hrs.",
       paquetes: [],
       image: genericImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
     },
     {
       id: "alar",
@@ -272,7 +272,7 @@ export default function Home({ id }: { id: string }) {
       duracion: "8 Hrs.",
       paquetes: [],
       image: genericImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
     },
     {
       id: "hora-de-simulador",
@@ -289,7 +289,7 @@ export default function Home({ id }: { id: string }) {
         { label: "A partir de la 6ta hora", price: "$900 p/hora" }
       ],
       image: horaSimuladorImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
     },
     {
       id: "simulador-vr",
@@ -306,7 +306,7 @@ export default function Home({ id }: { id: string }) {
         { label: "A partir de la 6ta hora", price: "$1,000 p/hora" }
       ],
       image: simuladorVRImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
     }
   ];
 
@@ -339,7 +339,7 @@ export default function Home({ id }: { id: string }) {
       ],
       duration: "Escolarizado (L-V) 6 meses / Sabatino 10 meses",
       image: sobrecargoImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Sobrecargo%20de%20Aviaci%C3%B3n."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Sobrecargo%20de%20Aviaci%C3%B3n."
     },
     {
       id: "oficial",
@@ -378,7 +378,7 @@ export default function Home({ id }: { id: string }) {
       ],
       duration: "Escolarizado (L-V) 7 meses / Sabatino 10 meses",
       image: oficialImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Oficial%20de%20Operaciones."
+      whatsapp: "https://wa.me/529988745882?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Oficial%20de%20Operaciones."
     }
   ];
 
@@ -557,7 +557,7 @@ export default function Home({ id }: { id: string }) {
                     </ul>
                  </div>
                  <a 
-                    href={(selectedCareer as any).whatsapp || "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n."} 
+                    href={(selectedCareer as any).whatsapp || "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n."} 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="shrink-0 text-center bg-primary text-white px-5 py-3 sm:px-6 sm:py-4 md:px-10 md:py-5 rounded-xl font-black uppercase text-[8px] md:text-[10px] tracking-[0.2em] shadow-primary-glow hover:scale-105 transition-transform"
@@ -645,7 +645,7 @@ export default function Home({ id }: { id: string }) {
             </p>
             <div className="flex flex-row justify-center gap-3 sm:gap-4 w-full sm:w-auto">
               <a
-                href="https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n."
+                href="https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-primary text-white px-4 py-3 sm:px-8 sm:py-4 rounded-lg font-bold uppercase tracking-widest text-[10px] sm:text-xs flex items-center justify-center gap-2 hover:bg-primary/90 transition-all shadow-primary-glow flex-1 sm:flex-none"
@@ -690,7 +690,7 @@ export default function Home({ id }: { id: string }) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
             {/* CTA 1: WhatsApp Informes */}
             <motion.a 
-               href="https://wa.me/529987510172?text=Hola!%20Me%20interesa%20obtener%20informes%20completos%20de%20las%20carreras%20de%20ICAAS%20Aviaci%C3%B3n."
+               href="https://wa.me/529988745882?text=Hola!%20Me%20interesa%20obtener%20informes%20completos%20de%20las%20carreras%20de%20ICAAS%20Aviaci%C3%B3n."
                target="_blank" 
                rel="noopener noreferrer"
                whileHover={{ y: -6, scale: 1.02 }}
@@ -742,7 +742,7 @@ export default function Home({ id }: { id: string }) {
 
             {/* CTA 3: Visitas Presenciales */}
             <motion.a 
-               href="https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20visita%20para%20conocer%20sus%20instalaciones%20y%20el%20simulador%20en%20Canc%C3%BAn."
+               href="https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20visita%20para%20conocer%20sus%20instalaciones%20y%20el%20simulador%20en%20Canc%C3%BAn."
                target="_blank" 
                rel="noopener noreferrer"
                whileHover={{ y: -6, scale: 1.02 }}
@@ -843,7 +843,7 @@ export default function Home({ id }: { id: string }) {
                   Conoce la opción de comenzar a pagar antes del inicio del curso y distribuir el costo de tu formación.
                 </p>
                 <a
-                  href="https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20conocer%20el%20plan%20especial%20de%20pagos%20para%20mi%20carrera."
+                  href="https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20conocer%20el%20plan%20especial%20de%20pagos%20para%20mi%20carrera."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-white text-primary px-6 py-4 rounded-xl font-black uppercase text-xs tracking-widest hover:bg-neutral hover:text-secondary transition-all shadow-lg flex items-center gap-2"
@@ -906,7 +906,7 @@ export default function Home({ id }: { id: string }) {
                   <p className="text-secondary font-bold text-sm md:text-base italic text-center md:text-left">Consulta términos y condiciones de cada convenio con nuestro equipo de admisiones.</p>
                </div>
                <a 
-                  href="https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20los%20convenios%20y%20los%20beneficios%20de%20ser%20ICAAS." 
+                  href="https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20saber%20m%C3%A1s%20sobre%20los%20convenios%20y%20los%20beneficios%20de%20ser%20ICAAS." 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="bg-secondary text-white px-8 py-3 rounded-xl font-black uppercase text-[10px] tracking-widest hover:bg-primary transition-colors whitespace-nowrap shadow-xl"
@@ -1031,9 +1031,9 @@ export default function Home({ id }: { id: string }) {
                 <ContactInfoCard 
                   icon={<Phone className="text-primary size-5" />}
                   title="Llámanos / WhatsApp"
-                  detail="998 751 0172"
-                  sub="Lun - Vie, 9am - 6pm"
-                  href="https://wa.me/529987510172"
+                  detail="998 874 5882"
+                  sub="Todos los días, 8am - 6pm"
+                  href="https://wa.me/529988745882"
                 />
                 <ContactInfoCard 
                   icon={<Mail className="text-primary size-5" />}
@@ -1120,9 +1120,9 @@ export default function Home({ id }: { id: string }) {
                   <h3 className="text-2xl font-black text-white mb-4 italic">ICAAS</h3>
                   <p className="text-[10px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
                   <div className="flex flex-col gap-3">
-                    <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
+                    <a href="https://wa.me/529988745882" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                       <Phone size={16} className="text-primary" />
-                      998 751 0172
+                      998 874 5882
                     </a>
                     <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                        <MapPin size={16} className="text-primary" />
