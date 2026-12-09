@@ -64,7 +64,7 @@ export default function Home({ id }: { id: string }) {
       },
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+52-998-874-5882",
+        "telephone": "+52-998-751-0172",
         "contactType": "admissions",
         "areaServed": "MX",
         "availableLanguage": "Spanish"

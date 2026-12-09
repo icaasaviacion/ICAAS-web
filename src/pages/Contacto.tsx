@@ -24,7 +24,7 @@ export default function Contacto({ id }: { id: string }) {
       "mainEntity": {
         "@type": "EducationalOrganization",
         "name": "ICAAS Aviación",
-        "telephone": "+52-998-874-5882",
+        "telephone": "+52-998-751-0172",
         "email": "hola@vuela-caas.com",
         "address": {
           "@type": "PostalAddress",

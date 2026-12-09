@@ -71,7 +71,7 @@ export default function Footer({ id }: { id: string }) {
             </li>
             <li className="flex items-center gap-3">
               <Phone size={20} className="text-primary shrink-0" />
-              <span>+52 998 874 5882</span>
+              <span>+52 998 751 0172</span>
             </li>
             <li className="flex items-center gap-3">
               <Mail size={20} className="text-primary shrink-0" />
