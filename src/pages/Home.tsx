@@ -10,6 +10,7 @@ import {
 import { LazyMap } from '../components/LazyMap';
 import { LoadWhenVisible } from '../components/LoadWhenVisible';
 import { trackEvent } from '../lib/analytics';
+import { OPCIONES_FORMULARIO } from '../data/opciones-formulario';
 
 // El bloque del blog trae el texto de todos los artículos: se descarga solo al acercarse a esa sección
 const HomeBlogPreview = lazy(() => import('../components/HomeBlogPreview'));
@@ -714,21 +715,21 @@ export default function Home({ id }: { id: string }) {
                   icon={<Phone className="text-primary size-5" />}
                   title="Llámanos / WhatsApp"
                   detail="998 751 0172"
-                  sub="Todos los días, 8am - 6pm"
+                  sub="Todos los días, 8:00 a 18:00"
                   href="https://wa.me/529987510172"
                 />
                 <ContactInfoCard 
                   icon={<Mail className="text-primary size-5" />}
                   title="Escríbenos"
                   detail="hola@vuela-caas.com"
-                  sub="Respuesta rápida"
+                  sub="Te respondemos en horario de atención"
                   href="mailto:hola@vuela-caas.com"
                 />
                 <ContactInfoCard 
                   icon={<MapPin className="text-primary size-5" />}
                   title="Visítanos"
                   detail="Pabellón Bonampak"
-                  sub="Locales 205-206, Cancún"
+                  sub="Lunes a viernes, 8:00 a 15:00"
                   href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
                 />
              </div>
@@ -759,15 +760,13 @@ export default function Home({ id }: { id: string }) {
                         <label htmlFor="home-curso" className="text-[11px] uppercase font-black tracking-widest text-gray-500 px-1">Carrera o curso de interés</label>
                         <select id="home-curso" name="curso" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-base appearance-none" required defaultValue="">
                            <option value="" disabled>Selecciona una opción</option>
-                           <optgroup label="Carreras">
-                             <option value="Sobrecargo de Aviación">Sobrecargo de Aviación</option>
-                             <option value="Oficial de Operaciones">Oficial de Operaciones</option>
-                           </optgroup>
-                           <optgroup label="Cursos">
-                             <option value="Sobrecargo Ejecutivo">Sobrecargo Ejecutivo</option>
-                             <option value="Simulador VR">Simulador VR</option>
-                             <option value="Hora de Simulador">Hora de Simulador</option>
-                           </optgroup>
+                           {OPCIONES_FORMULARIO.map((g) => (
+                             <optgroup key={g.grupo} label={g.grupo}>
+                               {g.opciones.map((o) => (
+                                 <option key={o} value={o}>{o}</option>
+                               ))}
+                             </optgroup>
+                           ))}
                         </select>
                      </div>
                      <div className="flex flex-col gap-1.5 md:col-span-2">
