@@ -3,20 +3,30 @@ import { useParams, useNavigate } from 'react-router-dom';
 import cursosSeo from '../data/cursos-seo.json';
 import { motion, AnimatePresence } from 'motion/react';
 import { useSEO } from '../hooks/useSEO';
-import {   Plane, ShieldCheck, Target, Users, Sparkles, Zap, 
-  Clock, ArrowRight, CheckCircle2, X, Phone, MessageCircle, 
-  HelpCircle, GraduationCap, Award, FileText, CheckCircle, 
-  Activity, BookOpen, ShieldAlert, BadgeInfo, Layers, ClipboardList,
-  MapPin, ChevronDown
+import {
+  Plane, Users, Sparkles, Zap, Clock, ArrowRight, CheckCircle2, X, Phone, MessageCircle,
+  HelpCircle, GraduationCap, Award, CheckCircle, Activity, BookOpen, ShieldAlert,
+  BadgeInfo, Layers, ClipboardList, MapPin, ChevronDown
 } from 'lucide-react';
 import { LazyMap } from '../components/LazyMap';
 
 // Import image assets
 import a320Img from '../assets/images/cabina-airbus-a320-curso-introduccion.webp';
 import ejecutivoImg from '../assets/images/sobrecargo-ejecutivo-aviacion-privada.webp';
-import genericImg from '../assets/images/logo-icaas-aviacion-cancun.webp';
+import aulaImg from '../assets/images/aula-escuela-de-aviacion-cancun.webp';
+import garminImg from '../assets/images/entrenador-sintetico-garmin-g1000.webp';
+import panelImg from '../assets/images/entrenador-sintetico-panel-de-instrumentos.webp';
 import simuladorVRImg from '../assets/images/simulador-de-realidad-virtual-vuelo-icaas.webp';
 import horaSimuladorImg from '../assets/images/entrenador-sintetico-de-vuelo-icaas-cancun.webp';
+
+// Versiones reducidas para las tarjetas (las completas se usan en la ficha)
+import a320Thumb from '../assets/images/small/cabina-airbus-a320-curso-introduccion-800.webp';
+import ejecutivoThumb from '../assets/images/small/sobrecargo-ejecutivo-aviacion-privada-800.webp';
+import simuladorVRThumb from '../assets/images/small/simulador-de-realidad-virtual-vuelo-icaas-800.webp';
+import horaSimuladorThumb from '../assets/images/small/entrenador-sintetico-de-vuelo-icaas-cancun-800.webp';
+import aulaThumb from '../assets/images/small/aula-escuela-de-aviacion-cancun-640.webp';
+import garminThumb from '../assets/images/small/entrenador-sintetico-garmin-g1000-640.webp';
+import panelThumb from '../assets/images/small/entrenador-sintetico-panel-de-instrumentos-640.webp';
 
 interface CourseType {
   id: string;
@@ -37,6 +47,7 @@ interface CourseType {
   paquetes?: { label: string; price: string }[];
   nota?: string;
   image: string;
+  thumb: string;
   whatsapp: string;
   proximamente?: boolean;
 }
@@ -88,6 +99,7 @@ export default function Cursos({ id }: { id: string }) {
       duracion: "24 h Teoría / 20 h Simulador de Vuelo",
       paquetes: [],
       image: a320Img,
+      thumb: a320Thumb,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20Introducci%C3%B3n%20al%20A320.",
       proximamente: true
     },
@@ -106,7 +118,7 @@ export default function Cursos({ id }: { id: string }) {
         "Excelente presentación, actitud de servicio impecable y discreción"
       ],
       description: "Especialización para sobrecargos que desean ingresar al mundo de la aviación privada de lujo. Aprende los protocolos más exigentes de servicio VIP y atención a pasajeros de alto perfil.",
-      overviewDescription: "Este exclusivo taller te brinda una preparación robusta en el dinámico ecosistema de los vuelos de negocios, yates voladores y aviación corporativa de ultra lujo. Brindarás un servicio personalizado de clase mundial, gestionando desde la logística de catering gourmand internacional, selección y servicio de maridaje fino, hasta los más estrictos estándares de etiqueta y discreción corporativa requeridos por los clientes VIP.",
+      overviewDescription: "Este exclusivo taller te brinda una preparación robusta en el mundo de los vuelos de negocios y la aviación corporativa de lujo. Brindarás un servicio personalizado de clase mundial, gestionando desde la logística de catering gourmet internacional, selección y servicio de maridaje fino, hasta los estándares de etiqueta y discreción corporativa requeridos por los clientes VIP.",
       puntosImportantes: [
         "Comprensión de las diferencias clave entre aviación de línea comercial y ejecutiva.",
         "Protocolo, etiqueta y refinamiento de primer nivel nacional e internacional.",
@@ -128,6 +140,7 @@ export default function Cursos({ id }: { id: string }) {
       duracion: "8 horas presenciales intensivas",
       paquetes: [],
       image: ejecutivoImg,
+      thumb: ejecutivoThumb,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Sobrecargo%20Ejecutivo."
     },
 
@@ -146,7 +159,7 @@ export default function Cursos({ id }: { id: string }) {
         "Cumplimiento de programas periódicos conforme a requerimientos de seguridad"
       ],
       description: "El programa CRM desarrollado en ICAAS enseña el dominio de habilidades no técnicas fundamentales para prevenir incidentes y reaccionar de forma coordinada, enfocándose en la interacción humana óptima.",
-      overviewDescription: "El adiestramiento periódico de Crew Resource Management (Manejo de Recursos de Tripulación) se enfoca en perfeccionar la comunicación asertiva, el liderazgo situacional, el manejo del estrés y la minimización activa del error humano. Estudiarás la dinámica colectiva de cabina mediante casos prácticos que te ayudarán a evitar la cadena de errores antes de que comprometan la seguridad vial.",
+      overviewDescription: "El adiestramiento periódico de Crew Resource Management (Manejo de Recursos de Tripulación) se enfoca en perfeccionar la comunicación asertiva, el liderazgo situacional, el manejo del estrés y la minimización activa del error humano. Estudiarás la dinámica colectiva de cabina mediante casos prácticos que te ayudarán a evitar la cadena de errores antes de que comprometan la seguridad operacional.",
       puntosImportantes: [
         "Aplicar técnicas confiables de comunicación y coordinación en el área de trabajo aérea.",
         "Gestionar con éxito los picos de carga de trabajo mediante delegación eficaz.",
@@ -159,13 +172,14 @@ export default function Cursos({ id }: { id: string }) {
         "Módulo 1: Factores Humanos, Error Humano y Modelos de Barreras (SHEL / Queso Suizo)",
         "Módulo 2: Técnicas de Liderazgo, Sinergia Cruzada y Toma de Decisiones en Cabina",
         "Módulo 3: Conciencia Situacional: Detección, Pérdida y Recuperación del Entorno",
-        "Módulo 4: Estrés, Fatiga Crónica y de Vuelo (Mitigación Operational en Cabina)",
+        "Módulo 4: Estrés, Fatiga Crónica y de Vuelo (Mitigación Operacional en Cabina)",
         "Módulo 5: Casos de Estudio Históricos: El Análisis de las Cajas Negras"
       ],
       entrenamiento: "Análisis de cajas negras y recreación de dinámicas en cabina de vuelo.",
       duracion: "8 horas teórico-prácticas",
       paquetes: [],
-      image: genericImg,
+      image: aulaImg,
+      thumb: aulaThumb,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20CRM.",
       proximamente: true
     },
@@ -177,12 +191,12 @@ export default function Cursos({ id }: { id: string }) {
       categoryLabel: "Curso Periódico para Personal de Vuelo",
       fichaCode: "ICAAS-AD-CFIT",
       format: "Instrucción teórica y simulación táctica en entrenadores de vuelo",
-      targetAudience: "Pilotos estudiantiles en fase de instrumentos (IFR), pilotos comerciales de ala fija que requieren actualizar sus conocimientos de prevención de colisiones terrestres bajo normativa vigente.",
+      targetAudience: "Alumnos pilotos en fase de instrumentos (IFR), pilotos comerciales de ala fija que requieren actualizar sus conocimientos de prevención de colisiones terrestres bajo normativa vigente.",
       requirements: [
         "Licencia de piloto privado o comercial (estudiante o egresado)"
       ],
       description: "El programa CFIT proporciona al alumno los procedimientos de seguridad crítica necesarios para evitar impactos involuntarios de una aeronave controlable contra los obstáculos terrestres.",
-      overviewDescription: "El curso de Vuelo Controlado contra el Terreno (CFIT) proporciona un conocimiento integral de los factores de riesgo físicos y operativos que causan impactos involuntarios en elevaciones geográficas. Integra el funcionamiento de los sistemas satélites de información (GPWS), interpretación fina de cartas instrumentales complejas y maniobras de escape estandarizadas en situaciones críticas.",
+      overviewDescription: "El curso de Vuelo Controlado contra el Terreno (CFIT) proporciona un conocimiento integral de los factores de riesgo físicos y operativos que causan impactos involuntarios en elevaciones geográficas. Integra el funcionamiento de los sistemas de alerta de proximidad al terreno (GPWS/TAWS), la interpretación de cartas instrumentales y maniobras de escape estandarizadas en situaciones críticas.",
       puntosImportantes: [
         "Identificar y analizar los desencadenantes históricos en un accidente operacional CFIT.",
         "Interpretar e integrar alarmas sonoras y visuales avanzadas de sistemas TAWS / GPWS.",
@@ -200,7 +214,8 @@ export default function Cursos({ id }: { id: string }) {
       entrenamiento: "Maniobras evasivas simuladas en condiciones de visibilidad cero.",
       duracion: "8 horas teórico-prácticas",
       paquetes: [],
-      image: genericImg,
+      image: garminImg,
+      thumb: garminThumb,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20CFIT.",
       proximamente: true
     },
@@ -212,16 +227,16 @@ export default function Cursos({ id }: { id: string }) {
       categoryLabel: "Curso Periódico para Personal de Vuelo",
       fichaCode: "ICAAS-AD-ALAR",
       format: "Clases técnicas dinámicas y ejercicios de aproximación estables en cabina de simulación",
-      targetAudience: "Pilotos de todos los rangos (estudiantes, privados o de línea aerocomercial) enfocados en blindar la fase de aproximación, descenso y toque final ante contingencias operativas.",
+      targetAudience: "Pilotos de todos los rangos (estudiantes, privados o de línea aerocomercial) que buscan reforzar la seguridad en la aproximación, el descenso y el aterrizaje.",
       requirements: [
         "Tener conocimientos de navegación e interpretación de aproximaciones básicas"
       ],
       description: "El programa ALAR tiene como propósito fundamental reducir los índices de siniestralidad en las fases más complejas del vuelo: la aproximación instrumental y el aterrizaje en pista.",
-      overviewDescription: "Los mayores rangos de riesgos y accidentes se concentran en las fases de aproximación y toma de contacto en pista. ALAR enseña la estricta aplicación de la Regla de Oro de la Aproximación Estabilizada (altitud, velocidad, empuje, flujos lógicos), identificando oportunamente desvíos climatológicos o técnicos para ordenar un escape inmediato con decisión blindada.",
+      overviewDescription: "Los mayores rangos de riesgos y accidentes se concentran en las fases de aproximación y toma de contacto en pista. ALAR enseña la estricta aplicación de la Regla de Oro de la Aproximación Estabilizada (altitud, velocidad, empuje, flujos lógicos), identificando a tiempo desvíos meteorológicos o técnicos para decidir con oportunidad una aproximación frustrada.",
       puntosImportantes: [
         "Estudio preventivo de factores de error en los umbrales de pista.",
         "La Regla de Aproximación Estabilizada de la Flight Safety Foundation.",
-        "Ejecución ágil, segura y blindada de la aproximación frustrada (Go-Around) en segundos.",
+        "Ejecución segura y oportuna de la aproximación frustrada (Go-Around).",
         "Definición y comunicación asertiva del rol de monitoreo del Pilot Monitoring (PM)."
       ],
       planEstudios: [
@@ -229,19 +244,20 @@ export default function Cursos({ id }: { id: string }) {
         "Módulo 2: Monitoreo Activo (PM) y Altitudes de Decisión (DA/MDA)",
         "Módulo 3: Definición del Criterio de Estabilización Técnica: 5 Claves Indispensables",
         "Módulo 4: Gestión de Viento Cruzado, Turbulencia de Estela y Pistas de Baja Adherencia",
-        "Módulo 5: Toma de Decisiones Técnicas del Go-Around (Teoría de Blindaje de Cabina)"
+        "Módulo 5: Toma de Decisiones del Go-Around"
       ],
       entrenamiento: "Resolución de desestabilizaciones extremas mediante entrenamiento procedimental.",
       duracion: "8 horas",
       paquetes: [],
-      image: genericImg,
+      image: panelImg,
+      thumb: panelThumb,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20ALAR.",
       proximamente: true
     },
     {
       id: "hora-de-simulador",
       title: "Entrenador sintético de vuelo",
-      tagline: "Entrenamiento de Vuelo Homologado",
+      tagline: "Entrenador sintético de vuelo",
       category: 'aficionados',
       categoryLabel: "Simulación & Práctica para Aficionados",
       fichaCode: "ICAAS-SIM-STD",
@@ -250,11 +266,11 @@ export default function Cursos({ id }: { id: string }) {
       requirements: [
         "Programación agendada con anticipación vía coordinación de ICAAS"
       ],
-      description: "Acelera y despega en nuestros sofisticados entrenadores sintéticos de vuelo. Experimenta el realismo absoluto con escenarios meteorológicos reales, fallas controladas y planes de vuelo simulados guiados por pilotos asesores de ICAAS.",
-      overviewDescription: "Practica y perfecciona los procedimientos de vuelo por instrumentos mediante sesiones guiadas por instructores especializados. Utiliza equipos de última generación que recrean escenarios operacionales complejos y situaciones reales de vuelo, permitiéndote fortalecer tus habilidades en un entorno seguro y controlado. Ya sea para mantener tu nivel de competencia o disfrutar de la aviación como aficionado, esta experiencia está diseñada para ti.",
+      description: "Despega en nuestro entrenador sintético de vuelo. Practica con escenarios meteorológicos reales, fallas controladas y planes de vuelo simulados, guiado por pilotos asesores de ICAAS.",
+      overviewDescription: "Practica y perfecciona los procedimientos de vuelo por instrumentos mediante sesiones guiadas por instructores especializados. Utiliza un equipo que recrea escenarios operacionales y situaciones reales de vuelo, permitiéndote fortalecer tus habilidades en un entorno seguro y controlado. Ya sea para mantener tu nivel de competencia o disfrutar de la aviación como aficionado, esta experiencia está diseñada para ti.",
       puntosImportantes: [
         "Configuración activa de clima extremo: tormentas, vientos cruzados, niebla cerrada.",
-        "Familiarización instrumental, radio Navegación y gestión de cartas Jeppesen.",
+        "Familiarización instrumental, radionavegación y gestión de cartas Jeppesen.",
         "Práctica guiada en situaciones de fallo y contingencias extremas.",
         "Capitanes asesores para guiarte en cada briefing y enriquecer tu aprendizaje."
       ],
@@ -266,11 +282,12 @@ export default function Cursos({ id }: { id: string }) {
       ],
       duracion: "Por hora o bloque de adiestramiento",
       paquetes: [
-        { label: "Adiestramiento de 1 hora", price: "$1,200 MXN / hr" },
-        { label: "Bloque técnico de 5 horas", price: "$1,000 MXN / hr" },
-        { label: "Paquete a partir de la 6ta hora", price: "$900 MXN / hr" }
+        { label: "1 hora", price: "$1,200 MXN / hr" },
+        { label: "Bloque de 5 horas ($5,000 MXN en total)", price: "$1,000 MXN / hr" },
+        { label: "A partir de la 6.ª hora", price: "$900 MXN / hr" }
       ],
       image: horaSimuladorImg,
+      thumb: horaSimuladorThumb,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
     },
     {
@@ -302,11 +319,12 @@ export default function Cursos({ id }: { id: string }) {
       ],
       duracion: "Sesiones de 1 hora",
       paquetes: [
-        { label: "1 hora de inmersión VR", price: "$1,400 MXN / hr" },
-        { label: "Bloque especial de 5 horas VR", price: "$1,200 MXN / hr" },
-        { label: "A partir de la 6ta hora de vuelo VR", price: "$1,000 MXN / hr" }
+        { label: "1 hora", price: "$1,400 MXN / hr" },
+        { label: "Bloque de 5 horas ($6,000 MXN en total)", price: "$1,200 MXN / hr" },
+        { label: "A partir de la 6.ª hora", price: "$1,000 MXN / hr" }
       ],
       image: simuladorVRImg,
+      thumb: simuladorVRThumb,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20Simulador%20VR."
     }
   ];
@@ -378,20 +396,20 @@ export default function Cursos({ id }: { id: string }) {
     <div id={id} className="pt-28 md:pt-36 pb-24 bg-gradient-to-b from-[#0F1115] via-[#161922] to-[#0A0B0D] min-h-screen text-white relative overflow-hidden">
       
       {/* Background Ambience */}
-      <div className="absolute top-0 right-0 w-[450px] h-[450px] bg-primary/10 rounded-full blur-[140px] pointer-events-none animate-pulse" />
+      <div className="absolute top-0 right-0 w-[450px] h-[450px] bg-primary/10 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute top-1/2 left-0 w-[350px] h-[350px] bg-[#1877F2]/8 rounded-full blur-[120px] pointer-events-none" />
 
       {/* Header Container */}
       <div className="max-w-5xl mx-auto px-6 mb-16 relative z-10 flex flex-col items-center text-center">
         <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/20 rounded-full px-4 py-1.5 w-fit">
-          <Zap size={14} className="animate-pulse" />
-          <span className="text-[9px] font-black uppercase tracking-[0.2em]">Programas de Adiestramiento e Innovación</span>
+          <Zap size={14} />
+          <span className="text-[11px] font-black uppercase tracking-[0.2em]">Programas de Adiestramiento e Innovación</span>
         </div>
         <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tighter leading-tight mb-6 uppercase">
           Cursos y <span className="text-primary italic">especialización.</span>
         </h1>
         <p className="text-gray-400 max-w-2xl text-sm sm:text-base leading-relaxed">
-          Expande tus capacidades técnicas, prepárate para los exigentes filtros de reclutamiento de aerolínea comercial, o especialízate en el sector ejecutivo. Brindamos programas con entrenadores sintéticos de última generación en Cancún.
+          Expande tus capacidades técnicas, prepárate para los exigentes filtros de reclutamiento de aerolínea comercial, o especialízate en el sector ejecutivo. En Cancún contamos con entrenador sintético de vuelo y simulador de realidad virtual.
         </p>
       </div>
 
@@ -406,7 +424,7 @@ export default function Cursos({ id }: { id: string }) {
               1. Cursos de Especialización Profesional
             </h2>
             <p className="text-gray-400 text-xs sm:text-sm mt-0.5">
-              Programas insignia diseñados para liderar en cabinas de aviación comercial y aviación ejecutiva de alta gama.
+              Programas para crecer en la aviación comercial y en la aviación ejecutiva.
             </p>
           </div>
         </div>
@@ -423,25 +441,26 @@ export default function Cursos({ id }: { id: string }) {
             >
               <div className="relative h-56 sm:h-64 w-full overflow-hidden bg-neutral-900">
                 <img
-                  src={course.image}
+                  src={course.thumb}
                   alt={course.title}
+                  width={800}
+                  height={533}
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  fetchPriority="high"
                   decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#12151d] via-transparent to-black/35" />
                 
                 {course.proximamente ? (
-                  <span className="absolute top-4 right-4 bg-amber-500 text-black text-[8px] font-black tracking-widest px-3 py-1.5 rounded-full uppercase shadow-lg shadow-black/40 flex items-center gap-1">
+                  <span className="absolute top-4 right-4 bg-amber-500 text-black text-[10px] font-black tracking-widest px-3 py-1.5 rounded-full uppercase shadow-lg shadow-black/40 flex items-center gap-1">
                     <Sparkles size={11} className="text-black" /> PRÓXIMAMENTE
                   </span>
                 ) : (
-                  <span className="absolute top-4 right-4 bg-primary text-white text-[8px] font-black tracking-widest px-3 py-1.5 rounded-full uppercase shadow-lg shadow-black/40">
+                  <span className="absolute top-4 right-4 bg-primary text-white text-[10px] font-black tracking-widest px-3 py-1.5 rounded-full uppercase shadow-lg shadow-black/40">
                     ESPECIALIDAD
                   </span>
                 )}
 
-                <span className="absolute bottom-4 left-4 bg-black/75 backdrop-blur-md text-[9px] font-bold text-gray-200 px-3.5 py-1.5 rounded-lg border border-white/5 uppercase tracking-wider">
+                <span className="absolute bottom-4 left-4 bg-black/75 backdrop-blur-md text-[11px] font-bold text-gray-200 px-3.5 py-1.5 rounded-lg border border-white/5 uppercase tracking-wider">
                   {course.tagline}
                 </span>
               </div>
@@ -450,7 +469,7 @@ export default function Cursos({ id }: { id: string }) {
                 <div className="mb-6">
                   <div className="flex items-center gap-2 mb-2">
                     {course.proximamente && (
-                      <span className="text-[8px] font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded">
                         Próximamente disponible
                       </span>
                     )}
@@ -465,7 +484,7 @@ export default function Cursos({ id }: { id: string }) {
 
                 <div className="flex items-center justify-between pt-4 border-t border-white/5">
                   <div className="flex flex-col">
-                    <span className="text-[8px] uppercase tracking-wider text-gray-400">Duración Estructurada</span>
+                    <span className="text-[10px] uppercase tracking-wider text-gray-400">Duración</span>
                     <span className="text-xs font-black text-white flex items-center gap-1.5 mt-0.5">
                       <Clock size={12} className="text-primary" /> {course.duracion}
                     </span>
@@ -473,9 +492,9 @@ export default function Cursos({ id }: { id: string }) {
 
                   <button
                     onClick={() => openCourse(course)}
-                    className="bg-primary text-white hover:bg-secondary rounded-xl px-5 py-3 text-[9px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5 shadow-md shadow-primary/20"
+                    className="bg-primary text-white hover:bg-secondary rounded-xl px-5 py-3 text-[11px] font-black uppercase tracking-widest transition-all flex items-center gap-1.5 shadow-md shadow-primary/20"
                   >
-                    Ficha Técnica <ArrowRight size={12} />
+                    Ver ficha <ArrowRight size={12} />
                   </button>
                 </div>
               </div>
@@ -495,7 +514,7 @@ export default function Cursos({ id }: { id: string }) {
               2. Cursos Periódicos para Personal de Vuelo
             </h2>
             <p className="text-gray-400 text-xs sm:text-sm mt-0.5">
-              Refuerza el control operativo de tu tripulación con nuestros bloques reglamentarios de adiestramiento aprobados y alineados a la normativa vigente.
+              Cursos periódicos de adiestramiento para tripulaciones y personal de operaciones, alineados a la normativa vigente.
             </p>
           </div>
         </div>
@@ -512,22 +531,24 @@ export default function Cursos({ id }: { id: string }) {
             >
               <div className="relative h-48 w-full overflow-hidden bg-neutral-900">
                 <img
-                  src={course.image}
+                  src={course.thumb}
                   alt={course.title}
+                  width={800}
+                  height={533}
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  fetchPriority="low"
+                  loading="lazy"
                   decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#12151d] via-transparent to-black/20" />
 
                 {course.proximamente && (
-                  <span className="absolute top-3.5 right-3.5 flex items-center gap-1 bg-amber-500 text-black text-[8px] font-black tracking-widest px-2.5 py-1 rounded-full uppercase shadow-lg shadow-black/40">
+                  <span className="absolute top-3.5 right-3.5 flex items-center gap-1 bg-amber-500 text-black text-[10px] font-black tracking-widest px-2.5 py-1 rounded-full uppercase shadow-lg shadow-black/40">
                     <Sparkles size={10} className="text-black" />
                     PRÓXIMAMENTE
                   </span>
                 )}
 
-                <span className="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md text-[9px] font-bold text-gray-300 px-3 py-1 rounded-md border border-white/5 uppercase tracking-wider">
+                <span className="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md text-[11px] font-bold text-gray-300 px-3 py-1 rounded-md border border-white/5 uppercase tracking-wider">
                   {course.tagline}
                 </span>
               </div>
@@ -535,11 +556,11 @@ export default function Cursos({ id }: { id: string }) {
               <div className="p-6 flex-grow flex flex-col justify-between">
                 <div className="mb-6">
                   <div className="flex items-center gap-2 mb-2">
-                    <span className="text-[8px] font-mono tracking-wider bg-white/5 text-gray-400 border border-white/5 px-2 py-0.5 rounded">
+                    <span className="text-[10px] font-mono tracking-wider bg-white/5 text-gray-400 border border-white/5 px-2 py-0.5 rounded">
                       {course.fichaCode}
                     </span>
                     {course.proximamente && (
-                      <span className="text-[8px] font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded">
+                      <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 rounded">
                         Próximamente
                       </span>
                     )}
@@ -554,7 +575,7 @@ export default function Cursos({ id }: { id: string }) {
 
                 <div className="flex items-center justify-between pt-4 border-t border-white/5">
                   <div className="flex flex-col">
-                    <span className="text-[8px] uppercase tracking-wider text-gray-500">Duración</span>
+                    <span className="text-[10px] uppercase tracking-wider text-gray-500">Duración</span>
                     <span className="text-xs font-bold text-white flex items-center gap-1 mt-0.5">
                       <Clock size={12} className="text-primary" /> {course.duracion}
                     </span>
@@ -562,9 +583,9 @@ export default function Cursos({ id }: { id: string }) {
 
                   <button
                     onClick={() => openCourse(course)}
-                    className="bg-white/10 text-white hover:bg-primary rounded-xl px-4 py-2.5 text-[9px] font-black uppercase tracking-wider transition-all flex items-center gap-1.5"
+                    className="bg-white/10 text-white hover:bg-primary rounded-xl px-4 py-2.5 text-[11px] font-black uppercase tracking-wider transition-all flex items-center gap-1.5"
                   >
-                    Detalles <ArrowRight size={12} />
+                    Ver ficha <ArrowRight size={12} />
                   </button>
                 </div>
               </div>
@@ -584,7 +605,7 @@ export default function Cursos({ id }: { id: string }) {
               3. Para Aficionados a la Aviación
             </h2>
             <p className="text-gray-400 text-xs sm:text-sm mt-0.5">
-              Experimenta la sensación de volar en nuestros modernos simuladores de última generación y Realidad Virtual, ideal para entusiastas y alumnos que deseen horas de práctica libre.
+              Vive la experiencia de volar en nuestro entrenador sintético de vuelo o en el simulador de realidad virtual. Para aficionados, curiosos y pilotos que quieren practicar.
             </p>
           </div>
         </div>
@@ -601,15 +622,17 @@ export default function Cursos({ id }: { id: string }) {
             >
               <div className="relative h-48 w-full overflow-hidden bg-neutral-900">
                 <img
-                  src={course.image}
+                  src={course.thumb}
                   alt={course.title}
+                  width={800}
+                  height={533}
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  fetchPriority="low"
+                  loading="lazy"
                   decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#12151d] via-transparent to-black/20" />
 
-                <span className="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md text-[9px] font-bold text-gray-300 px-3 py-1 rounded-md border border-white/5 uppercase tracking-wider">
+                <span className="absolute bottom-4 left-4 bg-black/60 backdrop-blur-md text-[11px] font-bold text-gray-300 px-3 py-1 rounded-md border border-white/5 uppercase tracking-wider">
                   {course.tagline}
                 </span>
               </div>
@@ -617,7 +640,7 @@ export default function Cursos({ id }: { id: string }) {
               <div className="p-6 flex-grow flex flex-col justify-between">
                 <div className="mb-6">
                   <div className="flex items-center gap-2 mb-2">
-                    <span className="text-[8px] font-mono tracking-wider bg-white/5 text-gray-400 border border-white/5 px-2 py-0.5 rounded">
+                    <span className="text-[10px] font-mono tracking-wider bg-white/5 text-gray-400 border border-white/5 px-2 py-0.5 rounded">
                       {course.fichaCode}
                     </span>
                   </div>
@@ -631,7 +654,7 @@ export default function Cursos({ id }: { id: string }) {
 
                 <div className="flex items-center justify-between pt-4 border-t border-white/5">
                   <div className="flex flex-col">
-                    <span className="text-[8px] uppercase tracking-wider text-gray-500">Duración</span>
+                    <span className="text-[10px] uppercase tracking-wider text-gray-500">Duración</span>
                     <span className="text-xs font-bold text-white flex items-center gap-1 mt-0.5">
                       <Clock size={12} className="text-primary" /> {course.duracion}
                     </span>
@@ -639,9 +662,9 @@ export default function Cursos({ id }: { id: string }) {
 
                   <button
                     onClick={() => openCourse(course)}
-                    className="bg-white/10 text-white hover:bg-primary rounded-xl px-4 py-2.5 text-[9px] font-black uppercase tracking-wider transition-all flex items-center gap-1.5"
+                    className="bg-white/10 text-white hover:bg-primary rounded-xl px-4 py-2.5 text-[11px] font-black uppercase tracking-wider transition-all flex items-center gap-1.5"
                   >
-                    Detalles <ArrowRight size={12} />
+                    Ver ficha <ArrowRight size={12} />
                   </button>
                 </div>
               </div>
@@ -671,15 +694,15 @@ export default function Cursos({ id }: { id: string }) {
               },
               {
                 question: "¿Qué validez oficial tienen estos cursos?",
-                answer: "Nuestros cursos están avalados bajo directrices formales por el centro de capacitación ICAAS corporativo. Al concluir exitosamente, recibes una constancia de adiestramiento y diploma que certifican tus nuevas habilidades y potencian de forma directa tu perfil laboral."
+                answer: "Al concluir el curso recibes una constancia de adiestramiento emitida por ICAAS, centro de capacitación aeronáutica con Permiso AFAC F-213."
               },
               {
                 question: "¿Ofrecen capacitación práctica con simuladores?",
-                answer: "Sí. Para programas avanzados y técnicos de alta exigencia, contamos con adiestramiento técnico presencial y tecnología de simulación de cabina que reproduce escenarios reales, brindando experiencia de vuelo interactiva."
+                answer: "Sí. En nuestras instalaciones de Cancún contamos con entrenador sintético de vuelo y simulador de realidad virtual para las prácticas."
               },
               {
                 question: "¿Cómo puedo inscribirme en un curso de aficionados o especialización?",
-                answer: "El proceso es muy sencillo e inmediato. Haz clic en 'Detalles' del curso que capture tu atención, consulta los requisitos de ingreso y presiona el botón de WhatsApp para chatear directamente con un asesor de admisiones de ICAAS, quien resolverá tus dudas e iniciará tu registro."
+                answer: "El proceso es muy sencillo e inmediato. Haz clic en «Ver ficha» del curso que te interese, consulta los requisitos de ingreso y presiona el botón de WhatsApp para chatear directamente con un asesor de admisiones de ICAAS, quien resolverá tus dudas e iniciará tu registro."
               }
             ].map((faq, index) => {
               const isOpen = openFAQIndex === index;
@@ -690,6 +713,7 @@ export default function Cursos({ id }: { id: string }) {
                 >
                   <button
                     onClick={() => setOpenFAQIndex(isOpen ? null : index)}
+                    aria-expanded={isOpen}
                     className="w-full px-6 py-5 text-left flex justify-between items-center gap-4 hover:bg-white/5 transition-colors"
                   >
                     <span className="font-extrabold text-sm sm:text-base text-white tracking-tight">{faq.question}</span>
@@ -810,15 +834,18 @@ export default function Cursos({ id }: { id: string }) {
                 {/* Hero section inside modal representing official document header */}
                 <div className="relative h-56 sm:h-72 bg-neutral-900">
                   <img
-                    src={selectedCourse.image}
+                    src={selectedCourse.thumb}
+                    srcSet={`${selectedCourse.thumb} 800w, ${selectedCourse.image} 1920w`}
+                    sizes="(min-width: 896px) 896px, 100vw"
                     alt={selectedCourse.title}
                     className="w-full h-full object-cover"
+                    decoding="async"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#141720] via-[#141720]/50 to-black/40" />
 
                   <div className="absolute bottom-6 left-6 pr-12 text-center w-[calc(100%-48px)] flex flex-col items-center">
                     {selectedCourse.proximamente ? (
-                      <span className="inline-flex items-center gap-1.5 bg-amber-500 text-black text-[9px] font-black px-3 py-1 rounded-full uppercase tracking-widest mb-2 shadow-lg">
+                      <span className="inline-flex items-center gap-1.5 bg-amber-500 text-black text-[11px] font-black px-3 py-1 rounded-full uppercase tracking-widest mb-2 shadow-lg">
                         <Sparkles size={11} /> Próximamente disponible
                       </span>
                     ) : (
@@ -837,7 +864,7 @@ export default function Cursos({ id }: { id: string }) {
                     <div className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-4 sm:p-5 flex items-start sm:items-center gap-3.5 text-left">
                       <Clock className="text-amber-400 size-6 shrink-0 mt-0.5 sm:mt-0" />
                       <div>
-                        <span className="text-[9px] font-black text-amber-400 uppercase tracking-widest block mb-0.5">
+                        <span className="text-[11px] font-black text-amber-400 uppercase tracking-widest block mb-0.5">
                           Programa en Próxima Apertura
                         </span>
                         <p className="text-gray-300 text-xs leading-relaxed">
@@ -850,7 +877,7 @@ export default function Cursos({ id }: { id: string }) {
                   {/* Quick stats board */}
                   <div className="bg-[#11131a] border border-white/5 rounded-2xl p-4 flex flex-col md:flex-row items-center justify-center text-center">
                     <div>
-                      <span className="text-[8px] uppercase tracking-wider text-gray-500 block">Duración</span>
+                      <span className="text-[10px] uppercase tracking-wider text-gray-500 block">Duración</span>
                       <span className="text-sm font-black text-white flex items-center justify-center gap-1.5 mt-0.5">
                         <Clock size={14} className="text-primary shrink-0" /> {selectedCourse.duracion}
                       </span>
@@ -910,7 +937,7 @@ export default function Cursos({ id }: { id: string }) {
                     <div className="pt-6 border-t border-white/5">
                       <div className="flex items-center gap-2 mb-4">
                         <GraduationCap size={18} className="text-primary" />
-                        <h4 className="text-[10px] font-black uppercase tracking-widest text-primary">Plan de Estudios & Estructura Curricular</h4>
+                        <h4 className="text-[10px] font-black uppercase tracking-widest text-primary">Plan de estudios</h4>
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                         {selectedCourse.planEstudios.map((tema, idx) => (
@@ -930,7 +957,7 @@ export default function Cursos({ id }: { id: string }) {
                     <div className="pt-6 border-t border-white/5">
                       <div className="flex items-center gap-2 mb-4">
                         <CheckCircle size={18} className="text-emerald-400" />
-                        <h4 className="text-[10px] font-black uppercase tracking-widest text-emerald-400">Objetivos Estratégicos de Aprendizaje</h4>
+                        <h4 className="text-[10px] font-black uppercase tracking-widest text-emerald-400">Lo que aprenderás</h4>
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                         {selectedCourse.puntosImportantes.map((point, index) => (
@@ -963,12 +990,12 @@ export default function Cursos({ id }: { id: string }) {
                     <div className="pt-6 border-t border-white/5">
                       <div className="flex items-center gap-2 mb-4">
                         <Layers size={18} className="text-[#1877F2]" />
-                        <h4 className="text-[10px] font-black uppercase tracking-widest text-[#1877F2]">Esquema Comercial de Inversión</h4>
+                        <h4 className="text-[10px] font-black uppercase tracking-widest text-[#1877F2]">Precios</h4>
                       </div>
                       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                         {selectedCourse.paquetes.map((p, idx) => (
                           <div key={idx} className="bg-gradient-to-br from-[#1c212f]/80 to-[#12141c]/90 p-4 rounded-2xl border border-white/5 text-center relative overflow-hidden group">
-                            <span className="text-[8px] uppercase tracking-widest text-gray-400 block mb-1.5 font-bold">{p.label}</span>
+                            <span className="text-[10px] uppercase tracking-widest text-gray-400 block mb-1.5 font-bold">{p.label}</span>
                             <span className="text-lg font-black text-white block group-hover:text-primary transition-colors">{p.price}</span>
                           </div>
                         ))}
@@ -981,7 +1008,7 @@ export default function Cursos({ id }: { id: string }) {
                     <div className="bg-orange-500/5 border border-orange-500/20 rounded-2xl p-5 flex gap-4">
                       <HelpCircle className="text-orange-400 size-6 shrink-0 mt-0.5" />
                       <div>
-                        <span className="text-[8px] font-black text-orange-400 uppercase tracking-widest block mb-1.5">Aclaración Normativa</span>
+                        <span className="text-[10px] font-black text-orange-400 uppercase tracking-widest block mb-1.5">Aclaración Normativa</span>
                         <p className="text-gray-300 text-xs leading-relaxed">{selectedCourse.nota}</p>
                       </div>
                     </div>
@@ -994,7 +1021,7 @@ export default function Cursos({ id }: { id: string }) {
               <div className="p-6 border-t border-white/10 bg-[#10121a] flex flex-col sm:flex-row gap-4 justify-between items-center shrink-0">
                 <div className="flex gap-4">
                   <div className="flex flex-col text-center w-full">
-                    <span className="text-[8px] uppercase tracking-widest text-gray-400">
+                    <span className="text-[10px] uppercase tracking-widest text-gray-400">
                       Para más información
                     </span>
                     <span className="text-xs font-black text-white flex items-center gap-1.5 mt-0.5">
@@ -1009,7 +1036,7 @@ export default function Cursos({ id }: { id: string }) {
                     href={selectedCourse.whatsapp}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-grow sm:flex-grow-0 bg-[#25D366] text-white font-black uppercase tracking-widest text-[9px] px-6 py-4 rounded-xl flex items-center justify-center gap-2 hover:scale-105 transition-transform"
+                    className="flex-grow sm:flex-grow-0 bg-[#25D366] text-white font-black uppercase tracking-widest text-[11px] px-6 py-4 rounded-xl flex items-center justify-center gap-2 hover:scale-105 transition-transform"
                   >
                     <MessageCircle size={14} fill="currentColor" />{' '}
                     {selectedCourse.proximamente ? 'Informes y Pre-registro' : 'Solicita más información'}

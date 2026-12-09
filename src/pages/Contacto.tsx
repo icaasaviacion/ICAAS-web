@@ -1,9 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { motion } from 'motion/react';
 import { useSEO } from '../hooks/useSEO';
-import {   Mail, Phone, Send, Info, CheckCircle2, MapPin, Clock, HelpCircle, 
-  MessageSquare, Facebook, Instagram, MessageCircle, AlertCircle
-} from 'lucide-react';
+import { Mail, Phone, Send, CheckCircle2, MapPin, MessageSquare } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { OPCIONES_FORMULARIO } from '../data/opciones-formulario';
 import { LazyMap } from '../components/LazyMap';
 import { trackEvent } from '../lib/analytics';
 
@@ -55,7 +54,6 @@ export default function Contacto({ id }: { id: string }) {
     
     try {
       const sheetUrl = import.meta.env.VITE_GOOGLE_SHEETS_URL;
-      console.log("Intentando enviar a Google Sheets...", sheetUrl ? "URL Detectada" : "URL NO DETECTADA");
       
       if (sheetUrl) {
         const urlParams = new URLSearchParams();
@@ -76,13 +74,11 @@ export default function Contacto({ id }: { id: string }) {
             },
             body: urlParams.toString()
           });
-          console.log("Petición enviada correctamente (modo contacto landing)");
         } catch (fetchError) {
           console.error("Error crítico en fetch:", fetchError);
         }
       } else {
-        console.warn("VITE_GOOGLE_SHEETS_URL no está configurada. Simulación completada.");
-        console.log("Simulación de envío:", { nombre, correo, celular, curso, mensaje });
+        console.warn("VITE_GOOGLE_SHEETS_URL no está configurada.");
       }
       
       // Track conversion event in Google Analytics
@@ -109,13 +105,13 @@ export default function Contacto({ id }: { id: string }) {
         <div className="text-center mb-12 sm:mb-16 flex flex-col items-center">
           <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/15 rounded-full px-4 py-1.5 w-fit mx-auto">
             <MessageSquare size={14} className="text-primary" />
-            <span className="text-[9px] font-black uppercase tracking-[0.2em]">Centro de Atención y Matrícula</span>
+            <span className="text-[11px] font-black uppercase tracking-[0.2em]">Centro de Atención y Matrícula</span>
           </div>
           <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tighter leading-none mb-6">
             Escríbenos <span className="text-primary italic">& Despega.</span>
           </h1>
           <p className="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            ¿Tienes dudas sobre los costos, inscripciones o fechas de inicio? Rellena el formulario oficial o agenda una cita física directa en nuestras instalaciones de Cancún.
+            ¿Tienes dudas sobre los costos, inscripciones o fechas de inicio? Llena el formulario o agenda una visita a nuestras instalaciones en Cancún.
           </p>
         </div>
 
@@ -125,21 +121,21 @@ export default function Contacto({ id }: { id: string }) {
                 icon={<Phone className="text-primary size-5" />}
                 title="Llámanos / WhatsApp"
                 detail="998 751 0172"
-                sub="Todos los días, 8am - 6pm"
+                sub="Todos los días, 8:00 a 18:00"
                 href="https://wa.me/529987510172"
               />
               <ContactInfoCard 
                 icon={<Mail className="text-primary size-5" />}
                 title="Escríbenos"
                 detail="hola@vuela-caas.com"
-                sub="Respuesta rápida"
+                sub="Te respondemos en horario de atención"
                 href="mailto:hola@vuela-caas.com"
               />
               <ContactInfoCard 
                 icon={<MapPin className="text-primary size-5" />}
                 title="Visítanos"
                 detail="Pabellón Bonampak"
-                sub="Locales 205-206, Cancún"
+                sub="Lunes a viernes, 8:00 a 15:00"
                 href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
               />
            </div>
@@ -150,47 +146,44 @@ export default function Contacto({ id }: { id: string }) {
                 <div className="bg-primary/10 border border-primary/20 text-primary p-8 rounded-3xl text-center">
                   <CheckCircle2 size={48} className="mx-auto mb-4 text-primary" />
                   <h4 className="text-2xl font-black mb-2 tracking-tight">¡Solicitud Enviada!</h4>
-                  <p className="font-light text-sm">Nos pondremos en contacto contigo de inmediato.</p>
+                  <p className="font-light text-sm">Te contactaremos en nuestro horario de atención (WhatsApp todos los días de 8:00 a 18:00).</p>
                 </div>
               ) : (
                 <form className="grid grid-cols-1 md:grid-cols-2 gap-5" onSubmit={handleFormSubmit}>
                     <div className="flex flex-col gap-1.5 md:col-span-1">
-                       <label className="text-[9px] font-black text-gray-400 tracking-widest uppercase px-1">Nombre Completo *</label>
-                       <input type="text" name="nombre" placeholder="Ej. Juan Pérez" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
+                       <label htmlFor="contacto-nombre" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Nombre Completo *</label>
+                       <input type="text" id="contacto-nombre" name="nombre" autoComplete="name" placeholder="Ej. Juan Pérez" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
                     </div>
                     <div className="flex flex-col gap-1.5 md:col-span-1">
-                       <label className="text-[9px] font-black text-gray-400 tracking-widest uppercase px-1">Correo Electrónico *</label>
-                       <input type="email" name="correo" placeholder="juan@ejemplo.com" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
+                       <label htmlFor="contacto-correo" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Correo Electrónico *</label>
+                       <input type="email" id="contacto-correo" name="correo" autoComplete="email" placeholder="juan@ejemplo.com" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
                     </div>
                     <div className="flex flex-col gap-1.5 md:col-span-1">
-                       <label className="text-[9px] font-black text-gray-400 tracking-widest uppercase px-1">Celular / WhatsApp *</label>
-                       <input type="tel" name="celular" placeholder="998 000 0000" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
+                       <label htmlFor="contacto-celular" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Celular / WhatsApp *</label>
+                       <input type="tel" id="contacto-celular" name="celular" autoComplete="tel" placeholder="998 000 0000" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
                     </div>
                     <div className="flex flex-col gap-1.5 md:col-span-1">
-                       <label className="text-[9px] font-black text-gray-400 tracking-widest uppercase px-1">Carrera o Curso *</label>
-                       <select name="curso" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-sm appearance-none text-white focus:outline-none focus:border-primary transition-colors cursor-pointer" required defaultValue="">
+                       <label htmlFor="contacto-curso" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Carrera o Curso *</label>
+                       <select id="contacto-curso" name="curso" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base appearance-none text-white focus:outline-none focus:border-primary transition-colors cursor-pointer" required defaultValue="">
                           <option value="" disabled className="text-gray-500">Selecciona una opción</option>
-                          <optgroup label="Carreras" className="bg-[#161a25] text-white font-bold">
-                            <option value="Sobrecargo de Aviación" className="font-normal">Sobrecargo de Aviación</option>
-                            <option value="Oficial de Operaciones" className="font-normal">Oficial de Operaciones</option>
-                          </optgroup>
-                          <optgroup label="Cursos" className="bg-[#161a25] text-white font-bold">
-                            <option value="CFIT (Próximamente)" className="font-normal">CFIT (Próximamente)</option>
-                            <option value="ALAR (Próximamente)" className="font-normal">ALAR (Próximamente)</option>
-                            <option value="CRM (Próximamente)" className="font-normal">CRM (Próximamente)</option>
-                            <option value="Introducción al A320 (Próximamente)" className="font-normal">Introducción al A320 (Próximamente)</option>
-                            <option value="Sobrecargo Ejecutivo" className="font-normal">Sobrecargo Ejecutivo</option>
-                            <option value="Simulador VR" className="font-normal">Simulador VR</option>
-                            <option value="Hora de Simulador" className="font-normal">Hora de Simulador</option>
-                          </optgroup>
+                          {OPCIONES_FORMULARIO.map((g) => (
+                            <optgroup key={g.grupo} label={g.grupo} className="bg-[#161a25] text-white font-bold">
+                              {g.opciones.map((o) => (
+                                <option key={o} value={o} className="font-normal">{o}</option>
+                              ))}
+                            </optgroup>
+                          ))}
                        </select>
                     </div>
                     <div className="flex flex-col gap-1.5 md:col-span-2">
-                       <label className="text-[9px] font-black text-gray-400 tracking-widest uppercase px-1">Mensaje Adicional</label>
-                       <textarea name="mensaje" rows={3} placeholder="Cuéntanos tus dudas..." className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors resize-none" />
+                       <label htmlFor="contacto-mensaje" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Mensaje Adicional</label>
+                       <textarea id="contacto-mensaje" name="mensaje" rows={3} placeholder="Cuéntanos tus dudas..." className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors resize-none" />
                     </div>
                     <div className="md:col-span-2">
-                       <button type="submit" disabled={isSubmitting} className="w-full bg-primary text-white py-4 rounded-xl font-black text-[10px] uppercase tracking-[0.2em] shadow-lg shadow-primary/20 hover:scale-[1.01] transition-transform disabled:opacity-70 disabled:hover:scale-100 flex items-center justify-center gap-2 mt-2">
+                       <p className="text-xs text-gray-400 font-light text-center mb-2">
+                         Al enviar tus datos aceptas nuestro <Link to="/aviso-de-privacidad" className="text-primary font-bold hover:underline">aviso de privacidad</Link>.
+                       </p>
+                       <button type="submit" disabled={isSubmitting} className="w-full bg-primary text-white py-4 rounded-xl font-black text-xs uppercase tracking-[0.2em] shadow-lg shadow-primary/20 hover:scale-[1.01] transition-transform disabled:opacity-70 disabled:hover:scale-100 flex items-center justify-center gap-2 mt-2">
                           {isSubmitting ? 'Procesando...' : (
                             <>Enviar Solicitud <Send size={14} /></>
                           )}
@@ -249,9 +242,9 @@ function ContactInfoCard({ icon, title, detail, sub, href }: { icon: React.React
           {icon}
        </div>
        <div className="text-left">
-          <h4 className="text-[7px] uppercase tracking-widest font-black text-gray-400 mb-0.5">{title}</h4>
+          <h4 className="text-[10px] uppercase tracking-widest font-black text-gray-400 mb-0.5">{title}</h4>
           <p className="text-xs lg:text-sm font-bold text-white leading-tight mb-0.5 group-hover:text-primary transition-colors">{detail}</p>
-          <p className="text-[8px] text-gray-400 leading-none">{sub}</p>
+          <p className="text-[11px] text-gray-400 leading-tight">{sub}</p>
        </div>
     </div>
   );

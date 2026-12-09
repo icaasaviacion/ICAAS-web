@@ -25,14 +25,31 @@ with sync_playwright() as p:
         print(f'--- {nombre}')
         revisar(page, '/', ['Cancún'], errores)
         revisar(page, '/sobrecargo', ['Sobrecargo'], errores)
+        revisar(page, '/oficial', ['Oficial de Operaciones', 'Centro autorizado AFAC F-213'], errores)
         revisar(page, '/cursos', ['Entrenador sintético de vuelo'], errores)
+        revisar(page, '/contacto', ['Lunes a viernes, 8:00 a 15:00', 'aviso de privacidad'], errores)
+        revisar(page, '/nosotros', ['Laboratorio de cómputo', 'Mockup de cabina', 'Interjet'], errores)
         revisar(page, '/cursos/simulador-de-vuelo-cancun', ['$1,200 MXN'], errores)
         revisar(page, '/cursos/simulador-realidad-virtual-cancun', ['$1,400 MXN'], errores)
         revisar(page, '/aviso-de-privacidad', ['ICAAS AVIACIÓN S.A.S. de C.V.', 'derechos ARCO'], errores)
-        revisar(page, '/blog/guia-definitiva-para-ser-sobrecargo-en-mexico', ['sobrecargo'], errores)
+        revisar(page, '/blog/guia-definitiva-para-ser-sobrecargo-en-mexico', ['Estructura de la carrera de sobrecargo de aviación'], errores)
+        revisar(page, '/blog', ['Leer artículo'], errores)
+        # Inicio: un solo H1 y el bloque del blog carga al bajar
+        page.goto(BASE + '/', wait_until='networkidle')
+        h1 = page.locator('h1').count()
+        if h1 != 1:
+            fallos.append(f'/: hay {h1} H1 (debe haber 1)')
+        page.mouse.wheel(0, 20000)
+        page.wait_for_timeout(800)
+        page.locator('#blog').scroll_into_view_if_needed()
+        page.wait_for_timeout(1500)
+        if 'ver todos los artículos' not in page.inner_text('body').lower():
+            fallos.append('/: no cargó el bloque de últimos artículos')
+        else:
+            print('OK inicio: 1 H1 y bloque del blog')
         # Abrir una ficha desde la lista cambia la URL
         page.goto(BASE + '/cursos', wait_until='networkidle')
-        page.get_by_text('Ficha Técnica').last.click()
+        page.get_by_text('Ver ficha').last.click()
         page.wait_for_timeout(1200)
         if '/cursos/' not in page.url:
             fallos.append(f'Al abrir una ficha la URL no cambió ({page.url})')

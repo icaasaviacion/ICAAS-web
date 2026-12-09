@@ -27,6 +27,9 @@ jobs:
           done
           grep -q '<link rel="canonical" href="https://vuela-icaas.com/sobrecargo"' dist/sobrecargo.html
           grep -c "<url>" dist/sitemap.xml
+          grep -q 'rel="modulepreload"' dist/sobrecargo.html || { echo "Falta la precarga del código en sobrecargo.html"; exit 1; }
+          grep -q 'rel="preload" as="image"' dist/index.html || { echo "Falta la precarga de la portada en index.html"; exit 1; }
+          test ! -d dist/.vite || { echo "El manifest no debe publicarse"; exit 1; }
           du -sh dist
       - name: Prueba en navegador (Playwright)
         run: |
