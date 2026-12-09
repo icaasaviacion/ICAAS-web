@@ -59,7 +59,7 @@ export default function Home({ id }: { id: string }) {
         "streetAddress": "Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak",
         "addressLocality": "Cancún",
         "addressRegion": "Quintana Roo",
-        "postalCode": "77503",
+        "postalCode": "77500",
         "addressCountry": "MX"
       },
       "contactPoint": {
