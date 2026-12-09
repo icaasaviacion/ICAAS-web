@@ -24,11 +24,11 @@ export default function Contacto({ id }: { id: string }) {
       "mainEntity": {
         "@type": "EducationalOrganization",
         "name": "ICAAS Aviación",
-        "telephone": "+52-998-321-4712",
+        "telephone": "+52-998-751-0172",
         "email": "hola@vuela-caas.com",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Av. Sayil, Smz 6, Central Sayil, Ofna 303",
+          "streetAddress": "Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak",
           "addressLocality": "Cancún",
           "addressRegion": "Quintana Roo",
           "postalCode": "77503",
@@ -125,7 +125,7 @@ export default function Contacto({ id }: { id: string }) {
                 icon={<Phone className="text-primary size-5" />}
                 title="Llámanos / WhatsApp"
                 detail="998 751 0172"
-                sub="Lun - Vie, 9am - 6pm"
+                sub="Todos los días, 8am - 6pm"
                 href="https://wa.me/529987510172"
               />
               <ContactInfoCard 

@@ -92,7 +92,7 @@ export default function FloatingButtons() {
 
           {/* Instagram Button */}
           <a 
-            href="https://www.instagram.com/icaascancun?igsh=MWRnN2F4aHcyMWUzcw%3D%3D&utm_source=qr" 
+            href="https://www.instagram.com/icaascancun" 
             target="_blank" 
             rel="noopener noreferrer"
             onClick={() => handleSocialClick('instagram')}

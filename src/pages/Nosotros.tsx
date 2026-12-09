@@ -8,13 +8,13 @@ import {   Award, Shield, Users, ArrowRight, CheckCircle2, Zap,
 import { LazyMap } from '../components/LazyMap';
 
 // Import local assets for building layout correctly
-import fac1Img from '../assets/images/regenerated_image_1777904478940.jpg'; 
-import fac2Img from '../assets/images/regenerated_image_1784058114876.jpg';
-import fac3Img from '../assets/images/regenerated_image_1777925799329.jpg';
-import fac4Img from '../assets/images/regenerated_image_1777628082337_opt.jpg';
-import fac5Img from '../assets/images/regenerated_image_1779992817546.png';
-import fac6Img from '../assets/images/regenerated_image_1777733645280_opt.jpg';
-import fac7Img from '../assets/images/regenerated_image_1777586277135_opt.png';
+import fac1Img from '../assets/images/regenerated_image_1777904478940.webp'; 
+import fac2Img from '../assets/images/regenerated_image_1784058114876.webp';
+import fac3Img from '../assets/images/regenerated_image_1777925799329.webp';
+import fac4Img from '../assets/images/regenerated_image_1777628082337_opt.webp';
+import fac5Img from '../assets/images/regenerated_image_1779992817546.webp';
+import fac6Img from '../assets/images/regenerated_image_1777733645280_opt.webp';
+import fac7Img from '../assets/images/regenerated_image_1777586277135_opt.webp';
 
 export default function Nosotros({ id }: { id: string }) {
   const [openFAQIndex, setOpenFAQIndex] = useState<number | null>(null);

@@ -11,21 +11,21 @@ import {
 import { LazyMap } from '../components/LazyMap';
 
 // Import images
-import sobrecargoImg from '../assets/images/regenerated_image_1777628071663_opt.jpg';
-import oficialImg from '../assets/images/regenerated_image_1777626580593_opt.jpg';
-import sobrecargoQueEsImg from '../assets/images/sobrecargo_que_es_1779821539661.png';
-import oficialQueEsImg from '../assets/images/oficial_que_es_1779821556889.png';
+import sobrecargoImg from '../assets/images/regenerated_image_1777628071663_opt.webp';
+import oficialImg from '../assets/images/regenerated_image_1777626580593_opt.webp';
+import sobrecargoQueEsImg from '../assets/images/sobrecargo_que_es_1779821539661.webp';
+import oficialQueEsImg from '../assets/images/oficial_que_es_1779821556889.webp';
 
 // Import newly generated images for the grids
-import cabin1 from '../assets/images/cabin_mockup_one_1784053169390.jpg';
-import cabin2 from '../assets/images/cabin_mockup_two_1784053182602.jpg';
-import cabin3 from '../assets/images/cabin_mockup_three_1784053192197.jpg';
-import cabin4 from '../assets/images/cabin_mockup_four_1784053201238.jpg';
+import cabin1 from '../assets/images/cabin_mockup_one_1784053169390.webp';
+import cabin2 from '../assets/images/cabin_mockup_two_1784053182602.webp';
+import cabin3 from '../assets/images/cabin_mockup_three_1784053192197.webp';
+import cabin4 from '../assets/images/cabin_mockup_four_1784053201238.webp';
 
-import trainer1 from '../assets/images/trainer_flight_one_1784053211958.jpg';
-import trainer2 from '../assets/images/trainer_flight_two_1784053221393.jpg';
-import trainer3 from '../assets/images/trainer_flight_three_1784053230504.jpg';
-import trainer4 from '../assets/images/trainer_flight_four_1784053241013.jpg';
+import trainer1 from '../assets/images/trainer_flight_one_1784053211958.webp';
+import trainer2 from '../assets/images/trainer_flight_two_1784053221393.webp';
+import trainer3 from '../assets/images/trainer_flight_three_1784053230504.webp';
+import trainer4 from '../assets/images/trainer_flight_four_1784053241013.webp';
 
 interface CareerLandingProps {
   careerKey: 'sobrecargo' | 'oficial';
