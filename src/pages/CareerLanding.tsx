@@ -174,7 +174,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         "Tener 18 años cumplidos o estar por cumplirlos",
         "Certificado total de Bachillerato (Preparatoria) terminado",
         "Constancia de aptitud psicofísica clase 3 vigente (Examen médico aeronáutico de la AFAC)",
-        "4 fotografías tamaño pasaporte fondo blanco"
+        "4 fotografías tamaño pasaporte a color con fondo blanco"
       ],
       perfil: {
         ingreso: "Jóvenes con profunda vocación de servicio, empatía innata, excelentes habilidades de comunicación oral, responsabilidad ética, facilidad para el trabajo en equipos asertivos y resiliencia ante entornos con horarios flexibles y dinámicos.",
@@ -286,7 +286,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         "Tener 18 años cumplidos o estar por cumplirlos",
         "Certificado total de educación media superior (Preparatoria) acreditado",
         "Constancia de aptitud psicofísica clase 3 vigente (Cita gestionada ante AFAC)",
-        "4 fotografías tamaño pasaporte con retoque"
+        "4 fotografías tamaño pasaporte a color con fondo blanco"
       ],
       perfil: {
         ingreso: "Personas con marcado interés analítico, gusto por la interpretación numérica y física matemática básica, excelente capacidad para priorizar datos complejos, toma de decisiones lógica bajo tensión operativa y claridad para radio-comunicación directa.",
