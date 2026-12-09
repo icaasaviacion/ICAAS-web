@@ -27,6 +27,7 @@ with sync_playwright() as p:
         revisar(page, '/sobrecargo', ['Sobrecargo'], errores)
         revisar(page, '/oficial', ['Oficial de Operaciones', 'Centro autorizado AFAC F-213'], errores)
         revisar(page, '/cursos', ['Entrenador sintético de vuelo'], errores)
+        revisar(page, '/nosotros', ['Laboratorio de cómputo', 'Mockup de cabina'], errores)
         revisar(page, '/cursos/simulador-de-vuelo-cancun', ['$1,200 MXN'], errores)
         revisar(page, '/cursos/simulador-realidad-virtual-cancun', ['$1,400 MXN'], errores)
         revisar(page, '/aviso-de-privacidad', ['ICAAS AVIACIÓN S.A.S. de C.V.', 'derechos ARCO'], errores)

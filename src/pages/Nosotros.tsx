@@ -1,9 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useSEO } from '../hooks/useSEO';
-import {   Award, Shield, Users, ArrowRight, CheckCircle2, Zap,
-  HelpCircle, ChevronDown, Image, Building, School, Info, Star,
-  Phone, MapPin
+import {
+  Award, Shield, CheckCircle2, Zap, HelpCircle, ChevronDown, School, Phone, MapPin
 } from 'lucide-react';
 import { LazyMap } from '../components/LazyMap';
 
@@ -14,7 +13,12 @@ import fac3Img from '../assets/images/recepcion-icaas-escuela-de-aviacion.webp';
 import fac4Img from '../assets/images/laboratorio-de-computo-icaas-cancun.webp';
 import fac5Img from '../assets/images/fachada-escuela-de-aviacion-icaas-cancun.webp';
 import fac6Img from '../assets/images/mockup-cabina-chaleco-salvavidas.webp';
-import fac7Img from '../assets/images/entrenador-sintetico-de-vuelo-icaas-cancun-2.webp';
+import fac1Thumb from '../assets/images/small/aula-escuela-de-aviacion-cancun-640.webp';
+import fac2Thumb from '../assets/images/small/entrenador-sintetico-panel-de-instrumentos-2-640.webp';
+import fac3Thumb from '../assets/images/small/recepcion-icaas-escuela-de-aviacion-640.webp';
+import fac4Thumb from '../assets/images/small/laboratorio-de-computo-icaas-cancun-640.webp';
+import fac5Thumb from '../assets/images/small/fachada-escuela-de-aviacion-icaas-cancun-640.webp';
+import fac6Thumb from '../assets/images/small/mockup-cabina-chaleco-salvavidas-640.webp';
 
 export default function Nosotros({ id }: { id: string }) {
   const [openFAQIndex, setOpenFAQIndex] = useState<number | null>(null);
@@ -22,13 +26,13 @@ export default function Nosotros({ id }: { id: string }) {
 
   useSEO({
     title: "Nosotros: Escuela de Aviación en Cancún | ICAAS",
-    description: "Conoce a ICAAS, escuela de aviación en Cancún liderando el adiestramiento aeronáutico del sureste. Nuestra historia, valores, simuladores y convenios con aerolíneas.",
+    description: "Conoce ICAAS, escuela de aviación en Cancún con Permiso AFAC F-213: historia, valores, instalaciones, mockup de cabina y convenios para alumnos.",
     path: "/nosotros",
     structuredData: {
       "@context": "https://schema.org",
       "@type": "AboutPage",
       "name": "Acerca de ICAAS Escuela de Aviación",
-      "description": "Detalles históricos, valores de excelencia en adiestramiento aéreo, infraestructura con simuladores e información corporativa de ICAAS.",
+      "description": "Historia, valores, instalaciones y convenios de ICAAS, escuela de aviación en Cancún con Permiso AFAC F-213.",
       "url": "https://vuela-icaas.com/nosotros"
     }
   });
@@ -79,34 +83,30 @@ export default function Nosotros({ id }: { id: string }) {
   ];
 
   const galleryImages = [
-    { id: 1, title: "RECEPCIÓN", label: "Área de atención para alumnos y futuros alumnos.", img: fac3Img },
-    { id: 2, title: "SALONES", label: "Aulas para instrucción teórica.", img: fac1Img },
-    { id: 3, title: "SIMULADORES", label: "Entrenadores sintéticos de vuelo", img: fac2Img },
-    { id: 4, title: "BIBLIOTECA DIGITAL", label: "Sala ejecutiva para alumnos y briefings.", img: fac4Img },
-    { id: 5, title: "CABINA MOCKUP", label: "Taller para las prácticas de Sobrecargo.", img: fac6Img },
-    { id: 6, title: "ENTRADA", label: "Entrada principal de nuestras instalaciones.", img: fac5Img }
+    { id: 1, title: "RECEPCIÓN", label: "Área de atención para alumnos y aspirantes.", img: fac3Img, thumb: fac3Thumb },
+    { id: 2, title: "AULAS", label: "Salones para las clases teóricas.", img: fac1Img, thumb: fac1Thumb },
+    { id: 3, title: "ENTRENADOR SINTÉTICO", label: "Entrenador sintético de vuelo.", img: fac2Img, thumb: fac2Thumb },
+    { id: 4, title: "LABORATORIO DE CÓMPUTO", label: "Equipos para prácticas de planeación y despacho.", img: fac4Img, thumb: fac4Thumb },
+    { id: 5, title: "MOCKUP DE CABINA", label: "Cabina de pasajeros de 12 asientos para las prácticas de Sobrecargo.", img: fac6Img, thumb: fac6Thumb },
+    { id: 6, title: "ENTRADA", label: "Entrada principal de nuestras instalaciones.", img: fac5Img, thumb: fac5Thumb }
   ];
 
   const faqs = [
     {
-      q: "¿Qué carreras y cursos de aviación ofrecen en Cancún?",
-      a: "En ICAAS somos especialistas en la formación de Sobrecargos de Aviación y Oficiales de Operaciones Aeronáuticas. También contamos con cursos de especialización como Sobrecargo Ejecutivo (aviación VIP), Introducción al A320 y entrenamiento en simuladores con tecnología de vanguardia."
+      q: "¿ICAAS está autorizada por la AFAC?",
+      a: "Sí. ICAAS Aviación es un centro de capacitación aeronáutica autorizado por la Agencia Federal de Aviación Civil (AFAC) con el Permiso F-213."
     },
     {
-      q: "¿Cuáles son los requisitos para estudiar la carrera de sobrecargo en ICAAS?",
-      a: "Los requisitos básicos incluyen ser mayor de 18 años (o estar por cumplirlos), contar con bachillerato terminado y obtener el Certificado de Aptitud Psicofísica (examen médico de la AFAC). ¡Nosotros te orientamos en todo el proceso!"
+      q: "¿Qué instalaciones tiene la escuela?",
+      a: "Contamos con aulas para clases teóricas, un mockup de cabina de pasajeros de 12 asientos para las prácticas de Sobrecargo, entrenador sintético de vuelo, simulador de realidad virtual y laboratorio de cómputo."
     },
     {
-      q: "¿Tienen convenios o beneficios para sus alumnos?",
-      a: "¡Sí! Contamos con convenios exclusivos: 50% de descuento en Inglés Individual para que salgas bilingüe, y 15% de descuento en tu examen médico con SkyMedik. También tenemos beneficios especiales para agremiados de la CTM y CROC."
+      q: "¿Puedo visitar las instalaciones antes de inscribirme?",
+      a: "Sí. Te atendemos de lunes a viernes de 8:00 a 15:00 en Pabellón Bonampak (Av. Sayil), locales 205 y 206, en Cancún. Escríbenos por WhatsApp al 998 751 0172 para agendar tu visita."
     },
     {
-      q: "¿Dónde se encuentra ubicada la escuela de aviación?",
-      a: "Estamos en el corazón de Cancún: Pabellón Bonampak (Av. Sayil), locales 205 y 206. Nuestras instalaciones están diseñadas para simular entornos reales de trabajo. ¡Ven a conocernos!"
-    },
-    {
-      q: "¿Es necesario hablar inglés para inscribirme a la carrera?",
-      a: "No es obligatorio para iniciar tu formación, pero es fundamental para trabajar en aerolíneas internacionales. Por eso, en ICAAS te facilitamos el dominio del idioma a través de nuestro convenio con Inglés Individual."
+      q: "¿Qué convenios tienen los alumnos?",
+      a: "15% de descuento en el examen médico con SkyMedik, 50% de descuento en el curso de 12 meses de Inglés Individual y descuentos especiales para agremiados de la CTM y la CROC y sus familiares."
     }
   ];
 
@@ -125,7 +125,7 @@ export default function Nosotros({ id }: { id: string }) {
           <div className="lg:col-span-6 space-y-6 flex flex-col justify-start text-left p-1">
             <div className="flex items-center gap-2 bg-primary/10 text-primary border border-primary/15 rounded-full px-4 py-1.5 w-fit mt-1.5">
               <School size={14} className="text-primary" />
-              <span className="text-[9px] font-black uppercase tracking-[0.2em]">Formando el Liderazgo en el Aire</span>
+              <span className="text-[11px] font-black uppercase tracking-[0.2em]">Formando el Liderazgo en el Aire</span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-4xl font-black text-white tracking-tighter leading-tight uppercase">
               Nuestra <span className="text-primary italic">Historia & Excelencia.</span>
@@ -138,7 +138,7 @@ export default function Nosotros({ id }: { id: string }) {
           {/* Right Column: Ventajas de Ser Alumno */}
           <div className="lg:col-span-6 space-y-6 flex flex-col justify-start text-left">
             <div className="space-y-1.5 pt-1.5">
-              <span className="text-[10px] font-black uppercase tracking-widest text-primary block mb-1">Convenios Activos</span>
+              <span className="text-[11px] font-black uppercase tracking-widest text-primary block mb-1">Convenios Activos</span>
               <h2 className="text-2xl sm:text-3xl font-black text-white uppercase tracking-tight">Ventajas al Ser Alumno</h2>
             </div>
             
@@ -159,11 +159,11 @@ export default function Nosotros({ id }: { id: string }) {
                       <CheckCircle2 size={14} className="text-primary shrink-0" />
                       <h4 className="text-xs font-bold text-white uppercase tracking-wider">{b.title}</h4>
                     </div>
-                    <span className="text-[9px] font-black uppercase px-2 py-0.5 rounded bg-primary/10 text-primary border border-primary/20 whitespace-nowrap">
+                    <span className="text-[11px] font-black uppercase px-2 py-0.5 rounded bg-primary/10 text-primary border border-primary/20 whitespace-nowrap">
                       {b.benefit}
                     </span>
                   </div>
-                  <p className="text-gray-400 text-[11px] font-light leading-relaxed">{b.desc}</p>
+                  <p className="text-gray-400 text-xs font-light leading-relaxed">{b.desc}</p>
                 </div>
               ))}
             </motion.div>
@@ -175,7 +175,7 @@ export default function Nosotros({ id }: { id: string }) {
       {/* Pilares Section (Below side-by-side grid) */}
       <div className="max-w-5xl mx-auto px-6 mb-24 relative z-10 text-left sm:text-center mt-12">
         <div className="mb-10 flex flex-col items-start sm:items-center">
-          <span className="text-[10px] font-black uppercase tracking-widest text-primary block mb-2">Filosofía de Trabajo</span>
+          <span className="text-[11px] font-black uppercase tracking-widest text-primary block mb-2">Filosofía de Trabajo</span>
           <h2 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight text-left sm:text-center">Pilares de ICAAS</h2>
         </div>
         
@@ -208,32 +208,36 @@ export default function Nosotros({ id }: { id: string }) {
       {/* Interactive Gallery Section */}
       <div className="max-w-5xl mx-auto px-6 mb-24 relative z-10">
         <div className="mb-10 text-center flex flex-col items-center">
-          <span className="text-[10px] font-black uppercase tracking-widest text-primary block mb-2">Seguridad Física & Práctica Real</span>
+          <span className="text-[11px] font-black uppercase tracking-widest text-primary block mb-2">Seguridad Física & Práctica Real</span>
           <h2 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">Nuestras Instalaciones en Cancún</h2>
         </div>
 
         {/* Horizontal scroll on mobile, grid on desktop */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {galleryImages.map((image, idx) => (
-            <motion.div
+            <motion.button
+              type="button"
               key={image.id}
               onClick={() => setActiveImageIdx(idx)}
               whileHover={{ scale: 1.02 }}
-              className="group relative h-60 rounded-2xl overflow-hidden cursor-pointer bg-neutral-900 shadow-sm border border-white/5"
+              aria-label={`Ampliar foto: ${image.label}`}
+              className="group relative h-60 rounded-2xl overflow-hidden cursor-pointer bg-neutral-900 shadow-sm border border-white/5 p-0 text-left"
             >
               <img
-                src={image.img}
+                src={image.thumb}
                 alt={image.label}
+                width={640}
+                height={640}
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 loading="lazy"
                 decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-70 group-hover:opacity-90 transition-opacity" />
               <div className="absolute bottom-4 left-4 right-4 text-white">
-                <span className="text-[10px] uppercase tracking-widest text-primary font-black mb-1 block">{image.title}</span>
+                <span className="text-[11px] uppercase tracking-widest text-primary font-black mb-1 block">{image.title}</span>
                 <p className="text-xs font-bold leading-tight line-clamp-2">{image.label}</p>
               </div>
-            </motion.div>
+            </motion.button>
           ))}
         </div>
       </div>
@@ -241,9 +245,9 @@ export default function Nosotros({ id }: { id: string }) {
       {/* Immersive FAQ Accordion */}
       <div id="faqs" className="max-w-4xl mx-auto px-6 mb-24 relative z-10">
         <div className="text-center mb-12">
-          <HelpCircle className="mx-auto text-primary size-8 mb-4 stroke-1 animate-bounce" />
+          <HelpCircle className="mx-auto text-primary size-8 mb-4 stroke-1" />
           <h2 className="text-2xl sm:text-4xl font-black text-white uppercase tracking-tight">Preguntas Frecuentes</h2>
-          <p className="text-gray-400 text-xs sm:text-sm mt-2">Respuestas rápidas para programar tu inscripción con total confianza.</p>
+          <p className="text-gray-400 text-xs sm:text-sm mt-2">Lo que más nos preguntan sobre la escuela.</p>
         </div>
 
         <div className="space-y-3">
@@ -256,7 +260,8 @@ export default function Nosotros({ id }: { id: string }) {
               >
                 <button
                   onClick={() => setOpenFAQIndex(isOpen ? null : index)}
-                  className="w-full text-center p-5 sm:p-6 flex justify-between items-center bg-transparent"
+                  aria-expanded={isOpen}
+                  className="w-full text-left p-5 sm:p-6 flex justify-between items-center bg-transparent"
                 >
                   <span className="text-xs sm:text-sm font-black text-white uppercase tracking-wide leading-tight">
                     {faq.q}
@@ -299,15 +304,15 @@ export default function Nosotros({ id }: { id: string }) {
           />
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 hidden md:block w-full max-w-sm">
              <div className="bg-[#12151d]/95 backdrop-blur-xl p-8 rounded-[32px] border border-white/10 shadow-2xl text-white text-left">
-                <span className="text-[10px] uppercase tracking-widest text-primary mb-2 block font-black">Nuestra Sede</span>
+                <span className="text-[11px] uppercase tracking-widest text-primary mb-2 block font-black">Nuestra Sede</span>
                 <h3 className="text-2xl font-black text-white mb-4 italic">ICAAS</h3>
-                <p className="text-[10px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
+                <p className="text-[11px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
                 <div className="flex flex-col gap-3">
-                  <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
+                  <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[11px] tracking-widest uppercase hover:text-primary transition-colors">
                     <Phone size={16} className="text-primary" />
                     998 751 0172
                   </a>
-                  <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
+                  <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[11px] tracking-widest uppercase hover:text-primary transition-colors">
                      <MapPin size={16} className="text-primary" />
                      Pabellón Bonampak, Cancún
                   </a>
@@ -315,7 +320,7 @@ export default function Nosotros({ id }: { id: string }) {
                     href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="mt-2 flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white text-[10px] font-black uppercase tracking-wider py-3 px-5 rounded-full shadow-lg hover:scale-105 active:scale-[0.98] transition-all duration-300 border border-white/10 text-center"
+                    className="mt-2 flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white text-[11px] font-black uppercase tracking-wider py-3 px-5 rounded-full shadow-lg hover:scale-105 active:scale-[0.98] transition-all duration-300 border border-white/10 text-center"
                   >
                     <MapPin size={12} className="text-white" />
                     Abrir en Google Maps
@@ -373,13 +378,13 @@ export default function Nosotros({ id }: { id: string }) {
                     onClick={() => setActiveImageIdx((activeImageIdx + galleryImages.length - 1) % galleryImages.length)}
                     className="bg-white/10 p-2.5 rounded-xl text-white hover:bg-primary transition-colors text-xs font-bold"
                   >
-                    Ant.
+                    Anterior
                   </button>
                   <button 
                     onClick={() => setActiveImageIdx((activeImageIdx + 1) % galleryImages.length)}
                     className="bg-white/10 p-2.5 rounded-xl text-white hover:bg-primary transition-colors text-xs font-bold"
                   >
-                    Sig.
+                    Siguiente
                   </button>
                 </div>
               </div>

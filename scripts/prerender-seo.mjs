@@ -214,7 +214,7 @@ const PAGES = [
     changefreq: 'monthly',
     title: 'Nosotros: Escuela de Aviación en Cancún | ICAAS',
     description:
-      'Conoce a ICAAS, escuela de aviación en Cancún liderando el adiestramiento aeronáutico del sureste. Nuestra historia, valores, simuladores y convenios con aerolíneas.',
+      'Conoce ICAAS, escuela de aviación en Cancún con Permiso AFAC F-213: historia, valores, instalaciones, mockup de cabina y convenios para alumnos.',
     body: `<h1>Nuestra Historia &amp; Excelencia.</h1>
 <p>Ubicada en la ciudad de Cancún, donde se encuentra uno de los principales aeropuertos internacionales del país, ICAAS nace como respuesta a la creciente demanda de adiestramiento aeronáutico especializado que cumpla con los estándares internacionales de seguridad y capacidad.</p>
 <h2>Ventajas al Ser Alumno</h2><h2>Pilares de ICAAS</h2><h2>Nuestras Instalaciones en Cancún</h2><h2>Preguntas Frecuentes</h2>`,
