@@ -85,7 +85,7 @@ export default function Home({ id }: { id: string }) {
             "itemOffered": {
               "@type": "Course",
               "name": "Sobrecargo de Aviación",
-              "description": "Fórmate profesionalmente como Sobrecargo de Aviación (Asistente de Vuelo) en Cancún con altos estándares y simulador de cabina de Airbus A320."
+              "description": "Fórmate profesionalmente como Sobrecargo de Aviación (Asistente de Vuelo) en Cancún con altos estándares y prácticas en mockup de cabina de pasajeros."
             }
           },
           {
@@ -311,7 +311,7 @@ export default function Home({ id }: { id: string }) {
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 w-full text-center">
           <div className="max-w-6xl mx-auto flex flex-col items-center">
-            <span className="text-xs text-[#ffffff] tracking-[0.3em] font-bold uppercase mb-4 block mt-8">Inscripciones abiertas 2026</span>
+            <span className="text-xs text-[#ffffff] tracking-[0.3em] font-bold uppercase mb-4 block mt-8">Inscripciones abiertas 2027</span>
             <h1 className="text-3xl sm:text-4xl md:text-[45px] text-[#EE3E3A] font-bold tracking-tight leading-tight md:leading-[50px] mb-6 md:mb-8 max-w-5xl uppercase">
               ICAAS Escuela de aviación en <span className="text-white">Cancún.</span>
             </h1>
@@ -382,7 +382,7 @@ export default function Home({ id }: { id: string }) {
                   1. Chatea con un Asesor
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-500 font-light leading-relaxed mb-6">
-                  Atención personalizada inmediata por WhatsApp. Resuelve dudas sobre costos, planes de pago y becas disponibles hoy mismo.
+                  Atención personalizada inmediata por WhatsApp. Resuelve dudas sobre costos, planes de pago y fechas de inicio.
                 </p>
               </div>
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-emerald-600 group-hover:text-emerald-700 pt-4 border-t border-gray-100">
@@ -434,7 +434,7 @@ export default function Home({ id }: { id: string }) {
                   3. Agenda Visita a Instalaciones
                 </h3>
                 <p className="text-xs sm:text-sm text-gray-500 font-light leading-relaxed mb-6">
-                  Ven a conocer nuestro simulador de cabina Airbus A320 y recorre nuestras aulas modernas ubicadas en Pabellón Bonampak.
+                  Ven a conocer nuestro mockup de cabina de pasajeros de 12 asientos y recorre nuestras aulas en Pabellón Bonampak.
                 </p>
               </div>
               <div className="flex items-center gap-2 text-xs font-black uppercase tracking-wider text-indigo-600 group-hover:text-indigo-700 pt-4 border-t border-gray-100">

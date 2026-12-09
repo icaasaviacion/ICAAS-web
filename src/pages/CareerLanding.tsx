@@ -63,7 +63,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       "@context": "https://schema.org",
       "@type": "Course",
       "name": "Sobrecargo de Aviación (Asistente de Vuelo)",
-      "description": "Fórmate profesionalmente como Sobrecargo de Aviación en Cancún con altos estándares y simulador de cabina de Airbus A320.",
+      "description": "Fórmate profesionalmente como Sobrecargo de Aviación en Cancún con altos estándares y prácticas en mockup de cabina de pasajeros.",
       "provider": {
         "@type": "EducationalOrganization",
         "name": "ICAAS Aviación",
@@ -142,7 +142,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         subtitle: "Entrenamiento inmersivo en cabina real",
         description: "En ICAAS contamos con un mockup de cabina de pasajeros que cuenta con 12 asientos, half galley y cumple rigurosamente con todo lo necesario para las prácticas operacionales y de seguridad que deben realizar los sobrecargos.",
         images: [
-          { src: cabin1, alt: "Mockup de cabina de pasajeros Airbus A320" },
+          { src: cabin1, alt: "Mockup de cabina de pasajeros de 12 asientos en ICAAS" },
           { src: cabin2, alt: "Puerta de evacuación y galley de entrenamiento" },
           { src: cabin3, alt: "Filas de asientos y compartimentos superiores de cabina" },
           { src: cabin4, alt: "Práctica de seguridad y servicio a bordo" }
@@ -196,7 +196,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       ],
       requisitos: [
         "Acta de nacimiento mexicana",
-        "Tener 18 años cumplidos antes de finalizar el trámite de licencia",
+        "Tener 18 años cumplidos o estar por cumplirlos",
         "Certificado total de Bachillerato (Preparatoria) terminado",
         "Constancia de aptitud psicofísica clase 3 vigente (Examen médico aeronáutico de la AFAC)",
         "4 fotografías tamaño pasaporte fondo blanco"
@@ -208,7 +208,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       faqs: [
         {
           question: "¿A partir de qué edad puedo iniciar a estudiar para Sobrecargo?",
-          answer: "La edad mínima requerida para iniciar tus estudios en la carrera de Sobrecargo en ICAAS es de 18 años cumplidos, asegurando que cumples con la edad legal exigida por las aerolíneas y autoridades aeronáuticas de inmediato."
+          answer: "Puedes inscribirte si ya tienes 18 años o estás por cumplirlos. Te orientamos para que tengas la edad requerida al momento de tramitar tu licencia ante la AFAC."
         },
         {
           question: "¿Es indispensable dominar el inglés antes de comenzar?",
@@ -308,7 +308,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       ],
       requisitos: [
         "Acta de nacimiento oficial",
-        "Tener 18 años cumplidos al tramitar su licencia de vuelo",
+        "Tener 18 años cumplidos o estar por cumplirlos",
         "Certificado total de educación media superior (Preparatoria) acreditado",
         "Constancia de aptitud psicofísica clase 3 vigente (Cita gestionada ante AFAC)",
         "4 fotografías tamaño pasaporte con retoque"
