@@ -276,22 +276,23 @@ export default function Cursos({ id }: { id: string }) {
     {
       id: "simulador-vr",
       title: "Simulador VR Inmersivo",
-      tagline: "Realidad Virtual Next Gen",
+      tagline: "Vive la experiencia de volar",
       category: 'aficionados',
-      categoryLabel: "Simulación & Práctica para Aficionados",
+      categoryLabel: "Experiencia de vuelo para el público en general",
       fichaCode: "ICAAS-SIM-VR",
-      format: "Entrenamiento inmersivo con cascos de Realidad Virtual Quest Pro y mandos de interacción 3D",
-      targetAudience: "Tanto pilotos estudiantes como entusiastas que deseen afinar la noción de espacialidad, orientación visual de pista, o pilotar interactivamente con visibilidad 3D real de 360 grados.",
+      format: "Sesión de 1 hora con visores de realidad virtual Quest Pro y acompañamiento de un guía de ICAAS",
+      targetAudience: "Cualquier persona que quiera saber qué se siente volar un avión: curiosos de la aviación, quienes buscan un regalo diferente o quienes piensan estudiar una carrera aeronáutica. No necesitas experiencia previa.",
       requirements: [
-        "Sin restricción de conocimientos específicos de vuelo; apto para todos los niveles de aprendizaje"
+        "No se requiere experiencia previa de vuelo",
+        "Reserva tu sesión con anticipación por WhatsApp"
       ],
-      description: "Sumérgete en la tecnología de entrenamiento inmersivo del futuro. Nuestro simulador con gafas de realidad virtual te transporta directamente a cabinas 3D de alta definición, sintiendo en tiempo real la espacialidad física de los mandos de navegación.",
-      overviewDescription: "La tecnología inmersiva de Realidad Virtual representa la frontera del aprendizaje aeronáutico del siglo XXI. El simulador te permite examinar una cabina interactiva en escala real tridimensional (1:1), incrementando un 100% el reconocimiento espacial al ejecutar aproximaciones visuales complejas o identificar rápidamente la localización de instrumentos de cabina.",
+      description: "Ponte los visores y toma los mandos: despega, vuela sobre el paisaje y aterriza un avión en una cabina 3D de 360 grados, acompañado por un guía de ICAAS en Cancún.",
+      overviewDescription: "Con nuestro simulador de realidad virtual te sientas en una cabina tridimensional a escala real y vuelas tú mismo el avión. Un guía de ICAAS te explica los controles, te acompaña en el despegue, el vuelo y el aterrizaje, y te ayuda a disfrutar la experiencia aunque nunca hayas estado en una cabina. Es una forma emocionante de vivir la aviación por una hora, ideal como experiencia, regalo o primer acercamiento a una carrera aeronáutica.",
       puntosImportantes: [
-        "Sensación real de profundidad y 3D en cabina con rastreo ocular y de mano.",
-        "Inmersión espacial acelerada ideal para planificar maniobras de tránsito o aproximaciones visuales.",
-        "Biblioteca interactiva de diferentes aeronaves en alta resolución estructural.",
-        "Taller moderno con guías de orientación en tiempo real de ICAAS Cancún."
+        "Cabina en 3D de 360 grados: mira a tu alrededor como si estuvieras dentro del avión.",
+        "Tú tomas los mandos: despegue, vuelo y aterrizaje guiados paso a paso.",
+        "Un guía de ICAAS te acompaña durante toda la sesión.",
+        "Ideal como experiencia, regalo o primer acercamiento a la aviación."
       ],
       planEstudios: [
         "Fase 1: Reconocimiento de cabina, flujos operativos en espacio tridimensional",
@@ -299,7 +300,7 @@ export default function Cursos({ id }: { id: string }) {
         "Fase 3: Patrones de tráfico y aproximación a pistas instrumentales con horizonte virtual",
         "Fase 4: Diagnóstico y evaluación técnica de orientación espacial aérea"
       ],
-      duracion: "Por hora o bloques de simulación programados",
+      duracion: "Sesiones de 1 hora",
       paquetes: [
         { label: "1 hora de inmersión VR", price: "$1,400 MXN / hr" },
         { label: "Bloque especial de 5 horas VR", price: "$1,200 MXN / hr" },
