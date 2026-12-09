@@ -105,6 +105,25 @@ function writeRoute(route, html) {
   fs.writeFileSync(path.join(DIST, clean, 'index.html'), html);
 }
 
+// FAQs leídas del código de cada página (mismas preguntas que ve el usuario)
+function readFaqs(file, from = null, to = null) {
+  let src = fs.readFileSync(path.resolve(file), 'utf-8');
+  if (from) src = src.slice(src.indexOf(from));
+  if (to && src.indexOf(to) > 0) src = src.slice(0, src.indexOf(to));
+  const out = [];
+  const re = /(?:question|q):\s*"((?:[^"\\]|\\.)*)",\s*(?:answer|a):\s*"((?:[^"\\]|\\.)*)"/g;
+  let m;
+  while ((m = re.exec(src))) out.push({ q: m[1].replace(/\\"/g, '"'), a: m[2].replace(/\\"/g, '"') });
+  return out;
+}
+const faqHtml = (faqs) =>
+  faqs.length ? `<h2>Preguntas frecuentes</h2>${faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}` : '';
+const faqLd = (faqs) => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+});
+
 const breadcrumb = (items) => ({
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -118,6 +137,7 @@ const breadcrumb = (items) => ({
 const PAGES = [
   {
     route: '/',
+    faqs: readFaqs('src/pages/Home.tsx'),
     priority: '1.0',
     changefreq: 'weekly',
     title: 'ICAAS Aviación | Escuela de Aviación en Cancún ✈️',
@@ -135,11 +155,12 @@ const PAGES = [
   },
   {
     route: '/sobrecargo',
+    faqs: readFaqs('src/pages/CareerLanding.tsx', 'sobrecargo: {', 'oficial: {'),
     priority: '0.9',
     changefreq: 'monthly',
-    title: 'Sobrecargo de aviación en Cancún | ICAAS Aviación',
+    title: 'Carrera de Sobrecargo de Aviación en Cancún | ICAAS',
     description:
-      'Estudia para Sobrecargo en ICAAS Aviación. Aprende habilidades de seguridad y servicio a bordo para trabajar en la industria aérea.',
+      'Estudia la carrera de Sobrecargo de Aviación en Cancún. Modalidad escolarizada o sabatina y prácticas en mockup de cabina. ¡Solicita informes!',
     course: 'Sobrecargo de Aviación',
     body: `<h1>Sobrecargo de Aviación</h1>
 <p>El corazón de la seguridad y el servicio en el cielo.</p>
@@ -152,11 +173,12 @@ const PAGES = [
   },
   {
     route: '/oficial',
+    faqs: readFaqs('src/pages/CareerLanding.tsx', 'oficial: {'),
     priority: '0.9',
     changefreq: 'monthly',
-    title: 'Oficial de operaciones en Cancún | ICAAS Aviación',
+    title: 'Oficial de Operaciones (Despachador) en Cancún | ICAAS',
     description:
-      'Fórmate como Oficial de Operaciones en ICAAS Aviación y aprende sobre seguridad operacional y coordinación en operaciones aéreas.',
+      'Estudia para Oficial de Operaciones (despachador de vuelo) con capacidad RTAR en Cancún. Práctica en entrenador sintético de vuelo. ¡Solicita informes!',
     course: 'Oficial de Operaciones',
     body: `<h1>Oficial de Operaciones</h1>
 <p>La precisión matemática y estrategia detrás de cada vuelo.</p>
@@ -167,9 +189,10 @@ const PAGES = [
   },
   {
     route: '/cursos',
+    faqs: readFaqs('src/pages/Cursos.tsx'),
     priority: '0.8',
     changefreq: 'monthly',
-    title: 'Cursos de Aviación, Entrenador Sintético y Simulador VR | ICAAS Cancún',
+    title: 'Cursos de Aviación y Simulador de Vuelo en Cancún | ICAAS',
     description:
       'Cursos de aviación en Cancún: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT, ALAR, horas de entrenador sintético de vuelo y simulador VR.',
     body: `<h1>Cursos y especialización.</h1>
@@ -186,9 +209,10 @@ const PAGES = [
   },
   {
     route: '/nosotros',
+    faqs: readFaqs('src/pages/Nosotros.tsx'),
     priority: '0.7',
     changefreq: 'monthly',
-    title: 'Nosotros y Convenios de Aviación | Escuela ICAAS Cancún',
+    title: 'Nosotros: Escuela de Aviación en Cancún | ICAAS',
     description:
       'Conoce a ICAAS, escuela de aviación en Cancún liderando el adiestramiento aeronáutico del sureste. Nuestra historia, valores, simuladores y convenios con aerolíneas.',
     body: `<h1>Nuestra Historia &amp; Excelencia.</h1>
@@ -199,7 +223,7 @@ const PAGES = [
     route: '/contacto',
     priority: '0.8',
     changefreq: 'monthly',
-    title: 'Admisiones y Contacto Directo de Aviación | ICAAS Cancún',
+    title: 'Contacto e Inscripciones | Escuela de Aviación ICAAS Cancún',
     description:
       'Ponte en contacto con ICAAS Aviación. Inicia tu proceso de inscripción para Sobrecargo u Oficial de Operaciones en Cancún. Llámanos o envíanos un mensaje.',
     body: `<h1>Escríbenos &amp; Despega.</h1>
@@ -255,7 +279,9 @@ function resolveImage(block) {
     const base = path.basename(imp[1], path.extname(imp[1]));
     const ext = path.extname(imp[1]);
     try {
-      const hit = fs.readdirSync(path.join(DIST, 'assets')).find((f) => f.startsWith(base) && f.endsWith(ext));
+      const esc_ = base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const re = new RegExp(`^${esc_}-[A-Za-z0-9_-]{8}\\${ext}$`);
+      const hit = fs.readdirSync(path.join(DIST, 'assets')).find((f) => re.test(f));
       if (hit) return `${SITE}/assets/${hit}`;
     } catch { /* ignore */ }
   }
@@ -279,6 +305,7 @@ const blogs = listMatch[1]
       slug,
       title,
       seoTitle: readField(block, 'seoTitle'),
+      seoDescription: readField(block, 'seoDescription'),
       excerpt: readField(block, 'excerpt') || '',
       content: readField(block, 'content') || '',
       category: readField(block, 'category') || 'Aviación',
@@ -323,9 +350,11 @@ for (const p of PAGES) {
   } else if (p.route !== '/') {
     jsonLd = breadcrumb([['Inicio', `${SITE}/`], [p.title.split('|')[0].trim(), url]]);
   }
+  const faqs = p.faqs || [];
+  if (faqs.length) jsonLd = [...(jsonLd ? [].concat(jsonLd) : []), faqLd(faqs)];
   const html = setBody(
     setMeta(template, { title: p.title, description: p.description, url, jsonLd }),
-    `${p.body}\n${navHtml()}\n${CONTACT_HTML}`
+    `${p.body}\n${faqHtml(faqs)}\n${navHtml()}\n${CONTACT_HTML}`
   );
   writeRoute(p.route, html);
   sitemap.push({ loc: url, lastmod: TODAY, changefreq: p.changefreq, priority: p.priority });
@@ -334,7 +363,7 @@ for (const p of PAGES) {
 for (const b of blogs) {
   const url = `${SITE}/blog/${b.slug}`;
   const title = b.seoTitle || `${b.title} | Blog ICAAS Aviación`;
-  const description = clip(b.excerpt);
+  const description = b.seoDescription || clip(b.excerpt);
   const jsonLd = [
     {
       '@context': 'https://schema.org',

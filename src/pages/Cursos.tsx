@@ -10,11 +10,11 @@ import {   Plane, ShieldCheck, Target, Users, Sparkles, Zap,
 import { LazyMap } from '../components/LazyMap';
 
 // Import image assets
-import a320Img from '../assets/images/regenerated_image_1777733588143_opt.webp';
-import ejecutivoImg from '../assets/images/regenerated_image_1777628075067_opt.webp';
-import genericImg from '../assets/images/regenerated_image_1777580804672_opt.webp';
-import simuladorVRImg from '../assets/images/regenerated_image_1777904006862.webp';
-import horaSimuladorImg from '../assets/images/regenerated_image_1777927339271.webp';
+import a320Img from '../assets/images/cabina-airbus-a320-curso-introduccion.webp';
+import ejecutivoImg from '../assets/images/sobrecargo-ejecutivo-aviacion-privada.webp';
+import genericImg from '../assets/images/logo-icaas-aviacion-cancun.webp';
+import simuladorVRImg from '../assets/images/simulador-de-realidad-virtual-vuelo-icaas.webp';
+import horaSimuladorImg from '../assets/images/entrenador-sintetico-de-vuelo-icaas-cancun.webp';
 
 interface CourseType {
   id: string;
@@ -44,7 +44,7 @@ export default function Cursos({ id }: { id: string }) {
   const [openFAQIndex, setOpenFAQIndex] = useState<number | null>(null);
 
   useSEO({
-    title: "Cursos de Aviación, Entrenador Sintético y Simulador VR | ICAAS Cancún",
+    title: "Cursos de Aviación y Simulador de Vuelo en Cancún | ICAAS",
     description: "Cursos de aviación en Cancún: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT, ALAR, horas de entrenador sintético de vuelo y simulador VR.",
     path: "/cursos",
     structuredData: {

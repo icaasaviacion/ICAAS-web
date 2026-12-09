@@ -12,7 +12,7 @@ export default function Contacto({ id }: { id: string }) {
   const [submitSuccess, setSubmitSuccess] = useState(false);
 
   useSEO({
-    title: "Admisiones y Contacto Directo de Aviación | ICAAS Cancún",
+    title: "Contacto e Inscripciones | Escuela de Aviación ICAAS Cancún",
     description: "Ponte en contacto con ICAAS Aviación. Inicia tu proceso de inscripción para Sobrecargo u Oficial de Operaciones en Cancún. Llámanos o envíanos un mensaje.",
     path: "/contacto",
     structuredData: {
