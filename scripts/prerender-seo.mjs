@@ -216,7 +216,8 @@ const PAGES = [
     description:
       'Conoce ICAAS, escuela de aviación en Cancún con Permiso AFAC F-213: historia, valores, instalaciones, mockup de cabina y convenios para alumnos.',
     body: `<h1>Nuestra Historia &amp; Excelencia.</h1>
-<p>Ubicada en la ciudad de Cancún, donde se encuentra uno de los principales aeropuertos internacionales del país, ICAAS nace como respuesta a la creciente demanda de adiestramiento aeronáutico especializado que cumpla con los estándares internacionales de seguridad y capacidad.</p>
+<p>ICAAS abrió sus puertas en 2026 en Cancún, donde se encuentra uno de los principales aeropuertos internacionales del país, para responder a la creciente demanda de adiestramiento aeronáutico que cumpla con los estándares de seguridad de la industria.</p>
+<p>Nuestros instructores tienen experiencia en aerolíneas como Mexicana de Aviación, Volaris, Viva e Interjet.</p>
 <h2>Ventajas al Ser Alumno</h2><h2>Pilares de ICAAS</h2><h2>Nuestras Instalaciones en Cancún</h2><h2>Preguntas Frecuentes</h2>`,
   },
   {

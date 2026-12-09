@@ -97,6 +97,14 @@ export default function Nosotros({ id }: { id: string }) {
       a: "Sí. ICAAS Aviación es un centro de capacitación aeronáutica autorizado por la Agencia Federal de Aviación Civil (AFAC) con el Permiso F-213."
     },
     {
+      q: "¿Quiénes son los instructores?",
+      a: "Nuestros instructores tienen experiencia en aerolíneas como Mexicana de Aviación, Volaris, Viva e Interjet, y llevan esa práctica real al salón de clases."
+    },
+    {
+      q: "¿Desde cuándo existe ICAAS?",
+      a: "ICAAS abrió sus puertas en 2026 en Cancún. Somos una escuela nueva, con instalaciones recién equipadas y el Permiso F-213 de la AFAC."
+    },
+    {
       q: "¿Qué instalaciones tiene la escuela?",
       a: "Contamos con aulas para clases teóricas, un mockup de cabina de pasajeros de 12 asientos para las prácticas de Sobrecargo, entrenador sintético de vuelo, simulador de realidad virtual y laboratorio de cómputo."
     },
@@ -131,7 +139,10 @@ export default function Nosotros({ id }: { id: string }) {
               Nuestra <span className="text-primary italic">Historia & Excelencia.</span>
             </h1>
             <p className="text-gray-400 text-sm sm:text-base leading-relaxed font-light">
-              Ubicada en la ciudad de Cancún, donde se encuentra uno de los principales aeropuertos internacionales del país, ICAAS nace como respuesta a la creciente demanda de adiestramiento aeronáutico especializado que cumpla con los estándares internacionales de seguridad y capacidad. Guiados por instructores con experiencia vasta en el medio aeronáutico, no limitamos el conocimiento al pizarrón: formamos profesionales con las competencias para afrontar problemas y situaciones reales durante la operación diaria.
+              ICAAS abrió sus puertas en 2026 en Cancún, donde se encuentra uno de los principales aeropuertos internacionales del país, para responder a la creciente demanda de adiestramiento aeronáutico que cumpla con los estándares de seguridad de la industria.
+            </p>
+            <p className="text-gray-400 text-sm sm:text-base leading-relaxed font-light">
+              Nuestros instructores tienen experiencia en aerolíneas como <strong className="text-white font-semibold">Mexicana de Aviación, Volaris, Viva e Interjet</strong>. Por eso no limitamos el conocimiento al pizarrón: formamos profesionales con las competencias para resolver situaciones reales de la operación diaria.
             </p>
           </div>
 
