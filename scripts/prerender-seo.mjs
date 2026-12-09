@@ -43,7 +43,7 @@ const NAV_LINKS = [
   ['/contacto', 'Contacto y admisiones'],
 ];
 
-const CONTACT_HTML = `<address>ICAAS Aviación · Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak, Cancún, Quintana Roo, México · WhatsApp y teléfono: <a href="https://wa.me/529988745882">998 874 5882</a> · Atención presencial lunes a viernes de 8:00 a 15:00 · WhatsApp y teléfono todos los días de 8:00 a 18:00 · Instagram y Facebook: @icaascancun</address>`;
+const CONTACT_HTML = `<address>ICAAS Aviación · Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak, Cancún, Quintana Roo, México · WhatsApp y teléfono: <a href="https://wa.me/529988745882">998 874 5882</a> · Atención presencial lunes a viernes de 8:00 a 15:00 · WhatsApp y teléfono todos los días de 8:00 a 18:00 · Correo: <a href="mailto:hola@vuela-caas.com">hola@vuela-caas.com</a> · Instagram y Facebook: @icaascancun</address>`;
 
 function navHtml() {
   return `<nav aria-label="Secciones"><ul>${NAV_LINKS.map(
