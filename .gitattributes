@@ -1,0 +1,8 @@
+# Evita que las imágenes se corrompan al editarse como texto
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+*.svg text eol=lf

@@ -16,7 +16,7 @@ export function useSEO({
   keywords,
   path = '',
   ogType = 'website',
-  ogImage = '/logo.png',
+  ogImage = '/og-image.jpg',
   structuredData
 }: SEOProps) {
   useEffect(() => {

@@ -4,6 +4,11 @@ import { motion, AnimatePresence } from 'motion/react';
 import { ArrowRight, Calendar, X, Tag, Link as LinkIcon, Check, Share2 } from 'lucide-react';
 import { Link, useNavigate, useSearchParams, useParams } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
+
+function toIsoDate(d: string): string {
+  const t = Date.parse(d);
+  return isNaN(t) ? d : new Date(t).toISOString().slice(0, 10);
+}
 import { BlogPost, DEFAULT_BLOGS } from '../data/blogs';
 
 interface BlogProps {
@@ -144,7 +149,7 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
           "headline": selectedBlog.title,
           "description": selectedBlog.excerpt,
           "image": selectedBlog.imageUrl,
-          "datePublished": selectedBlog.date,
+          "datePublished": toIsoDate(selectedBlog.date),
           "author": {
             "@type": "Organization",
             "name": "ICAAS Aviación"

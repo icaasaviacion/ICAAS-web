@@ -24,11 +24,11 @@ export default function Contacto({ id }: { id: string }) {
       "mainEntity": {
         "@type": "EducationalOrganization",
         "name": "ICAAS Aviación",
-        "telephone": "+52-998-321-4712",
+        "telephone": "+52-998-874-5882",
         "email": "hola@vuela-caas.com",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Av. Sayil, Smz 6, Central Sayil, Ofna 303",
+          "streetAddress": "Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak",
           "addressLocality": "Cancún",
           "addressRegion": "Quintana Roo",
           "postalCode": "77503",
@@ -124,9 +124,9 @@ export default function Contacto({ id }: { id: string }) {
               <ContactInfoCard 
                 icon={<Phone className="text-primary size-5" />}
                 title="Llámanos / WhatsApp"
-                detail="998 751 0172"
-                sub="Lun - Vie, 9am - 6pm"
-                href="https://wa.me/529987510172"
+                detail="998 874 5882"
+                sub="Todos los días, 8am - 6pm"
+                href="https://wa.me/529988745882"
               />
               <ContactInfoCard 
                 icon={<Mail className="text-primary size-5" />}
@@ -214,9 +214,9 @@ export default function Contacto({ id }: { id: string }) {
                    <h3 className="text-2xl font-black text-white mb-4 italic">ICAAS</h3>
                    <p className="text-[10px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
                    <div className="flex flex-col gap-3">
-                     <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
+                     <a href="https://wa.me/529988745882" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                        <Phone size={16} className="text-primary" />
-                       998 751 0172
+                       998 874 5882
                      </a>
                      <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                         <MapPin size={16} className="text-primary" />
