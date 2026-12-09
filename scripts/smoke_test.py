@@ -1,0 +1,50 @@
+"""Prueba rápida del sitio compilado (dist/) con un navegador real.
+Uso en CI: python scripts/smoke_test.py http://localhost:4173
+"""
+import sys
+from playwright.sync_api import sync_playwright
+
+BASE = sys.argv[1].rstrip('/')
+fallos = []
+
+def revisar(page, ruta, debe_contener, errores):
+    page.goto(BASE + ruta, wait_until='networkidle')
+    page.wait_for_timeout(1500)
+    texto = page.inner_text('body')
+    for t in debe_contener:
+        if t.lower() not in texto.lower():
+            fallos.append(f'{ruta}: no aparece "{t}"')
+    print(f'OK {ruta} — título: {page.title()}')
+
+with sync_playwright() as p:
+    b = p.chromium.launch()
+    for nombre, vp in [('móvil', {'width': 390, 'height': 844}), ('escritorio', {'width': 1366, 'height': 900})]:
+        page = b.new_page(viewport=vp)
+        errores = []
+        page.on('pageerror', lambda e: errores.append(str(e)))
+        print(f'--- {nombre}')
+        revisar(page, '/', ['Cancún'], errores)
+        revisar(page, '/sobrecargo', ['Sobrecargo'], errores)
+        revisar(page, '/cursos', ['Entrenador sintético de vuelo'], errores)
+        revisar(page, '/cursos/simulador-de-vuelo-cancun', ['$1,200 MXN'], errores)
+        revisar(page, '/cursos/simulador-realidad-virtual-cancun', ['$1,400 MXN'], errores)
+        revisar(page, '/aviso-de-privacidad', ['ICAAS AVIACIÓN S.A.S. de C.V.', 'derechos ARCO'], errores)
+        revisar(page, '/blog/guia-definitiva-para-ser-sobrecargo-en-mexico', ['sobrecargo'], errores)
+        # Abrir una ficha desde la lista cambia la URL
+        page.goto(BASE + '/cursos', wait_until='networkidle')
+        page.get_by_text('Ficha Técnica').last.click()
+        page.wait_for_timeout(1200)
+        if '/cursos/' not in page.url:
+            fallos.append(f'Al abrir una ficha la URL no cambió ({page.url})')
+        else:
+            print(f'OK ficha abre con URL {page.url}')
+        page.screenshot(path=f'smoke-{nombre}.png', full_page=False)
+        for e in errores:
+            fallos.append(f'[{nombre}] error JS: {e}')
+        page.close()
+    b.close()
+
+if fallos:
+    print('\n'.join(['FALLOS:'] + fallos))
+    sys.exit(1)
+print('Todo bien.')
