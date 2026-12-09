@@ -1,29 +1,25 @@
-// Workspace update to trigger GitHub export
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { useNavigate, Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
-import { 
-  ArrowRight, Plane, ShieldCheck, Users, Clock, 
-  CheckCircle2, Award, Briefcase, GraduationCap,
-  Layers, Star, Zap, Eye, Target, Sparkles, MapPin, Info,
-  Check, Mail, Phone, Send, Instagram, Facebook, MessageCircle, X, ChevronLeft, ChevronRight, Plus,
+import {
+  ArrowRight, Plane, CheckCircle2, GraduationCap, Sparkles, MapPin, Info,
+  Mail, Phone, Send, MessageCircle, X, ChevronLeft, ChevronRight, Plus,
   Building2, Languages, Stethoscope, Users2
 } from 'lucide-react';
 import { LazyMap } from '../components/LazyMap';
+import { LoadWhenVisible } from '../components/LoadWhenVisible';
 import { trackEvent } from '../lib/analytics';
-import Blog from './Blog';
 
-// Import images from assets to allow Vite to bundle them correctly
+// El bloque del blog trae el texto de todos los artículos: se descarga solo al acercarse a esa sección
+const HomeBlogPreview = lazy(() => import('../components/HomeBlogPreview'));
+
+// Imágenes: versión completa (lightbox / pantallas grandes) y versión reducida (tarjetas y celular)
 import heroImg from '../assets/images/sobrecargos-de-aviacion-en-plataforma.webp';
-import a320Img from '../assets/images/cabina-airbus-a320-curso-introduccion.webp';
-import ejecutivoImg from '../assets/images/sobrecargo-ejecutivo-aviacion-privada.webp';
-import genericImg from '../assets/images/logo-icaas-aviacion-cancun.webp';
-import sobrecargoImg from '../assets/images/sobrecargos-de-aviacion-en-plataforma.webp';
+import heroImgSmall from '../assets/images/small/sobrecargos-de-aviacion-en-plataforma-960.webp';
 import oficialImg from '../assets/images/oficial-de-operaciones-plataforma-aeropuerto.webp';
-import simuladorVRImg from '../assets/images/simulador-de-realidad-virtual-vuelo-icaas.webp';
-import horaSimuladorImg from '../assets/images/entrenador-sintetico-de-vuelo-icaas-cancun.webp';
-import fac1Img from '../assets/images/aula-escuela-de-aviacion-cancun.webp'; 
+import oficialImgSmall from '../assets/images/small/oficial-de-operaciones-plataforma-aeropuerto-960.webp';
+import fac1Img from '../assets/images/aula-escuela-de-aviacion-cancun.webp';
 import fac2Img from '../assets/images/mockup-cabina-panel-de-servicio-pasajeros.webp';
 import fac3Img from '../assets/images/recepcion-icaas-escuela-de-aviacion.webp';
 import fac4Img from '../assets/images/laboratorio-de-computo-icaas-cancun.webp';
@@ -32,9 +28,20 @@ import fac6Img from '../assets/images/mockup-cabina-chaleco-salvavidas.webp';
 import fac7Img from '../assets/images/entrenador-sintetico-panel-de-instrumentos.webp';
 import fac8Img from '../assets/images/vista-pabellon-bonampak-cancun.webp';
 import fac9Img from '../assets/images/entrenador-sintetico-garmin-g1000.webp';
+import fac1Thumb from '../assets/images/small/aula-escuela-de-aviacion-cancun-640.webp';
+import fac2Thumb from '../assets/images/small/mockup-cabina-panel-de-servicio-pasajeros-640.webp';
+import fac3Thumb from '../assets/images/small/recepcion-icaas-escuela-de-aviacion-640.webp';
+import fac4Thumb from '../assets/images/small/laboratorio-de-computo-icaas-cancun-640.webp';
+import fac5Thumb from '../assets/images/small/mockup-cabina-asientos-de-pasajeros-640.webp';
+import fac6Thumb from '../assets/images/small/mockup-cabina-chaleco-salvavidas-640.webp';
+import fac7Thumb from '../assets/images/small/entrenador-sintetico-panel-de-instrumentos-640.webp';
+import fac8Thumb from '../assets/images/small/vista-pabellon-bonampak-cancun-640.webp';
+import fac9Thumb from '../assets/images/small/entrenador-sintetico-garmin-g1000-640.webp';
+
+const sobrecargoImg = heroImg;
+const sobrecargoImgSmall = heroImgSmall;
 
 export default function Home({ id }: { id: string }) {
-  const navigate = useNavigate();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
 
@@ -108,7 +115,6 @@ export default function Home({ id }: { id: string }) {
     try {
       // 1. Save to Google Sheets (if configured)
       const sheetUrl = import.meta.env.VITE_GOOGLE_SHEETS_URL;
-      console.log("Intentando enviar a Google Sheets...", sheetUrl ? "URL Detectada" : "URL NO DETECTADA");
       
       if (sheetUrl) {
         const urlParams = new URLSearchParams();
@@ -129,14 +135,11 @@ export default function Home({ id }: { id: string }) {
             },
             body: urlParams.toString()
           });
-          console.log("Petición enviada correctamente (modo simple)");
         } catch (fetchError) {
           console.error("Error crítico en fetch:", fetchError);
         }
       } else {
         console.warn("VITE_GOOGLE_SHEETS_URL no está configurada en este entorno.");
-        // Fallback para pruebas
-        console.log("Simulación de envío:", { nombre, correo, celular, curso, mensaje });
       }
       
       // Track conversion event in Google Analytics
@@ -153,423 +156,94 @@ export default function Home({ id }: { id: string }) {
     }
   };
 
-  const specializedCourses = [
-    {
-      id: "a320",
-      title: "Introducción al A320",
-      tagline: "Airbus Series",
-      description: "Curso introductorio a la filosofía Airbus y a los sistemas y procedimientos del A320.",
-      puntosImportantes: [
-        "Formación integral basada en el estándar APS MCC, alineada a operaciones reales de aerolínea",
-        "Enfoque en desarrollo de competencias técnicas y no técnicas (CRM)",
-        "Introducción a la filosofía Airbus, orientada a la automatización y seguridad operacional",
-        "Comprensión de los principales sistemas del A320 y su lógica de funcionamiento",
-        "Entrenamiento en el uso del FMS, autopilot y autothrust",
-        "Interpretación y gestión de modos de vuelo mediante el FMA",
-        "Aplicación de SOPs (Procedimientos Operativos Estándar) en entorno multicrew",
-        "Desarrollo de habilidades de comunicación, liderazgo y toma de decisiones en cabina",
-        "Preparación estructurada para sesiones en simulador de vuelo"
-      ],
-      planEstudios: [
-        "Concepto APS MCC",
-        "Filosofía Airbus",
-        "Sistemas del A320",
-        "Automatización y gestión de vuelo",
-        "Procedimientos de operación (SOPs)",
-        "Preparación para simulador"
-      ],
-      entrenamiento: "Introducción y SOPs básicos, Automatización básica, Perfil de vuelo completo, Escenarios complejos, Line Oriented Flight Training",
-      duracion: "24 Hrs. Teoría / 20 Hrs. Simulador",
-      paquetes: [],
-      image: a320Img,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Introducci%C3%B3n%20al%20A320."
-    },
-    {
-      id: "ejecutivo",
-      title: "Sobrecargo Ejecutivo",
-      tagline: "Curso VIP",
-      description: "Especialización para sobrecargos que desean ingresar al mundo de la aviación privada de lujo. Aprende los protocolos más exigentes de servicio VIP y atención a pasajeros de alto perfil.",
-      puntosImportantes: [
-        "Protocolo y Etiqueta Internacional",
-        "Seguridad en aviación corporativa",
-        "Discreción y servicio personalizado"
-      ],
-      planEstudios: [
-        "Diferencias de la aviación comercial y la aviación ejecutiva",
-        "Conocimiento de los equipos a bordo",
-        "Presentación y etiqueta del Sobrecargo ejecutivo",
-        "Gestión y manejo de catering",
-        "Atención y manejo de clientes VIP",
-        "Protocolo, manejo y cuidados del servicio de catering",
-        "Servicio y manejo de Maridajes",
-        "Conocimiento Básico de etiqueta y servicio del Vino"
-      ],
-      nota: "Para tomar este curso no es requisito indispensable contar con la licencia de Sobrecargo de aviación (puedes tomarlo por conocimiento general o gusto personal); sin embargo, ten en cuenta que para ejercer profesionalmente como Sobrecargo Ejecutivo en una aerolínea o empresa privada, sí te será requerida la licencia oficial.",
-      entrenamiento: "Prácticas reales de montaje de cabina VIP y simulación de servicio de primera clase.",
-      duracion: "8 horas en dos días",
-      paquetes: [],
-      image: ejecutivoImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Sobrecargo%20Ejecutivo."
-    },
-    {
-      id: "crm",
-      title: "CRM",
-      tagline: "Resource Mgmt",
-      description: "El programa de Crew Resource Management (CRM) está diseñado para desarrollar en el alumno las habilidades no técnicas esenciales para la operación segura y eficiente de aeronaves, enfocándose en la comunicación efectiva, el liderazgo, la toma de decisiones, el trabajo en equipo, la conciencia situacional y la gestión de la carga de trabajo. A través de un enfoque basado en competencias, el curso combina teoría, análisis de casos reales, ejercicios prácticos y simulaciones que permiten al estudiante aplicar estrategias de coordinación y gestión de recursos en entornos normales, anormales y de emergencia, contribuyendo a la prevención de errores humanos y al fortalecimiento de la seguridad operacional.",
-      puntosImportantes: [
-        "Aplicar técnicas efectivas de comunicación y coordinación en operaciones aéreas.",
-        "Gestionar la carga de trabajo y priorizar tareas en entornos dinámicos.",
-        "Demostrar liderazgo y habilidades de trabajo en equipo en condiciones normales y de alta presión.",
-        "Mantener conciencia situacional para anticipar y mitigar riesgos operacionales.",
-        "Identificar y corregir errores humanos antes de que comprometan la seguridad.",
-        "Utilizar herramientas de toma de decisiones para seleccionar la mejor acción disponible en situaciones críticas.",
-        "Integrrar el CRM como parte de la cultura de seguridad operacional de la organización."
-      ],
-      planEstudios: [],
-      entrenamiento: "",
-      duracion: "8 Hrs.",
-      paquetes: [],
-      image: genericImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
-    },
-    {
-      id: "cfit",
-      title: "CFIT",
-      tagline: "Controlled Flight",
-      description: "El programa de Controlled Flight Into Terrain (CFIT) está diseñado para proporcionar al alumno el conocimiento, las habilidades y las actitudes necesarias para prevenir incidentes y accidentes en los que una aeronave, en pleno control y con funcionamiento normal, impacta contra el terreno, agua u obstáculo. El curso combina teoría, análisis de casos reales, estudio de procedimientos operacionales y prácticas en simulador para que el estudiante identifique factores contribuyentes, aplique técnicas de prevención y utilice correctamente los sistemas de alerta y evasión, reforzando la seguridad operacional mediante la conciencia situacional y la toma de decisiones acertadas.",
-      puntosImportantes: [
-        "Reconocer las causas y factores contribuyentes a accidentes tipo CFIT.",
-        "Aplicar procedimientos operacionales para prevenir el impacto controlado contra el terreno.",
-        "Interpretar y reaccionar adecuadamente ante alertas TAWS/GPWS.",
-        "Mantener conciencia situacional en todas las fases del vuelo, especialmente en entornos de baja visibilidad o terreno elevado.",
-        "Analizar y utilizar cartas aeronáuticas y bases de datos de navegación para evitar zonas de riesgo.",
-        "Coordinar y comunicar eficazmente con la tripulación para la toma de decisiones preventivas.",
-        "Integrar la prevención de CFIT dentro de los programas de seguridad operacional de la organización."
-      ],
-      planEstudios: [],
-      entrenamiento: "",
-      duracion: "8 Hrs.",
-      paquetes: [],
-      image: genericImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
-    },
-    {
-      id: "alar",
-      title: "ALAR",
-      tagline: "Approach/Landing",
-      description: "El programa de Approach and Landing Accident Reduction (ALAR) tiene como propósito capacitar al alumno en la identificación, prevención y mitigación de riesgos asociados a las fases críticas de aproximación y aterrizaje, a través del dominio de procedimientos operacionales, la correcta aplicación de criterios de aproximación estabilizada y la ejecución de maniobras de frustrada cuando sea necesario. El curso integra fundamentos teóricos, análisis de casos reales, uso de ayudas a la navegación y ejercicios prácticos en simulador, con un enfoque basado en competencias que fomenta la toma de decisiones seguras.",
-      puntosImportantes: [
-        "Identificar factores de riesgo y causas frecuentes de incidentes y accidentes en aproximación y aterrizaje.",
-        "Aplicar criterios y procedimientos de aproximación estabilizada.",
-        "Ejecutar maniobras de aproximación frustrada de acuerdo con procedimientos publicados.",
-        "Utilizar correctamente ayudas a la navegación y sistemas de alerta TAWS/GPWS.",
-        "Mantener conciencia situacional en entornos operativos cambiantes.",
-        "Coordinar de manera efectiva con la tripulación aplicando principios de CRM.",
-        "Integrar la prevención ALAR en la cultura de seguridad operacional de la organización."
-      ],
-      planEstudios: [],
-      entrenamiento: "",
-      duracion: "8 Hrs.",
-      paquetes: [],
-      image: genericImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20cursos%20peri%C3%B3dicos."
-    },
-    {
-      id: "hora-de-simulador",
-      title: "Hora de Simulador",
-      tagline: "Entrenamiento",
-      description: "Vive la experiencia de pilotar un avión real en nuestro simulador de vuelo. Durante una hora, despegarás, volarás y aterrizarás como un verdadero piloto, con escenarios reales y acompañamiento profesional. Una experiencia intensa, inmersiva y simplemente inolvidable.",
-      puntosImportantes: [],
-      planEstudios: [],
-      entrenamiento: "",
-      duracion: "Variable",
-      paquetes: [
-        { label: "1 hora", price: "$1,200 p/hora" },
-        { label: "5 horas", price: "$1,000 p/hora" },
-        { label: "A partir de la 6ta hora", price: "$900 p/hora" }
-      ],
-      image: horaSimuladorImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
-    },
-    {
-      id: "simulador-vr",
-      title: "Simulador VR",
-      tagline: "Next Gen",
-      description: "Sumérgete en el futuro del vuelo con nuestro simulador de realidad virtual. Vive una experiencia 360° donde cada movimiento se siente real: despega, maniobra y aterriza dentro de una cabina totalmente inmersiva. No lo ves… lo vives.",
-      puntosImportantes: [],
-      planEstudios: [],
-      entrenamiento: "",
-      duracion: "Variable",
-      paquetes: [
-        { label: "1 hora", price: "$1,400 p/hora" },
-        { label: "5 horas", price: "$1,200 p/hora" },
-        { label: "A partir de la 6ta hora", price: "$1,000 p/hora" }
-      ],
-      image: simuladorVRImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
-    }
-  ];
-
   const careers = [
     {
       id: "sobrecargo",
       title: "Sobrecargo de Aviación",
       shortDesc: "El rostro de la aerolínea en el cielo. Formación integral en seguridad y servicio.",
-      description: "La carrera de Sobrecargo de Aviación te prepara para brindar seguridad y servicio de alto nivel a bordo de aeronaves, combinando habilidades de atención al cliente, manejo de emergencias y trabajo en equipo. Es una profesión dinámica, internacional y llena de oportunidades para quienes buscan desarrollarse en la industria aérea.",
-      perfil: "Persona con vocación de servicio, interés en el ámbito aeronáutico y disposición para trabajar en entornos dinámicos, multiculturales y de alta responsabilidad. Habilidades comunicativas, capacidad de trabajar bajo presión y un fuerte sentido de disciplina y compromiso.",
-      planEstudios: [
-        "Introducción al medio aeronáutico",
-        "Aerodinámica",
-        "Meteorología",
-        "Reglamentación aérea",
-        "Factores humanos",
-        "Transporte de mercancías peligrosas",
-        "Inglés técnico aeronáutico",
-        "Requerimientos técnicos",
-        "Primeros auxilios",
-        "Disposiciones generales y servicio a bordo",
-        "Seguridad y procedimientos de emergencia"
-      ],
-      entrenamiento: "Primeros auxilios, Servicios a bordo y Procedimientos de emergencia.",
-      requisitos: [
-        "Acta de nacimiento (18+)",
-        "Certificado de bachillerato / preparatoria",
-        "4 fotografías tamaño pasaporte",
-        "Constancia de aptitud psicofísica clase 3"
-      ],
-      duration: "Escolarizado (L-V) 6 meses / Sabatino 10 meses",
       image: sobrecargoImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Sobrecargo%20de%20Aviaci%C3%B3n."
+      imageSmall: sobrecargoImgSmall,
     },
     {
       id: "oficial",
       title: "Oficial de Operaciones",
       shortDesc: "La precisión detrás de cada despegue. El cerebro de la operación aérea.",
-      description: "La carrera de Oficial de Operaciones te forma para ser el cerebro detrás de cada vuelo, planificando rutas, analizando condiciones y garantizando operaciones seguras y eficientes. Es una profesión clave en la aviación, ideal para quienes buscan responsabilidad y toma de decisiones.",
-      perfil: "Disposición para el trabajo en entornos dinámicos y bajo presión. Habilidades básicas de comunicación oral y escrita en español, capacidad de análisis y razonamiento lógico-matemático.",
-      planEstudios: [
-        "Introducción al centro de capacitación",
-        "Síntesis histórica de la aviación",
-        "Gramática",
-        "Principios de la administración",
-        "Medicina de aviación",
-        "Legislación aeronáutica nacional e internacional",
-        "Factores humanos",
-        "Características de las aeronaves y sus sistemas",
-        "Aerodinámica",
-        "Meteorología 1 y 2",
-        "Reglamento de control de tránsito aéreo",
-        "Inglés técnico aeronáutico",
-        "Comunicaciones aeronáuticas 1 y 2",
-        "Servicios de información aeronáutica",
-        "Servicio de tránsito aéreo",
-        "Navegación aérea",
-        "Sistemas de navegación aérea avanzados",
-        "Operaciones aeronáuticas 1 y 2",
-        "Transporte de mercancías peligrosas por vía aérea",
-        "Seguridad"
-      ],
-      entrenamiento: "05 Hrs. en entrenador sintético IFR, 200 Hrs. de laboratorio de operaciones y 240 Hrs. en oficina de despacho.",
-      requisitos: [
-        "Acta de nacimiento (18+)",
-        "Certificado de bachillerato / preparatoria",
-        "4 fotografías tamaño pasaporte",
-        "Constancia de aptitud psicofísica clase 3"
-      ],
-      duration: "Escolarizado (L-V) 7 meses / Sabatino 10 meses",
       image: oficialImg,
-      whatsapp: "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Oficial%20de%20Operaciones."
+      imageSmall: oficialImgSmall,
     }
   ];
 
-  const [selectedCareer, setSelectedCareer] = React.useState<null | typeof careers[0]>(null);
   const [lightboxIndex, setLightboxIndex] = React.useState<number | null>(null);
   const [openFAQIndex, setOpenFAQIndex] = React.useState<number | null>(null);
 
   const facilitiesImages = [
-    { 
-      src: fac1Img, 
-      alt: "Simulador de vuelo profesional en ICAAS Cancún", 
-      title: "Simulador de vuelo - ICAAS Escuela de Aviación",
-      name: "Simulador de Vuelo Profesional",
-      description: "Estudiantes de aviación de ICAAS Cancún realizando entrenamiento práctico en simulador de vuelo certificado de última tecnología."
+    {
+      src: fac1Img,
+      thumb: fac1Thumb,
+      alt: "Aula de clases teóricas de ICAAS en Cancún",
+      name: "Aula de teoría",
+      description: "Salón para las clases teóricas de las carreras de Sobrecargo y Oficial de Operaciones."
     },
-    { 
-      src: fac2Img, 
-      alt: "Aulas modernas para clases teóricas de aviación en Cancún", 
-      title: "Aulas de teoría - ICAAS Escuela de Aviación",
-      name: "Aulas de Teoría Aeronáutica",
-      description: "Salones de clases modernos y equipados para la enseñanza teórica de pilotos, sobrecargos y oficiales de operaciones en Cancún."
+    {
+      src: fac2Img,
+      thumb: fac2Thumb,
+      alt: "Panel de servicio a pasajeros en el mockup de cabina de ICAAS",
+      name: "Mockup de cabina: panel de servicio",
+      description: "Panel superior con luces de lectura y ventilación en el mockup de cabina donde practican los sobrecargos."
     },
-    { 
-      src: fac3Img, 
-      alt: "Estudiantes de aviación interactuando en las instalaciones de ICAAS Cancún", 
-      title: "Comunidad estudiantil - ICAAS Escuela de Aviación",
-      name: "Estudiantes de Aviación Comercial",
-      description: "Comunidad académica de ICAAS interactuando y compartiendo experiencias en el campus de Cancún."
+    {
+      src: fac3Img,
+      thumb: fac3Thumb,
+      alt: "Recepción de ICAAS Escuela de Aviación en Pabellón Bonampak",
+      name: "Recepción",
+      description: "Área de atención para alumnos y aspirantes en Pabellón Bonampak, Cancún."
     },
-    { 
-      src: fac4Img, 
-      alt: "Biblioteca técnica con material de estudio para pilotos y sobrecargos", 
-      title: "Biblioteca técnica - ICAAS Escuela de Aviación",
-      name: "Biblioteca Técnica de Aviación",
-      description: "Colección completa de manuales de vuelo, reglamentación aérea y material de estudio técnico para la formación aeronáutica."
+    {
+      src: fac4Img,
+      thumb: fac4Thumb,
+      alt: "Equipo de cómputo en el laboratorio de ICAAS Cancún",
+      name: "Laboratorio de cómputo",
+      description: "Equipos para prácticas de planeación y despacho de vuelos."
     },
-    { 
-      src: fac5Img, 
-      alt: "Prácticas de seguridad de vuelo y equipo de emergencia", 
-      title: "Talleres prácticos - ICAAS Escuela de Aviación",
-      name: "Taller de Prácticas de Seguridad",
-      description: "Entrenamiento práctico con equipos de seguridad de cabina, toboganes de evacuación y simulacros de emergencia de sobrecargo."
+    {
+      src: fac5Img,
+      thumb: fac5Thumb,
+      alt: "Asientos de pasajeros en el mockup de cabina de ICAAS",
+      name: "Mockup de cabina: asientos",
+      description: "Asientos con cinturón de seguridad para las prácticas de seguridad y servicio a bordo."
     },
-    { 
-      src: fac6Img, 
-      alt: "Instalaciones principales del centro de adiestramiento aeronáutico ICAAS Cancún", 
-      title: "Campus Cancún - ICAAS Escuela de Aviación",
-      name: "Campus Principal ICAAS Cancún",
-      description: "Edificio central e instalaciones administrativas y académicas de la mejor escuela de aviación en Quintana Roo, México."
+    {
+      src: fac6Img,
+      thumb: fac6Thumb,
+      alt: "Chaleco salvavidas bajo el asiento en el mockup de cabina de ICAAS",
+      name: "Mockup de cabina: equipo de emergencia",
+      description: "Chaleco salvavidas bajo el asiento para practicar los procedimientos de emergencia de sobrecargo."
     },
-    { 
-      src: fac7Img, 
-      alt: "Sistemas avanzados de instrucción práctica en la escuela de aviación ICAAS", 
-      title: "Instrucción Práctica de Vanguardia - ICAAS",
-      name: "Sistemas de Instrucción Práctica",
-      description: "Equipos interactivos, maquetas de cabina y tecnología multimedia avanzada para facilitar el aprendizaje de los alumnos."
+    {
+      src: fac7Img,
+      thumb: fac7Thumb,
+      alt: "Panel de instrumentos del entrenador sintético de vuelo de ICAAS",
+      name: "Entrenador sintético de vuelo",
+      description: "Panel de instrumentos y mandos del entrenador sintético de vuelo."
     },
-    { 
-      src: fac8Img, 
-      alt: "Estudiantes en área de estudio y lounge de aviación", 
-      title: "Área de estudio - ICAAS Escuela de Aviación",
-      name: "Área de Estudio y Convivencia",
-      description: "Un espacio de estudio colaborativo diseñado para que los alumnos de aviación trabajen en proyectos y compartan conocimientos."
+    {
+      src: fac8Img,
+      thumb: fac8Thumb,
+      alt: "Vista de Pabellón Bonampak, sede de ICAAS en Cancún",
+      name: "Pabellón Bonampak",
+      description: "Plaza donde se ubica ICAAS, sobre Av. Sayil en Cancún."
     },
-    { 
-      src: fac9Img, 
-      alt: "Laboratorio de despacho y meteorología de operaciones de vuelo", 
-      title: "Laboratorio de operaciones - ICAAS Escuela de Aviación",
-      name: "Laboratorio de Despacho de Vuelos",
-      description: "Sistemas avanzados de cómputo para la planificación de rutas, análisis de clima y despacho de aeronaves."
+    {
+      src: fac9Img,
+      thumb: fac9Thumb,
+      alt: "Pantallas Garmin G1000 del entrenador sintético de vuelo de ICAAS",
+      name: "Entrenador sintético: Garmin G1000",
+      description: "Pantallas de navegación Garmin G1000 del entrenador sintético de vuelo."
     }
   ];
 
   return (
     <div id={id} className="overflow-hidden">
-      {/* Career Detail Modal */}
-      <AnimatePresence>
-        {selectedCareer && (
-          <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-10">
-            <motion.div 
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              onClick={() => setSelectedCareer(null)}
-              className="absolute inset-0 bg-secondary/95 backdrop-blur-md"
-            />
-            <motion.div 
-              initial={{ opacity: 0, scale: 0.9, y: 20 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={{ opacity: 0, scale: 0.9, y: 20 }}
-              className="relative w-full max-w-5xl bg-white rounded-[32px] md:rounded-[40px] shadow-2xl overflow-hidden max-h-[92vh] md:max-h-[90vh] flex flex-col"
-            >
-              <button 
-                onClick={() => setSelectedCareer(null)}
-                className="absolute top-4 right-4 md:top-6 md:right-6 z-30 size-10 md:size-12 bg-neutral/80 backdrop-blur-md rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all font-black shadow-lg"
-              >
-                ✕
-              </button>
-              
-              <div className="flex-grow overflow-y-auto overscroll-contain">
-                <div className="grid grid-cols-1 lg:grid-cols-5 h-auto">
-                  <div className="lg:col-span-2 relative min-h-[250px] md:min-h-[300px]">
-                    <img 
-                      src={selectedCareer.image} 
-                      alt={selectedCareer.title}
-                      className="absolute inset-0 w-full h-full object-cover" 
-                      fetchPriority="high"
-                      decoding="sync"
-                    />
-                    <div className="absolute inset-0 bg-secondary/10" />
-                  </div>
-                  <div className="lg:col-span-3 p-10 md:p-16 pb-0 md:pb-0">
-                    <span className="tag-label text-primary mb-4 block">Ficha Técnica de Carrera</span>
-                    <h2 className="text-4xl md:text-5xl mb-8 leading-none">{selectedCareer.title}</h2>
-                    
-                    <div className="space-y-10 pb-10">
-                      <section>
-                        <h4 className="text-xs uppercase font-black tracking-widest text-secondary mb-3 flex items-center gap-2">
-                          <div className="w-1.5 h-1.5 bg-primary rounded-full" /> Descripción
-                        </h4>
-                        <p className="text-gray-500 font-light leading-relaxed mb-6">{selectedCareer.description}</p>
-                        <h4 className="text-xs uppercase font-black tracking-widest text-secondary mb-3 flex items-center gap-2">
-                          <div className="w-1.5 h-1.5 bg-primary rounded-full" /> Perfil del Aspirante
-                        </h4>
-                        <p className="text-gray-500 font-light leading-relaxed">{selectedCareer.perfil}</p>
-                      </section>
-
-                      <section className="space-y-10 items-start">
-                         <div className="bg-neutral p-8 rounded-3xl border border-gray-100">
-                            <h4 className="text-xs uppercase font-black tracking-widest text-secondary mb-5 text-primary italic flex items-center gap-2">
-                               <Layers size={14} /> Plan de Estudios
-                            </h4>
-                            <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-4">
-                               {selectedCareer.planEstudios.map((item, idx) => (
-                                 <li key={idx} className="text-[10px] sm:text-xs font-bold text-secondary flex gap-2 leading-tight items-start">
-                                    <span className="text-primary italic">/</span> {item}
-                                 </li>
-                               ))}
-                            </ul>
-                         </div>
-
-                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                            <div>
-                              <h4 className="text-xs uppercase font-black tracking-widest text-secondary mb-3">Entrenamiento Práctico</h4>
-                              <p className="text-gray-500 text-xs font-light leading-relaxed">{selectedCareer.entrenamiento}</p>
-                            </div>
-                            <div>
-                              <h4 className="text-xs uppercase font-black tracking-widest text-secondary mb-4 text-primary italic flex items-center gap-2">
-                                 <ShieldCheck size={14} /> Requisitos de Ingreso
-                              </h4>
-                              <ul className="space-y-3">
-                                 {selectedCareer.requisitos.map((item, idx) => (
-                                   <li key={idx} className="text-[10px] sm:text-xs font-bold text-secondary flex gap-2">
-                                      <Check className="size-3 text-primary shrink-0" /> {item}
-                                    </li>
-                                 ))}
-                              </ul>
-                            </div>
-                         </div>
-                      </section>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div className="p-4 sm:p-5 md:px-16 md:py-8 border-t border-gray-100 bg-neutral flex flex-row justify-between items-center gap-4 md:gap-6 shrink-0 z-10">
-                 <div>
-                    <span className="tag-label block mb-1 text-[8px] md:text-[10px]">Duración del Programa</span>
-                    <ul className="flex flex-col gap-1 mt-1">
-                      {selectedCareer.duration.split(' / ').map((d, i) => (
-                        <li key={i} className="text-xs sm:text-sm md:text-xl font-black text-secondary uppercase italic flex items-center gap-1.5 leading-none">
-                          <Check className="size-3 md:size-4 text-primary shrink-0" />
-                          <span>{d}</span>
-                        </li>
-                      ))}
-                    </ul>
-                 </div>
-                 <a 
-                    href={(selectedCareer as any).whatsapp || "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n."} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="shrink-0 text-center bg-primary text-white px-5 py-3 sm:px-6 sm:py-4 md:px-10 md:py-5 rounded-xl font-black uppercase text-[8px] md:text-[10px] tracking-[0.2em] shadow-primary-glow hover:scale-105 transition-transform"
-                 >
-                    Inscribirse ahora
-                 </a>
-              </div>
-            </motion.div>
-          </div>
-        )}
-      </AnimatePresence>
-
       {/* Lightbox Modal */}
       <AnimatePresence>
         {lightboxIndex !== null && (
@@ -583,17 +257,20 @@ export default function Home({ id }: { id: string }) {
             <button
               className="absolute top-6 right-6 p-4 text-white hover:text-primary z-50"
               onClick={() => setLightboxIndex(null)}
+              aria-label="Cerrar foto"
             >
               <X size={32} />
             </button>
             <button
               className="absolute left-6 p-4 text-white hover:text-primary z-50"
+              aria-label="Foto anterior"
               onClick={(e) => { e.stopPropagation(); setLightboxIndex((lightboxIndex - 1 + facilitiesImages.length) % facilitiesImages.length); }}
             >
               <ChevronLeft size={48} />
             </button>
             <button
               className="absolute right-6 p-4 text-white hover:text-primary z-50"
+              aria-label="Foto siguiente"
               onClick={(e) => { e.stopPropagation(); setLightboxIndex((lightboxIndex + 1) % facilitiesImages.length); }}
             >
               <ChevronRight size={48} />
@@ -608,7 +285,6 @@ export default function Home({ id }: { id: string }) {
               className="max-w-full max-h-[80vh] object-contain rounded-2xl"
               onClick={(e) => e.stopPropagation()}
               decoding="async"
-              referrerPolicy="no-referrer"
             />
           </motion.div>
         )}
@@ -618,25 +294,24 @@ export default function Home({ id }: { id: string }) {
       <section id="inicio" className="relative min-h-[95vh] pt-32 pb-20 flex items-center overflow-hidden bg-black">
         <div className="absolute inset-0 z-0">
           <img
-            src={heroImg}
-            alt="Avión despegando al atardecer"
+            src={heroImgSmall}
+            srcSet={`${heroImgSmall} 960w, ${heroImg} 1920w`}
+            sizes="100vw"
+            width={1920}
+            height={1280}
+            alt="Sobrecargos de aviación con uniforme rojo en la plataforma junto a un avión"
             className="w-full h-full object-cover scale-105 opacity-60"
             style={{ backgroundColor: '#000000' }}
             fetchPriority="high"
             loading="eager"
-            decoding="sync"
+            decoding="async"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/50 to-black/30" />
         </div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 w-full text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-            className="max-w-6xl mx-auto flex flex-col items-center"
-          >
-            <span className="text-[10px] text-[#ffffff] tracking-[0.3em] font-bold uppercase mb-4 block mt-8">Inscripciones abiertas 2026</span>
+          <div className="max-w-6xl mx-auto flex flex-col items-center">
+            <span className="text-xs text-[#ffffff] tracking-[0.3em] font-bold uppercase mb-4 block mt-8">Inscripciones abiertas 2026</span>
             <h1 className="text-3xl sm:text-4xl md:text-[45px] text-[#EE3E3A] font-bold tracking-tight leading-tight md:leading-[50px] mb-6 md:mb-8 max-w-5xl uppercase">
               ICAAS Escuela de aviación en <span className="text-white">Cancún.</span>
             </h1>
@@ -648,19 +323,19 @@ export default function Home({ id }: { id: string }) {
                 href="https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-primary text-white px-4 py-3 sm:px-8 sm:py-4 rounded-lg font-bold uppercase tracking-widest text-[10px] sm:text-xs flex items-center justify-center gap-2 hover:bg-primary/90 transition-all shadow-primary-glow flex-1 sm:flex-none"
+                className="bg-primary text-white px-4 py-3 sm:px-8 sm:py-4 rounded-lg font-bold uppercase tracking-widest text-xs flex items-center justify-center gap-2 hover:bg-primary/90 transition-all shadow-primary-glow flex-1 sm:flex-none"
               >
                 Inscríbete
                 <ArrowRight size={14} className="sm:size-4" />
               </a>
               <a
                 href="#carreras"
-                className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-4 py-3 sm:px-8 sm:py-4 rounded-lg font-bold uppercase tracking-widest text-[10px] sm:text-xs hover:bg-white/20 transition-all text-center flex-1 sm:flex-none"
+                className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-4 py-3 sm:px-8 sm:py-4 rounded-lg font-bold uppercase tracking-widest text-xs hover:bg-white/20 transition-all text-center flex-1 sm:flex-none"
               >
                 Oferta Académica
               </a>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -682,7 +357,7 @@ export default function Home({ id }: { id: string }) {
               <Sparkles size={14} className="text-primary" />
               <span className="text-[10px] font-black uppercase tracking-[0.25em]">Proceso de Admisión ICAAS</span>
             </div>
-            <h2 style={{ fontSize: '48px', lineHeight: '48px' }} className="font-black text-secondary italic tracking-tight mb-6">
+            <h2 className="text-[32px] leading-[36px] sm:text-[48px] sm:leading-[48px] font-black text-secondary italic tracking-tight mb-6">
               ¿Listo para dar el <span className="text-primary">primer paso?</span>
             </h2>
           </motion.div>
@@ -776,7 +451,7 @@ export default function Home({ id }: { id: string }) {
 
           <div className="mb-12">
             <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/15 rounded-full px-4 py-1.5 w-fit mx-auto">
-              <span className="text-[9px] font-black uppercase tracking-[0.2em]">Carreras Profesionales</span>
+              <span className="text-[10px] font-black uppercase tracking-[0.2em]">Carreras Profesionales</span>
             </div>
             <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-black text-center mb-4 text-secondary">¿Dónde te ves en la aviación?</h2>
             <p className="max-w-3xl text-sm sm:text-base md:text-lg text-gray-500 font-light text-center mx-auto mb-12 leading-relaxed">
@@ -791,11 +466,12 @@ export default function Home({ id }: { id: string }) {
                   whileHover={{ scale: 1.02, y: -5 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  onClick={() => navigate(career.id === 'sobrecargo' ? '/sobrecargo' : '/oficial')}
                   className="group relative min-h-[180px] sm:min-h-[280px] rounded-[24px] sm:rounded-[28px] overflow-hidden cursor-pointer col-span-1 md:col-span-5 border border-secondary shadow-primary-glow/10 hover:shadow-2xl transition-all duration-300"
                 >
                   <img 
-                    src={career.image} 
+                    src={career.imageSmall} 
+                    srcSet={`${career.imageSmall} 960w, ${career.image} 1920w`}
+                    sizes="(min-width: 768px) 50vw, 100vw"
                     alt={career.title} 
                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                     loading="lazy"
@@ -803,21 +479,26 @@ export default function Home({ id }: { id: string }) {
                     referrerPolicy="no-referrer"
                   />
                   <div className="absolute inset-0 bg-secondary/60 group-hover:bg-secondary/40 transition-all duration-500 z-10" />
+                  <Link
+                    to={career.id === 'sobrecargo' ? '/sobrecargo' : '/oficial'}
+                    className="absolute inset-0 z-30"
+                    aria-label={`Ver la carrera de ${career.title}`}
+                  />
                   
                   <div className="absolute inset-0 z-20 p-3 sm:p-5 lg:p-6 flex flex-col items-center justify-center text-center">
                     <div className="flex justify-center items-center mb-1 sm:mb-4 relative z-10 w-full">
-                      <span className="text-[6px] sm:text-[9px] lg:text-[10px] font-black uppercase tracking-[0.2em] block text-primary">Carrera Profesional</span>
+                      <span className="text-[10px] font-black uppercase tracking-[0.2em] block text-primary">Carrera Profesional</span>
                     </div>
 
                     <div className="relative z-10 mb-2 sm:mb-4 max-w-lg flex flex-col items-center">
                       <h3 className="font-black leading-tight group-hover:scale-105 transition-transform italic text-white text-lg md:text-3xl lg:text-4xl mb-1 sm:mb-2">{career.title}</h3>
-                      <p className="text-[11px] sm:text-sm text-gray-300 line-clamp-3 sm:line-clamp-2 font-light leading-relaxed max-w-xs text-center">
+                      <p className="text-xs sm:text-sm text-gray-300 line-clamp-3 sm:line-clamp-2 font-light leading-relaxed max-w-xs text-center">
                         {career.shortDesc}
                       </p>
                     </div>
 
                     <div className="mt-auto md:mt-4 relative z-10 flex justify-center w-full">
-                      <div className="bg-primary hover:bg-red-600 text-white w-fit px-3 py-2 sm:px-8 sm:py-4 rounded-lg sm:rounded-xl text-[7px] sm:text-[10px] font-black uppercase tracking-widest transition-colors flex items-center justify-center gap-1 sm:gap-2 mx-auto">
+                      <div className="bg-primary hover:bg-red-600 text-white w-fit px-3 py-2 sm:px-8 sm:py-4 rounded-lg sm:rounded-xl text-[11px] font-black uppercase tracking-widest transition-colors flex items-center justify-center gap-1 sm:gap-2 mx-auto">
                         Ver ficha <ArrowRight size={10} className="sm:size-3.5" />
                       </div>
                     </div>
@@ -859,7 +540,7 @@ export default function Home({ id }: { id: string }) {
             <div className="mb-8">
               <div className="border-t border-gray-100 pt-10 flex flex-col items-center justify-center mb-6">
                 <div className="flex items-center justify-center gap-2 bg-primary/10 text-primary border border-primary/15 rounded-full px-4 py-1.5 w-fit mx-auto">
-                  <span className="text-[9px] font-black uppercase tracking-[0.2em]">Beneficios y Convenios</span>
+                  <span className="text-[10px] font-black uppercase tracking-[0.2em]">Beneficios y Convenios</span>
                 </div>
               </div>
               <p className="text-gray-500 text-sm sm:text-base font-light text-center leading-relaxed max-w-2xl mx-auto mb-10">
@@ -921,7 +602,7 @@ export default function Home({ id }: { id: string }) {
             <div className="flex flex-col items-center justify-center gap-8 mb-16">
               <div className="max-w-2xl flex flex-col items-center">
                 <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/15 rounded-full px-4 py-1.5 w-fit mx-auto">
-                  <span className="text-[9px] font-black uppercase tracking-[0.2em]">Entorno Profesional</span>
+                  <span className="text-[10px] font-black uppercase tracking-[0.2em]">Entorno Profesional</span>
                 </div>
                 <h3 className="text-3xl sm:text-4xl md:text-5xl font-black italic">Instalaciones de Vanguardia</h3>
                 <p className="text-gray-500 text-base sm:text-lg font-light mt-6 leading-relaxed">
@@ -932,27 +613,24 @@ export default function Home({ id }: { id: string }) {
 
             <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 gap-3 sm:gap-6">
               {facilitiesImages.map((img, index) => (
-                <div 
+                <button
+                  type="button"
                   key={index}
                   onClick={() => setLightboxIndex(index)}
-                  className="aspect-video sm:aspect-4/3 rounded-[20px] sm:rounded-[24px] overflow-hidden relative group cursor-pointer border border-gray-150 shadow-md"
-                  itemScope
-                  itemType="https://schema.org/ImageObject"
+                  aria-label={`Ampliar foto: ${img.name}`}
+                  className="aspect-video sm:aspect-4/3 rounded-[20px] sm:rounded-[24px] overflow-hidden relative group cursor-pointer border border-gray-150 shadow-md p-0"
                 >
                   <img 
-                    itemProp="contentUrl"
-                    src={img.src} 
+                    src={img.thumb} 
                     alt={img.alt} 
-                    title={img.title}
+                    width={640}
+                    height={640}
                     className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
                     loading="lazy"
                     decoding="async"
-                    referrerPolicy="no-referrer"
                   />
-                  <meta itemProp="name" content={img.name} />
-                  <meta itemProp="description" content={img.description} />
                   <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-                </div>
+                </button>
               ))}
             </div>
           </div>
@@ -965,7 +643,7 @@ export default function Home({ id }: { id: string }) {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/15 rounded-full px-4 py-1.5 w-fit mx-auto">
-              <span className="text-[9px] font-black uppercase tracking-[0.2em]">Preguntas frecuentes</span>
+              <span className="text-[10px] font-black uppercase tracking-[0.2em]">Preguntas frecuentes</span>
             </div>
             <h2 className="text-3xl sm:text-5xl font-black text-secondary tracking-tighter">Despeja tus <span className="text-primary italic">dudas.</span></h2>
           </div>
@@ -1013,8 +691,12 @@ export default function Home({ id }: { id: string }) {
         </div>
       </section>
 
-      {/* Blog Section */}
-      <Blog id="blog" isStandalone={false} />
+      {/* Blog Section: últimos artículos (se carga al acercarse) */}
+      <LoadWhenVisible id="blog" minHeight={900}>
+        <Suspense fallback={<div style={{ minHeight: 900 }} />}>
+          <HomeBlogPreview />
+        </Suspense>
+      </LoadWhenVisible>
 
       {/* Contacto Section (Merged from Contact.tsx) */}
       <section id="contacto" className="py-24 bg-neutral border-t border-gray-100 scroll-mt-16">
@@ -1062,20 +744,20 @@ export default function Home({ id }: { id: string }) {
                 ) : (
                   <form className="grid grid-cols-1 md:grid-cols-2 gap-5" onSubmit={handleFormSubmit}>
                      <div className="flex flex-col gap-1.5">
-                        <label className="text-[9px] uppercase font-black tracking-widest text-gray-400 px-1">Nombre</label>
-                        <input type="text" name="nombre" placeholder="Ej. Juan Pérez" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-sm" required />
+                        <label htmlFor="home-nombre" className="text-[11px] uppercase font-black tracking-widest text-gray-500 px-1">Nombre</label>
+                        <input type="text" id="home-nombre" name="nombre" autoComplete="name" placeholder="Ej. Juan Pérez" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-base" required />
                      </div>
                      <div className="flex flex-col gap-1.5">
-                        <label className="text-[9px] uppercase font-black tracking-widest text-gray-400 px-1">Correo</label>
-                        <input type="email" name="correo" placeholder="juan@ejemplo.com" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-sm" required />
+                        <label htmlFor="home-correo" className="text-[11px] uppercase font-black tracking-widest text-gray-500 px-1">Correo</label>
+                        <input type="email" id="home-correo" name="correo" autoComplete="email" placeholder="juan@ejemplo.com" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-base" required />
                      </div>
                      <div className="flex flex-col gap-1.5">
-                        <label className="text-[9px] uppercase font-black tracking-widest text-gray-400 px-1">Celular</label>
-                        <input type="tel" name="celular" placeholder="998 000 0000" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-sm" required />
+                        <label htmlFor="home-celular" className="text-[11px] uppercase font-black tracking-widest text-gray-500 px-1">Celular</label>
+                        <input type="tel" id="home-celular" name="celular" autoComplete="tel" placeholder="998 000 0000" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-base" required />
                      </div>
                      <div className="flex flex-col gap-1.5">
-                        <label className="text-[9px] uppercase font-black tracking-widest text-gray-400 px-1">Carrera o curso de interés</label>
-                        <select name="curso" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-sm appearance-none" required defaultValue="">
+                        <label htmlFor="home-curso" className="text-[11px] uppercase font-black tracking-widest text-gray-500 px-1">Carrera o curso de interés</label>
+                        <select id="home-curso" name="curso" className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-base appearance-none" required defaultValue="">
                            <option value="" disabled>Selecciona una opción</option>
                            <optgroup label="Carreras">
                              <option value="Sobrecargo de Aviación">Sobrecargo de Aviación</option>
@@ -1089,11 +771,14 @@ export default function Home({ id }: { id: string }) {
                         </select>
                      </div>
                      <div className="flex flex-col gap-1.5 md:col-span-2">
-                        <label className="text-[9px] uppercase font-black tracking-widest text-gray-400 px-1">Mensaje</label>
-                        <textarea name="mensaje" rows={3} placeholder="Cuéntanos tus dudas..." className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-sm" />
+                        <label htmlFor="home-mensaje" className="text-[11px] uppercase font-black tracking-widest text-gray-500 px-1">Mensaje</label>
+                        <textarea id="home-mensaje" name="mensaje" rows={3} placeholder="Cuéntanos tus dudas..." className="bg-neutral p-3.5 rounded-xl border border-transparent focus:border-primary outline-none transition-all font-light text-base" />
                      </div>
                      <div className="md:col-span-2">
-                        <button type="submit" disabled={isSubmitting} className="w-full bg-primary text-white py-4 rounded-xl font-black text-[10px] uppercase tracking-[0.2em] shadow-primary-glow hover:scale-[1.02] transition-transform disabled:opacity-70 disabled:hover:scale-100">
+                        <p className="text-xs text-gray-500 font-light text-center mb-4">
+                          Al enviar tus datos aceptas nuestro <Link to="/aviso-de-privacidad" className="text-primary font-bold hover:underline">aviso de privacidad</Link>.
+                        </p>
+                        <button type="submit" disabled={isSubmitting} className="w-full bg-primary text-white py-4 rounded-xl font-black text-xs uppercase tracking-[0.2em] shadow-primary-glow hover:scale-[1.02] transition-transform disabled:opacity-70 disabled:hover:scale-100">
                            {isSubmitting ? 'Enviando...' : (
                              <>Enviar Solicitud <Send size={14} className="inline ml-2" /></>
                            )}
@@ -1148,80 +833,6 @@ export default function Home({ id }: { id: string }) {
   );
 }
 
-function CourseCard({ title, tagline, desc, icon: Icon = Layers, featured = false, image, proximamente = false }: { title: string, tagline: string, desc: string, icon?: any, featured?: boolean, image?: string, proximamente?: boolean }) {
-  return (
-    <div 
-      className={`p-4 sm:p-5 lg:p-6 rounded-[24px] sm:rounded-[28px] hover:shadow-[0_20px_40px_-15px_rgba(238,62,58,0.2)] hover:scale-[1.02] hover:-translate-y-1 transition-all duration-300 border-2 group flex flex-col h-full relative overflow-hidden bg-white text-secondary border-gray-100 shadow-[0_8px_30px_-12px_rgba(0,0,0,0.12)] hover:border-primary/40 cursor-default md:min-h-[220px]`}>
-      {proximamente && !featured && (
-        <div className="absolute top-3 right-3 sm:top-4 sm:right-4 z-10">
-          <span className="bg-amber-500/15 text-amber-800 border border-amber-500/30 text-[7px] sm:text-[8px] font-black px-2 py-0.5 rounded-full uppercase tracking-wider flex items-center gap-1">
-            <Sparkles size={8} className="text-amber-600" /> Próx.
-          </span>
-        </div>
-      )}
-      {featured && image && (
-        <>
-                <img 
-                  src={image} 
-                  alt={title} 
-                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 z-0"
-                  loading="lazy"
-                  decoding="async"
-                  referrerPolicy="no-referrer"
-                />
-          <div className="absolute inset-0 bg-secondary/60 group-hover:bg-secondary/40 transition-colors z-[1]" />
-        </>
-      )}
-      {featured && (
-        <div className="absolute top-4 right-4 sm:top-10 sm:right-10 z-10">
-           <div className="bg-primary text-white text-[6px] sm:text-[8px] font-black px-2 py-1 sm:px-3 sm:py-1.5 rounded uppercase tracking-[0.3em]">Especializado</div>
-        </div>
-      )}
-      <div className={`flex flex-col items-center justify-center relative z-10 ${featured ? 'mb-1 sm:mb-8' : 'mb-3 sm:mb-6'} w-full`}>
-        <span className="text-[7px] sm:text-[9px] lg:text-[10px] font-black uppercase tracking-[0.2em] block text-primary bg-primary/5 px-2.5 py-1 rounded-md border border-primary/10 mb-2">{tagline}</span>
-        {!featured && <div className="p-1.5 sm:p-2 bg-gray-50 rounded-lg group-hover:bg-primary/5 transition-colors border border-gray-100 group-hover:border-primary/20"><Icon className="text-gray-400 group-hover:text-primary transition-colors shrink-0 size-4 sm:size-5" /></div>}
-      </div>
-      <div className={`relative z-10 flex flex-col flex-grow items-center text-center ${featured ? 'mb-2 sm:mb-4 max-w-lg mx-auto' : ''}`}>
-        <h3 className={`font-black tracking-tight leading-tight transition-transform italic mr-1 ${
-          featured ? 'text-lg md:text-3xl lg:text-4xl mb-1 sm:mb-2' : 'text-sm sm:text-lg lg:text-xl mb-1 sm:mb-2'
-        } ${featured ? 'text-white' : 'text-secondary'}`}>{title}</h3>
-        <p className={`font-medium leading-relaxed ${
-          featured ? 'text-[11px] sm:text-sm text-gray-300 line-clamp-3 sm:line-clamp-2' : 'text-[9.5px] sm:text-[11px] text-gray-500/90 line-clamp-3'
-        }`}>{desc}</p>
-      </div>
-      
-      {featured && (
-        <div className="mt-auto flex justify-center items-center gap-2 sm:gap-4 relative z-10 w-full">
-          <button className="bg-primary hover:bg-red-600 text-white px-3 py-2 sm:px-8 sm:py-4 rounded-lg sm:rounded-xl text-[7px] sm:text-[10px] font-black uppercase tracking-widest transition-colors flex items-center gap-1 sm:gap-2">
-            Ver Plan <ArrowRight size={10} className="sm:size-3.5" />
-          </button>
-          {!image && <Icon className="absolute -bottom-10 -right-10 text-white/5 size-64 -rotate-12 pointer-events-none" />}
-        </div>
-      )}
-    </div>
-  )
-}
-
-function ValueItem({ title, desc, index = 0 }: { title: string, desc: string, index?: number }) {
-  return (
-    <motion.div 
-      initial={{ opacity: 0.35, y: 10, scale: 0.97 }}
-      whileInView={{ opacity: 1, y: 0, scale: 1 }}
-      whileHover={{ y: -12, scale: 1.02 }}
-      viewport={{ once: true, margin: "-50px" }}
-      transition={{ 
-        duration: 0.5, 
-        delay: index * 0.1,
-        ease: [0.21, 0.47, 0.32, 0.98]
-      }}
-      className="bg-white p-5 sm:p-8 rounded-2xl sm:rounded-3xl border border-gray-100 shadow-sm hover:border-primary/30 hover:shadow-2xl transition-all duration-300 group cursor-default flex flex-col items-center text-center"
-    >
-       <h4 className="text-base md:text-lg lg:text-xl font-bold text-primary mb-2 sm:mb-3 italic group-hover:scale-105 transition-transform duration-300">{title}</h4>
-       <p className="text-gray-500 text-[8px] sm:text-[11px] font-light leading-relaxed text-center">{desc}</p>
-    </motion.div>
-  )
-}
-
 function ContactInfoCard({ icon, title, detail, sub, href }: { icon: React.ReactNode, title: string, detail: string, sub: string, href?: string }) {
   const content = (
     <div className="bg-white p-4 lg:p-5 rounded-2xl md:rounded-3xl flex gap-3 lg:gap-4 items-center shadow-sm border border-gray-100 hover:border-primary/50 transition-all group h-full">
@@ -1229,9 +840,9 @@ function ContactInfoCard({ icon, title, detail, sub, href }: { icon: React.React
           {icon}
        </div>
        <div>
-          <h4 className="text-[7px] uppercase tracking-widest font-black text-gray-400 mb-0.5">{title}</h4>
+          <h4 className="text-[10px] uppercase tracking-widest font-black text-gray-500 mb-0.5">{title}</h4>
           <p className="text-xs lg:text-sm font-black text-secondary leading-tight mb-0.5 group-hover:text-primary transition-colors">{detail}</p>
-          <p className="text-[8px] text-gray-500 leading-none">{sub}</p>
+          <p className="text-[11px] text-gray-500 leading-tight">{sub}</p>
        </div>
     </div>
   );
@@ -1264,31 +875,10 @@ function BenefitCard({ icon, title, benefit, desc, index = 0 }: { icon: React.Re
        <div className="size-10 sm:size-14 bg-white rounded-xl sm:rounded-2xl flex items-center justify-center mb-4 sm:mb-6 shadow-sm group-hover:scale-110 group-hover:shadow-md transition-all duration-300 mx-auto">
           {React.cloneElement(icon as React.ReactElement, { size: undefined, className: (icon as React.ReactElement).props.className?.replace('size-6', 'size-5 sm:size-6') })}
        </div>
-       <h4 className="text-[8px] sm:text-[10px] uppercase font-black tracking-widest text-gray-400 mb-2">{title}</h4>
+       <h4 className="text-[10px] uppercase font-black tracking-widest text-gray-500 mb-2">{title}</h4>
        <div className="text-sm sm:text-xl font-black text-secondary mb-2 sm:mb-3 italic group-hover:text-primary transition-colors duration-300">{benefit}</div>
-       <p className="text-gray-500 text-[9px] sm:text-xs font-light leading-relaxed">{desc}</p>
+       <p className="text-gray-500 text-[11px] sm:text-xs font-light leading-relaxed">{desc}</p>
     </motion.div>
-  );
-}
-
-function BadgePercent({ size, className }: { size: number, className?: string }) {
-  return (
-    <svg 
-      width={size} 
-      height={size} 
-      viewBox="0 0 24 24" 
-      fill="none" 
-      stroke="currentColor" 
-      strokeWidth="2" 
-      strokeLinecap="round" 
-      strokeLinejoin="round" 
-      className={className}
-    >
-      <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" />
-      <line x1="15" y1="9" x2="9" y2="15" />
-      <circle cx="9" cy="9" r=".5" />
-      <circle cx="15" cy="15" r=".5" />
-    </svg>
   );
 }
 
@@ -1304,9 +894,10 @@ const FAQItem: React.FC<FAQItemProps> = ({ question, answer, isOpen, onToggle })
     <div className={`transition-all duration-300 rounded-xl p-3.5 sm:p-4 h-fit ${isOpen ? 'bg-secondary text-white ring-2 ring-primary/20' : 'bg-white border border-gray-100 hover:border-primary/20 hover:shadow-lg'}`}>
       <button
         onClick={onToggle}
-        className="w-full flex justify-between items-start text-center gap-2 group"
+        aria-expanded={isOpen}
+        className="w-full flex justify-between items-start text-left gap-2 group"
       >
-        <span className={`text-[12px] sm:text-[14px] font-bold leading-tight transition-colors ${isOpen ? 'text-white' : 'text-secondary group-hover:text-primary'}`}>
+        <span className={`text-[13px] sm:text-[14px] font-bold leading-tight text-left transition-colors ${isOpen ? 'text-white' : 'text-secondary group-hover:text-primary'}`}>
           {question}
         </span>
         <motion.span
@@ -1327,7 +918,7 @@ const FAQItem: React.FC<FAQItemProps> = ({ question, answer, isOpen, onToggle })
             transition={{ duration: 0.3, ease: "easeInOut" }}
             className="overflow-hidden"
           >
-            <div className={`pt-2 text-[10px] sm:text-[12px] font-light leading-relaxed whitespace-pre-line ${isOpen ? 'text-gray-300' : 'text-gray-500'}`}>
+            <div className={`pt-2 text-[13px] font-light leading-relaxed text-left whitespace-pre-line ${isOpen ? 'text-gray-300' : 'text-gray-500'}`}>
               {answer}
             </div>
           </motion.div>

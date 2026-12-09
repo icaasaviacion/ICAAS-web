@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Mail, Phone, MapPin, Facebook, Instagram, Plane, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
-import logoImg from '../assets/images/logo-icaas-aviacion-cancun.webp';
+import logoImg from '../assets/images/small/logo-icaas-aviacion-cancun-112.webp';
 import AvisoPrivacidadContenido from './AvisoPrivacidadContenido';
 
 export default function Footer({ id }: { id: string }) {

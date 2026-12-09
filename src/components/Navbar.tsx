@@ -2,7 +2,7 @@ import { useState, useEffect, MouseEvent } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import logoImg from '../assets/images/logo-icaas-aviacion-cancun.webp';
+import logoImg from '../assets/images/small/logo-icaas-aviacion-cancun-112.webp';
 
 export default function Navbar({ id }: { id: string }) {
   const [isOpen, setIsOpen] = useState(false);
