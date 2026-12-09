@@ -33,7 +33,7 @@ const ALL_BLOGS: BlogPost[] = [
     title: 'Teoría vs. Práctica en aviación: por qué tu primera experiencia en cabina no debería ser en un vuelo real',
     excerpt: 'La formación aeronáutica se fundamenta en un equilibrio técnico entre la adquisición de conocimientos teóricos y la ejecución de habilidades prácticas. Este artículo analiza por qué la formación práctica es un requisito indispensable para la seguridad y la empleabilidad.',
     content: `<h1>Teoría vs. Práctica en aviación: por qué tu primera experiencia en cabina no debería ser en un vuelo real</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/IcfWTCMX3H8.webp" alt="Sobrecargos y oficiales de operaciones con uniformes institucionales en plataforma aeroportuaria sin marcas de aerolíneas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/sobrecargos-y-oficiales-de-operaciones-con-uniformes-institucionales.webp" alt="Sobrecargos y oficiales de operaciones con uniformes institucionales en plataforma aeroportuaria"></p>
 <p>La formación aeronáutica se fundamenta en un equilibrio técnico entre la <strong>adquisición de conocimientos teóricos</strong> y la <strong>ejecución de habilidades prácticas</strong>. En las carreras de <strong>Sobrecargo de Aviación</strong> y <strong>Oficial de Operaciones</strong>, la industria aérea demanda profesionales capaces de reaccionar con precisión ante contingencias operacionales, procedimientos de seguridad y escenarios de coordinación en tierra. Un error común en los aspirantes es priorizar programas basados exclusivamente en teoría, omitiendo la fase de simulación y práctica aplicada. Este artículo analiza por qué la formación práctica es un requisito indispensable para la seguridad y la empleabilidad en estas dos carreras.</p>
 <h2>Limitaciones de la educación puramente teórica</h2>
 <p>La <strong>formación teórica</strong> establece el marco conceptual necesario: reglamentación aérea, meteorología, factores humanos, procedimientos de seguridad, despacho operacional y sistemas de la aeronave. No obstante, el aprendizaje basado solo en manuales presenta deficiencias críticas al momento de la operación real.</p>
@@ -45,7 +45,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>Si un estudiante se enfrenta por primera vez a una cabina real durante su periodo de prueba en una aerolínea, el riesgo de error operacional aumenta significativamente. La formación integral en <a href="https://vuela-icaas.com/nosotros">ICAAS Aviación</a> resuelve esta brecha mediante el uso de infraestructura avanzada.</p>
 <h2>El rol del simulador A320 en la formación técnica</h2>
 <p>El uso de dispositivos de entrenamiento sintético, específicamente entornos de práctica basados en <strong>Airbus A320</strong>, es una herramienta relevante para la capacitación de <strong>sobrecargos</strong> y <strong>oficiales de operaciones</strong>. Estos recursos permiten replicar con exactitud procedimientos de cabina de pasajeros y escenarios de coordinación operacional sin los riesgos inherentes a la operación real.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/UIwjoLe7wEc.webp" alt="Oficiales de operaciones con polo gris en simulador o centro de despacho sin logos ni marcas de aerolíneas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/oficiales-de-operaciones-con-polo-gris-en-simulador.webp" alt="Oficiales de operaciones con polo gris en simulador o centro de despacho"></p>
 <h3>Aplicación para Sobrecargos de Aviación</h3>
 <p>Para el personal de cabina, el entrenamiento en simulador se enfoca en:</p>
 <ul>
@@ -65,7 +65,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>Puedes consultar los detalles de estos programas en nuestra sección de <a href="https://vuela-icaas.com/oficial">Carrera de Oficial de Operaciones</a>.</p>
 <h2>Prácticas operacionales en el Aeropuerto de Cancún</h2>
 <p>La ubicación estratégica de ICAAS en el Caribe Mexicano facilita el acceso a entornos operacionales de alta densidad. El entrenamiento práctico en esta sede incluye actividades vinculadas con <strong>ground handling</strong>, atención operativa y observación de procesos aeroportuarios relevantes para <strong>sobrecargos</strong> y <strong>oficiales de operaciones</strong>.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/oiQS2fg3ykX.webp" alt="Estudiantes de sobrecargo y oficial de operaciones con uniformes institucionales en entorno aeroportuario sin marcas de aerolíneas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiantes-de-sobrecargo-y-oficial-de-operaciones-con.webp" alt="Estudiantes de sobrecargo y oficial de operaciones con uniformes institucionales en entorno aeroportuario"></p>
 <p><strong>Procedimiento de práctica operacional:</strong></p>
 <ol>
 <li><strong>Identificar procesos clave:</strong> Ubica áreas de embarque, flujo de pasajeros, coordinación en plataforma y puntos de control operativo.</li>
@@ -75,7 +75,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>La exposición directa a la operación aeroportuaria elimina la ambigüedad de los diagramas técnicos estudiados en aula. Este enfoque orientado a la resolución de problemas asegura que el egresado posea un criterio operativo alineado con las necesidades de las aerolíneas actuales.</p>
 <h2>Simulación de cabina y servicio a bordo</h2>
 <p>A diferencia de las escuelas tradicionales, el entrenamiento en <a href="https://vuela-icaas.com/sobrecargo">Carrera de Sobrecargo de Aviación</a> incluye sesiones intensivas en simuladores de <strong>cabina de pasajeros</strong>. De forma complementaria, la formación de <strong>Oficial de Operaciones</strong> se apoya en entornos de simulación y práctica de <strong>despacho operacional</strong>. El propósito es entrenar funciones específicas de ambas carreras.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/RSyOwdUEzHx.webp" alt="Sobrecargos en cabina de pasajeros con uniforme institucional y sin marcas de aerolíneas visibles"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/sobrecargos-en-cabina-de-pasajeros-con-uniforme-institucional.webp" alt="Sobrecargos en cabina de pasajeros con uniforme institucional"></p>
 <p><strong>Variables entrenadas en simulación de cabina y despacho:</strong></p>
 <ul>
 <li><strong>Configuración de emergencia en cabina de pasajeros:</strong> Preparación de la cabina para aterrizajes forzosos o amarizajes.</li>
@@ -92,7 +92,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Convenios de formación:</strong> Alianzas con SkyMedik e Inglés Individual para una formación integral.</li>
 <li><strong>Familiarización con operación comercial:</strong> Conocimiento aplicado de procedimientos de cabina, seguridad operacional y despacho.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/0V9V1_wofsA.webp" alt="Instructor supervisando a oficial de operaciones con polo gris en simulador sin logos ni marcas de aerolíneas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instructor-supervisando-a-oficial-de-operaciones-con-polo.webp" alt="Instructor supervisando a oficial de operaciones con polo gris en simulador"></p>
 <h2>Instrucciones para aspirantes</h2>
 <p>Para jóvenes interesados en iniciar su carrera profesional como <strong>Sobrecargo de Aviación</strong> u <strong>Oficial de Operaciones</strong>, se recomienda seguir los siguientes pasos técnicos:</p>
 <ol>
@@ -103,7 +103,7 @@ const ALL_BLOGS: BlogPost[] = [
 </ol>
 <h2>Conclusión</h2>
 <p>La aviación no permite improvisaciones. La teoría es la base, pero la <strong>práctica es la garantía de seguridad</strong>. En las carreras de <strong>Sobrecargo de Aviación</strong> y <strong>Oficial de Operaciones</strong>, optar por una formación que incluya simulación aplicada y exposición operacional directa es un requisito funcional para el desempeño profesional. En ICAAS Aviación, la formación se orienta a convertir conocimientos técnicos en capacidades operacionales reales para estas dos trayectorias.</p>`,
-    imageUrl: 'https://cdn.marblism.com/IcfWTCMX3H8.webp',
+    imageUrl: '/images/blog/sobrecargos-y-oficiales-de-operaciones-con-uniformes-institucionales.webp',
     date: '17 Aug 2026',
     category: 'Entrenamiento',
     categories: ['Entrenamiento', 'Aviación', 'Práctica', 'Sobrecargo', 'Oficial de Operaciones']
@@ -116,7 +116,7 @@ const ALL_BLOGS: BlogPost[] = [
     title: 'Guía definitiva para ser sobrecargo en México: Todo lo que necesitas para tener éxito',
     excerpt: 'El sector aeronáutico en México exige perfiles técnicos altamente capacitados para garantizar la seguridad y eficiencia de las operaciones de vuelo. Conoce todo sobre la carrera de sobrecargo de aviación.',
     content: `<h1>Guía definitiva para ser sobrecargo en México: Todo lo que necesitas para tener éxito</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/ry-DR85gfBT.webp" alt="Profesional de aviación en cabina de pasajeros moderna"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/profesional-de-aviacion-en-cabina-de-pasajeros-moderna.webp" alt="Profesional de aviación en cabina de pasajeros moderna"></p>
 <p>El sector aeronáutico en México exige perfiles técnicos altamente capacitados para garantizar la seguridad y eficiencia de las operaciones de vuelo. La <strong>carrera de sobrecargo de aviación</strong> es una de las funciones críticas dentro de una aerolínea, regulada por estrictos estándares internacionales y nacionales. Este documento detalla los procedimientos técnicos, las normativas vigentes y los parámetros salariales necesarios para incorporarse a esta industria.</p>
 <h2>Perfil técnico y requisitos para ser sobrecargo</h2>
 <p>Para acceder a la formación profesional y posterior contratación en una aerolínea mexicana, el aspirante debe cumplir con una serie de criterios administrativos y físicos obligatorios. El cumplimiento de estos <strong>requisitos para ser sobrecargo</strong> es indispensable para la obtención de la licencia otorgada por la Agencia Federal de Aviación Civil (AFAC).</p>
@@ -138,7 +138,7 @@ const ALL_BLOGS: BlogPost[] = [
 </ul>
 <h3>Dominio de idiomas</h3>
 <p>El estándar de la industria exige un nivel de <strong>inglés técnico y conversacional</strong> intermedio-alto. La comunicación entre tripulantes y los manuales de procedimientos de aeronaves como el A320 se encuentran frecuentemente en este idioma. ICAAS integra convenios con instituciones especializadas para garantizar que el alumno alcance las competencias lingüísticas necesarias para la operación internacional.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/WOlAvZBlHn0.webp" alt="Entrenamiento en simulador y cabina de procedimientos"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/entrenamiento-en-simulador-y-cabina-de-procedimientos.webp" alt="Entrenamiento en simulador y cabina de procedimientos"></p>
 <h2>Estructura de la carrera de sobrecargo de aviación</h2>
 <p>La formación técnica se divide en fases teóricas y prácticas diseñadas para instruir al personal en la gestión de riesgos y el servicio a bordo bajo estándares globales. Seleccionar una <strong>escuela de sobrecargos México</strong> que cuente con las certificaciones adecuadas es el primer paso crítico para el éxito profesional.</p>
 <h3>Fase Teórica: Plan de Estudios</h3>
@@ -159,7 +159,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Servicio a bordo</strong>: Protocolos de atención, manejo de alimentos y bebidas, y atención a pasajeros con necesidades especiales.</li>
 </ol>
 <p>ICAAS ofrece un enfoque especializado en aeronaves de alta demanda como el <strong>Airbus A320</strong>, proporcionando una ventaja competitiva inmediata en los procesos de reclutamiento de las principales aerolíneas comerciales.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/0GTTlvxHaSg.webp" alt="Demostración de equipo de seguridad y procedimientos técnicos"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/demostracion-de-equipo-de-seguridad-y-procedimientos-tecnicos.webp" alt="Demostración de equipo de seguridad y procedimientos técnicos"></p>
 <h2>Cuánto gana un sobrecargo en México: Proyección 2026</h2>
 <p>La remuneración en el sector aeronáutico se compone de varios elementos que exceden el sueldo base. Entender esta estructura es fundamental para evaluar el retorno de inversión de la carrera profesional.</p>
 <h3>Desglose de ingresos mensuales</h3>
@@ -189,7 +189,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Autogestión</strong>: En muchas operations ejecutivas, el sobrecargo es responsable de la coordinación total del catering y suministros de la cabina.</li>
 </ul>
 <p>Este nicho ofrece salarios competitivos y una exposición a entornos laborales de alto perfil, ideales para quienes poseen vocación de servicio excepcional.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/TcoENmr4V1E.webp" alt="Interior de cabina ejecutiva y servicio de alta gama"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/interior-de-cabina-ejecutiva-y-servicio-de-alta.webp" alt="Interior de cabina ejecutiva y servicio de alta gama"></p>
 <h2>Por qué elegir ICAAS como su escuela de sobrecargos México</h2>
 <p>Ubicada estratégicamente en Cancún, Quintana Roo, <a href="https://vuela-icaas.com">ICAAS</a> se posiciona como el centro de formación líder en el Caribe Mexicano. La ubicación en uno de los centros de conexión aérea más importantes de América Latina permite a los estudiantes un contacto directo con el entorno operativo real.</p>
 <h3>Ventajas Competitivas de ICAAS</h3>
@@ -215,7 +215,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Capacitación continua</strong>: El aprendizaje en aviación no termina con la licencia; manténgase actualizado en normativas y nuevos procedimientos de emergencia.</li>
 </ol>
 <p>Para obtener más información sobre cómo iniciar su carrera profesional, visite nuestra sección de <a href="https://vuela-icaas.com">programas académicos</a> o comuníquese directamente con nuestro equipo de admisiones técnicas.</p>`,
-    imageUrl: 'https://cdn.marblism.com/ry-DR85gfBT.webp',
+    imageUrl: '/images/blog/profesional-de-aviacion-en-cabina-de-pasajeros-moderna.webp',
     date: '08 Jun 2026',
     category: 'Sobrecargo'
   },
@@ -227,7 +227,7 @@ const ALL_BLOGS: BlogPost[] = [
     title: 'Oficial de Operaciones Aeronáuticas: La mente maestra detrás de cada vuelo',
     excerpt: 'La seguridad y eficiencia de un vuelo no dependen exclusivamente de la tripulación en cabina. Conoce el papel del Oficial de Operaciones Aeronáuticas (despachador de vuelo).',
     content: `<h1>Oficial de Operaciones Aeronáuticas: La mente maestra detrás de cada vuelo</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/YYqNffD2m6Q.jpg" alt="Profesional en centro de control de operaciones aéreas monitoreando rutas de vuelo y clima en pantallas de alta tecnología"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/profesional-en-centro-de-control-de-operaciones-aereas.webp" alt="Profesional en centro de control de operaciones aéreas monitoreando rutas de vuelo y clima en pantallas de alta tecnología"></p>
 <p>La seguridad y eficiencia de un vuelo no dependen exclusivamente de la tripulación en cabina. Detrás de cada despegue existe una figura estratégica fundamental: el <strong>Oficial de Operaciones Aeronáuticas</strong> (OOA), también conocido como despachador de vuelos. Este profesional es responsable de la planificación, el control y el seguimiento técnico que garantizan que una aeronave cumpla con los estándares operativos y legales antes de iniciar su trayecto.</p>
 <p>En <strong>ICAAS</strong>, como <strong>escuela de aviación en Cancún</strong>, formamos especialistas capaces de gestionar la complejidad del entorno aeroportuario bajo normativas nacionales e internacionales.</p>
 <h2>1. Definición y Propósito del Oficial de Operaciones</h2>
@@ -241,7 +241,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Despacho de Aeronaves:</strong> Autorización técnica del vuelo tras verificar que todos los sistemas y documentos están en orden.</li>
 <li><strong>Seguimiento de Vuelo:</strong> Monitoreo constante de la posición y el progreso de la aeronave desde el centro de control terrestre.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/rR5v1GBKbC3.webp" alt="Personal operativo realizando inspección técnica en plataforma aeroportuaria previo al despacho del vuelo"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/personal-operativo-realizando-inspeccion-tecnica-en-plataforma-aeroportuaria.webp" alt="Personal operativo realizando inspección técnica en plataforma aeroportuaria previo al despacho del vuelo"></p>
 <h2>2. Requisitos para Estudiar la Carrera de Oficial de Operaciones</h2>
 <p>Para ingresar al programa de formación profesional en <strong>ICAAS</strong>, el aspirante debe cumplir con una serie de requisitos administrativos y médicos estipulados por la <strong>Agencia Federal de Aviación Civil (AFAC)</strong>.</p>
 <h3>Perfil de Ingreso</h3>
@@ -263,7 +263,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Telecomunicaciones:</strong> Procedimientos de comunicación por radio y fraseología estándar.</li>
 <li><strong>Reglamentación Aérea:</strong> Marco legal nacional e internacional (OACI).</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/HujHNfVLSvU.webp" alt="Instalaciones de aula moderna en ICAAS preparadas para la instrucción teórica en operaciones aeronáuticas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instalaciones-de-aula-moderna-en-icaas-preparadas-para.webp" alt="Instalaciones de aula moderna en ICAAS preparadas para la instrucción teórica en operaciones aeronáuticas"></p>
 <h2>4. Campo Laboral y Sueldos en México (2026)</h2>
 <p>El mercado laboral para un <strong>oficial de operaciones aeronáuticas</strong> es amplio, abarcando desde aerolíneas comerciales de pasajeros hasta empresas de carga y aviación ejecutiva.</p>
 <h3>Perspectiva Salarial</h3>
@@ -271,7 +271,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>Aerolíneas de bajo costo con bases operativas importantes (como Volaris o Viva Aerobus) suelen ofrecer salarios competitivos, especialmente para personal con certificaciones en equipos específicos como el <strong>Airbus A320</strong>.</p>
 <h2>5. La Importancia de la Tecnología en el Despacho</h2>
 <p>Hoy en día, el oficial de operaciones utiliza sistemas digitales avanzados para el cálculo de performance y monitoreo satelital. En <strong>ICAAS</strong>, integramos herramientas digitales en la formación académica para asegurar que el alumno esté familiarizado con el entorno tecnológico real de un despacho moderno.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/9DM7VAx-LqO.webp" alt="Estaciones de trabajo digitales utilizadas para simulaciones de despacho y planificación de vuelos en ICAAS"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estaciones-de-trabajo-digitales-utilizadas-para-simulaciones-de.webp" alt="Estaciones de trabajo digitales utilizadas para simulaciones de despacho y planificación de vuelos en ICAAS"></p>
 <h2>6. ¿Por qué elegir ICAAS como tu Escuela de Aviación en Cancún?</h2>
 <p>Seleccionar el centro de adiestramiento adecuado es determinante para la inserción laboral. <strong>ICAAS</strong> ofrece beneficios exclusivos que nos posicionan como líderes en el sureste mexicano:</p>
 <ol>
@@ -280,7 +280,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Cuerpo Docente:</strong> Instructores activos en la industria aérea con amplia experiencia en despacho y control.</li>
 <li><strong>Convenios Institucionales:</strong> Alianzas con entidades como Inglés Individual para fortalecer el perfil técnico del alumno.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/L6IATLabyUL.webp" alt="Simulador de vuelo avanzado utilizado para comprender la perspectiva de la cabina y optimizar la coordinación entre tierra y aire"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/simulador-de-vuelo-avanzado-utilizado-para-comprender-la.webp" alt="Simulador de vuelo avanzado utilizado para comprender la perspectiva de la cabina y optimizar la coordinación entre tierra y aire"></p>
 <h2>7. Instrucciones para Iniciar tu Carrera Profesional</h2>
 <p>Si cumples con los requisitos mencionados y deseas formar parte de la industria aérea como <strong>Oficial de Operaciones Aeronáuticas</strong>, sigue estos pasos:</p>
 <ol>
@@ -291,7 +291,7 @@ const ALL_BLOGS: BlogPost[] = [
 </ol>
 <p>El sector aeronáutico demanda profesionales con precisión técnica y compromiso con la seguridad. Inicia tu proceso de formación hoy mismo en el <strong>Centro de Adiestramiento Aeronáutico del Sureste</strong>.</p>
 <p>Para más información sobre nuestros programas de estudio, visita nuestra sección de <a href="/oficial">Carrera de Oficial de Operaciones</a> o consulta nuestro artículo sobre <a href="/sobrecargo">Requisitos para ser Sobrecargo</a> para conocer otras opciones en la industria.</p>`,
-    imageUrl: 'https://cdn.marblism.com/YYqNffD2m6Q.jpg',
+    imageUrl: '/images/blog/profesional-en-centro-de-control-de-operaciones-aereas.webp',
     date: '09 Jun 2026',
     category: 'Oficial de operaciones'
   },
@@ -303,7 +303,7 @@ const ALL_BLOGS: BlogPost[] = [
     title: 'Guía definitiva del examen médico aeronáutico: Todo lo que necesitas para aprobar',
     excerpt: 'El examen médico aeronáutico, oficialmente denominado Evaluación de Aptitud Psicofísica Integral, constituye el primer y más estricto filtro para cualquier aspirante que desee ingresar a la industria aérea.',
     content: `<h1>Guía definitiva del examen médico aeronáutico: Todo lo que necesitas para aprobar</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/qNYbHNCRY9g.webp" alt="Consultorio médico aeronáutico moderno y minimalista con vista a pista de aterrizaje"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/consultorio-medico-aeronautico-moderno-y-minimalista-con-vista.webp" alt="Consultorio médico aeronáutico moderno y minimalista con vista a pista de aterrizaje"></p>
 <p>El <strong>examen médico aeronáutico</strong>, oficialmente denominado <strong>Evaluación de Aptitud Psicofísica Integral</strong>, constituye el primer y más estricto filtro para cualquier aspirante que desee ingresar a la industria aérea. Este procedimiento es regulado por la <strong>Agencia Federal de Aviación Civil (AFAC)</strong> y tiene como objetivo certificar que el personal técnico aeronáutico posee las condiciones físicas y mentales necesarias para garantizar la <strong>seguridad operacional</strong>.</p>
 <p>En <strong>ICAAS Aviación</strong>, como centro de formación líder en el Caribe Mexicano, establecemos este requisito como el paso inicial obligatorio para los inscritos en la <strong>Carrera de Sobrecargo de Aviación</strong> y la <strong>Carrera de Oficial de Operaciones</strong>. Sin la <strong>Constancia de Aptitud Psicofísica</strong>, es legalmente imposible obtener una licencia técnica o realizar prácticas profesionales.</p>
 <h2>Marco Normativo y Clasificación</h2>
@@ -314,7 +314,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Clase 3:</strong> Aplicable a <strong>personal de tierra</strong> como <strong>Oficial de Operaciones</strong>, <strong>mecánicos</strong> y <strong>Sobrecargo de Aviación</strong>. La vigencia del certificado es de <strong>3 años</strong>.</li>
 </ol>
 <p>La renovación debe realizarse antes del vencimiento correspondiente para mantener la vigencia del documento médico aplicable a cada licencia o función técnica.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/rR5v1GBKbC3.webp" alt="Personal de operaciones aeroportuarias realizando inspección de seguridad en plataforma"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/personal-operativo-realizando-inspeccion-tecnica-en-plataforma-aeroportuaria.webp" alt="Personal de operaciones aeroportuarias realizando inspección de seguridad en plataforma"></p>
 <h2>Requisitos Documentales Obligatorios</h2>
 <p>Para iniciar el proceso de evaluación ante la <strong>AFAC</strong> o un <strong>Tercero Autorizado</strong>, el aspirante debe presentar la siguiente documentación en original y copia legible:</p>
 <ul>
@@ -338,7 +338,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>Es un requisito estándar dentro de los protocolos de salud aeronáutica para el personal de nuevo ingreso.</p>
 <h3>6. Examen Toxicológico de 5 Reactivos</h3>
 <p>Este estudio rastrea la presencia de sustancias psicotrópicas o estupefacientes (marihuana, cocaína, anfetaminas, metanfetaminas y opiáceos). Un resultado positivo es causa de <strong>No Aptitud</strong> inmediata y permanente según la normativa de <strong>AFAC</strong>.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/c3EerLwvgfn.webp" alt="Documentación oficial y resultados de laboratorio para trámite aeronáutico"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/documentacion-oficial-y-resultados-de-laboratorio-para-tramite.webp" alt="Documentación oficial y resultados de laboratorio para trámite aeronáutico"></p>
 <h2>Proceso de Cita en Cancún: AFAC y Terceros Autorizados</h2>
 <p>Existen dos vías para realizar este procedimiento en la región de Quintana Roo:</p>
 <h3>Unidades Médicas de la AFAC</h3>
@@ -355,7 +355,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Uso de Lentes:</strong> Si el aspirante utiliza graduación, debe presentarse con sus lentes de armazón (no solo de contacto). La <strong>agudeza visual</strong> será evaluada con y sin corrección.</li>
 <li><strong>Evitar Sustancias:</strong> No consumir medicamentos (a menos que sean bajo prescripción crónica informada), cafeína o alcohol 48 horas antes de la cita.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/o3nTIHaa9yn.webp" alt="Aspirante a sobrecargo realizando pruebas de agudeza visual en clínica especializada" referrerPolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/aspirante-a-sobrecargo-realizando-pruebas-de-agudeza-visual.webp" alt="Aspirante a sobrecargo realizando pruebas de agudeza visual en clínica especializada" referrerPolicy="no-referrer"></p>
 <h2>Evaluación Física y Psicológica</h2>
 <p>Una vez entregados los resultados de laboratorio, el médico examinador procederá con:</p>
 <ul>
@@ -368,7 +368,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>Si el aspirante cumple con todos los estándares, la unidad médica emitirá la <strong>Constancia de Aptitud Psicofísica</strong>. Este documento es el que permite al estudiante continuar con su formación en nuestras <a href="https://vuela-icaas.com">instalaciones de vanguardia</a> y, eventualmente, tramitar su licencia ante la <strong>Dirección General de Aeronáutica Civil</strong>.</p>
 <p>Si usted aspira a inscribirse en la <strong>Carrera de Sobrecargo</strong> o de <strong>Oficial de Operaciones</strong> en <strong>ICAAS</strong>, le instamos a iniciar este trámite con antelación. La precisión en la entrega de documentos y el cumplimiento de los requisitos de laboratorio son los pilares que aseguran un ingreso exitoso a la industria aérea profesional.</p>
 <p>Para más información sobre nuestros programas y convenios con centros médicos autorizados, consulte nuestra oferta académica en el sitio oficial de <strong>ICAAS Aviación</strong>.</p>`,
-    imageUrl: 'https://cdn.marblism.com/qNYbHNCRY9g.webp',
+    imageUrl: '/images/blog/consultorio-medico-aeronautico-moderno-y-minimalista-con-vista.webp',
     date: '15 Jun 2026',
     category: 'Examen Médico'
   },
@@ -391,7 +391,7 @@ const ALL_BLOGS: BlogPost[] = [
 
 <h3>Aulas Especializadas</h3>
 <p>Las aulas de <strong>ICAAS</strong> están equipadas con tecnología audiovisual y mobiliario ergonómico que optimiza la retención de conocimientos técnicos. Cada espacio está diseñado para facilitar la instrucción de materias como <strong>Aerodinámica</strong>, <strong>Reglamentación Aérea</strong>, <strong>Meteorología</strong> y <strong>Procedimientos de emergencia y Servicio a bordo</strong>. La disposición de los espacios promueve la disciplina y el rigor profesional desde el primer día de clases.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/HujHNfVLSvU.webp" alt="Aula moderna de ICAAS equipada con tecnología para la enseñanza de cursos teóricos de aviación" referrerPolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instalaciones-de-aula-moderna-en-icaas-preparadas-para.webp" alt="Aula moderna de ICAAS equipada con tecnología para la enseñanza de cursos teóricos de aviación" referrerPolicy="no-referrer"></p>
 <h2>Alianzas Estratégicas: Ventajas Competitivas de los Alumnos</h2>
 <p>La formación integral en aviación va más allá de los conocimientos técnicos; requiere certificaciones de salud y competencias lingüísticas específicas. <strong>ICAAS Aviación</strong> mantiene convenios exclusivos que simplifican y potencian la carrera de sus estudiantes.</p>
 <h3>Convenio con SkyMedik: Aptitud Psicofísica</h3>
@@ -406,7 +406,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Sobrecargo Ejecutivo</strong>: Especialización para el sector de aviación privada de lujo, enfocada en atención VIP y protocolos de alta gama.</li>
 <li><strong>Cursos de Seguridad y Gestión</strong>: Entrenamiento avanzado en <strong>CRM</strong> (Crew Resource Management), <strong>CFIT</strong> (Controlled Flight Into Terrain) y <strong>ALAR</strong> (Approach and Landing Accident Reduction).</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/rR5v1GBKbC3.webp" alt="Oficial de operaciones realizando inspección técnica en plataforma bajo los estándares de seguridad de ICAAS" referrerPolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/personal-operativo-realizando-inspeccion-tecnica-en-plataforma-aeroportuaria.webp" alt="Oficial de operaciones realizando inspección técnica en plataforma bajo los estándares de seguridad de ICAAS" referrerPolicy="no-referrer"></p>
 <h2>Estándares Globales y Proyección Profesional</h2>
 <p>La metodología de enseñanza en nuestra <strong>escuela de aviación en Cancún</strong> se basa en manuales y procedimientos de aerolíneas de clase mundial. Este enfoque asegura que el egresado no solo cumpla con los requisitos mínimos legales, sino que posea las competencias necesarias para destacar en procesos de selección competitivos.</p>
 <h3>Vocación de Servicio y Disciplina</h3>
@@ -437,7 +437,7 @@ const ALL_BLOGS: BlogPost[] = [
     title: 'Por qué el inglés es tu pasaporte al éxito como sobrecargo u oficial de operaciones',
     excerpt: 'En la industria aeronáutica moderna, el dominio del idioma inglés ha dejado de ser un valor agregado para convertirse en un estándar operativo obligatorio. Descubre el impacto de la competencia lingüística.',
     content: `<h1>Por qué el inglés es tu pasaporte al éxito como sobrecargo u oficial de operaciones</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/hSWRMnLUlBr.JPG" alt="Futuros profesionales de la aviación en ICAAS recibiendo formación integral en inglés y procedimientos operativos en Cancún"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/futuros-profesionales-de-la-aviacion-en-icaas-recibiendo.webp" alt="Futuros profesionales de la aviación en ICAAS recibiendo formación integral en inglés y procedimientos operativos en Cancún"></p>
 <p>En la industria aeronáutica moderna, el dominio del idioma inglés ha dejado de ser un valor agregado para convertirse en un estándar operativo obligatorio. Si bien el <strong>inglés técnico aeronáutico</strong> es fundamental para la seguridad y el cumplimiento de protocolos estandarizados por la OACI, el <strong>inglés conversacional</strong> es el factor que determina la calidad del servicio, la eficiencia en la resolución de conflictos y, sobre todo, el crecimiento en la carrera profesional.</p>
 <p>Para quienes buscan integrarse a una <a href="https://vuela-icaas.com">escuela de aviación en Cancún</a>, comprender la diferencia entre estos dos niveles de competencia lingüística es el primer paso para asegurar una posición en aerolíneas de alcance global.</p>
 <hr>
@@ -448,7 +448,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Inglés Conversacional (Fluidez General):</strong> Se refiere a la capacidad de mantener diálogos fluidos, comprender diversos acentos, negociar situaciones imprevistas y proyectar confianza al interactuar con pasajeros y colegas de distintas nacionalidades.</li>
 </ul>
 <p>Dominar el aspecto técnico sin contar con fluidez conversacional limita la capacidad de respuesta ante situaciones no estandarizadas, lo cual es crítico en el entorno dinámico de una aeronave o un centro de control.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/kmsLk6BP0RD.JPG" alt="Estudiantes de aviación en ICAAS Cancún enfocados en su formación profesional teórica"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiantes-de-aviacion-en-icaas-cancun-enfocados-en.webp" alt="Estudiantes de aviación en ICAAS Cancún enfocados en su formación profesional teórica"></p>
 <hr>
 <h2>2. Impacto en la Carrera de Sobrecargo de Aviación</h2>
 <p>Para los aspirantes a tripulantes de cabina, el inglés es una herramienta de gestión de seguridad y servicio. Los <strong>requisitos para ser sobrecargo</strong> en México incluyen, invariablemente, un nivel de inglés que permita el desempeño de las siguientes funciones críticas:</p>
@@ -465,7 +465,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>En un centro de operaciones, el oficial debe realizar briefings de vuelo a pilotos de diversas nacionalidades. Explicar las restricciones de un NOTAM, las condiciones de peso y balance o las alternativas de ruta requiere una fluidez que evite malentendidos operativos.</p>
 <h3>Acceso a documentación y certificaciones</h3>
 <p>La mayor parte de la documentación técnica avanzada de fabricantes como Boeing o Airbus, así como las normativas internacionales de la FAA o EASA, se publica originalmente en inglés. Contar con una base conversacional sólida facilita la comprensión de estos textos complejos y permite al oficial acceder a cursos de actualización internacionales.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/fofon2WlHKR.jpg" alt="Instructor de ICAAS impartiendo clase técnica sobre procedimientos operativos en aula moderna"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instructor-de-icaas-impartiendo-clase-tecnica-sobre-procedimientos.webp" alt="Instructor de ICAAS impartiendo clase técnica sobre procedimientos operativos en aula moderna"></p>
 <hr>
 <h2>4. Estudiar aviación en Cancún: El beneficio de la ubicación estratégica</h2>
 <p><strong>Estudiar aviación en Cancún</strong> ofrece una ventaja competitiva única: el contacto directo con uno de los aeropuertos con mayor tráfico internacional de América Latina. En este entorno, el uso del inglés es cotidiano. Los alumnos de ICAAS se forman en un hub donde la interacción con aerolíneas de todo el mundo es la norma, no la excepción.</p>
@@ -479,7 +479,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Enfoque en Fluidez y Pronunciación:</strong> El método se centra en que el alumno hable con naturalidad desde las primeras etapas, eliminando el "miedo" a la comunicación oral.  </li>
 <li><strong>Flexibilidad:</strong> El programa de 12 meses es compatible con los horarios de la <strong>carrera de sobrecargo</strong> y el curso de <strong>oficial de operaciones</strong>.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/Ex0lelfOgQR.JPG" alt="Recepción de ICAAS en Cancún, el punto de inicio para la formación de futuros líderes aeronáuticos"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/recepcion-de-icaas-en-cancun-el-punto-de.webp" alt="Recepción de ICAAS en Cancún, el punto de inicio para la formación de futuros líderes aeronáuticos"></p>
 <hr>
 <h2>6. Pasos para garantizar tu inserción laboral</h2>
 <p>Para los interesados en el sector aéreo, se recomienda seguir este flujo de preparación basado en lógica operativa:</p>
@@ -494,7 +494,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>En aviación, la ambigüedad es un riesgo. Un sobrecargo que no puede calmar a un pasajero en su idioma o un oficial que no puede explicar un cambio de ruta con claridad son eslabones débiles en la cadena de seguridad.</p>
 <p>Si tu objetivo es formar parte de las mejores aerolíneas, recuerda que el título técnico te da el derecho a operar, pero el inglés es el pasaporte que te permite cruzar las fronteras de tu carrera profesional.</p>
 <p>Para más información sobre nuestros programas y el convenio de inglés, <a href="https://vuela-icaas.com/contacto">contáctanos directamente</a> o visítanos en nuestras instalaciones en Cancún.</p>`,
-    imageUrl: 'https://cdn.marblism.com/hSWRMnLUlBr.JPG',
+    imageUrl: '/images/blog/futuros-profesionales-de-la-aviacion-en-icaas-recibiendo.webp',
     date: '03 Jul 2026',
     category: 'Idiomas'
   },
@@ -506,7 +506,7 @@ const ALL_BLOGS: BlogPost[] = [
     title: 'Primeros Auxilios, Ditching y Servicio: Las 3 Prácticas de Sobrecargo que Cambiarán tu Carrera',
     excerpt: 'La formación de un Sobrecargo de Aviación se fundamenta en la adquisición de competencias técnicas diseñadas para garantizar la seguridad del vuelo y la integridad de los pasajeros. Conoce las tres prácticas clave.',
     content: `<h1>Primeros Auxilios, Ditching y Servicio: Las 3 Prácticas de Sobrecargo que Cambiarán tu Carrera</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/4W0fwpAovC9.webp" alt="Estudiante de sobrecargo en cabina de entrenamiento moderna con acentos en rojo"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiante-de-sobrecargo-en-cabina-de-entrenamiento-moderna.webp" alt="Estudiante de sobrecargo en cabina de entrenamiento moderna con acentos en rojo"></p>
 <p>La formación de un <strong>Sobrecargo de Aviación</strong> se fundamenta en la adquisición de competencias técnicas diseñadas para garantizar la seguridad del vuelo y la integridad de los pasajeros. En <a href="https://vuela-icaas.com">ICAAS Aviación</a>, el programa de capacitación integra tres ejes prácticos obligatorios según los estándares de la <strong>Agencia Federal de Aviación Civil (AFAC)</strong>: Primeros Auxilios, Servicio a Bordo y Procedimientos de Emergencia (Ditching).</p>
 <p>El dominio de estas disciplinas no solo es un requisito legal para la obtención y revalidación de la licencia, sino que constituye la base operativa de la profesión en escenarios de alta exigencia. A continuación, se detallan los componentes técnicos y los objetivos de aprendizaje de cada fase de entrenamiento.</p>
 <hr>
@@ -520,7 +520,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Administración de Oxígeno:</strong> Uso de botellas de oxígeno portátil y máscaras suplementarias para pasajeros con insuficiencia respiratoria o hipoxia.  </li>
 <li><strong>Protocolos de Emergencia Médica:</strong> Gestión de eventos comunes como síncopes, crisis epilépticas, shock anafiláctico, hipoglucemia y quemaduras.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/C7nYGDxfVoQ.jpg" alt="Instructor de ICAAS Aviación guiando a estudiante en procedimientos técnicos"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instructor-de-icaas-aviacion-guiando-a-estudiante-en.webp" alt="Instructor de ICAAS Aviación guiando a estudiante en procedimientos técnicos"></p>
 <p>La práctica se realiza en un entorno que simula las restricciones de espacio de una aeronave, obligando al estudiante a aplicar la lógica de <strong>triaje y comunicación clara</strong> con el resto de la tripulación y la cabina de mando.</p>
 <hr>
 <h2>2. Servicios a Bordo: Gestión de Operaciones en Cabina</h2>
@@ -532,7 +532,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Atención a Pasajeros VIP y Necesidades Especiales:</strong> Protocolos específicos para la atención de menores sin acompañante, personas con movilidad reducida (PMR) y pasajeros en aviación ejecutiva.  </li>
 <li><strong>Briefings de Seguridad:</strong> Ejecución de demostraciones de seguridad (cinturones, chalecos, mascarillas) con precisión técnica y comunicación asertiva.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/s9IhNvaK4w6.JPG" alt="Simulador de cabina real para entrenamiento de servicio a bordo en ICAAS Aviación"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/simulador-de-cabina-real-para-entrenamiento-de-servicio.webp" alt="Simulador de cabina real para entrenamiento de servicio a bordo en ICAAS Aviación"></p>
 <p>En <a href="https://vuela-icaas.com/sobrecargo">ICAAS Aviación</a>, los alumnos utilizan un <strong>módulo de galley real</strong>, lo que permite familiarizarse con el peso, las dimensiones y los mecanismos de seguridad de los equipos antes de su ingreso al sector laboral.</p>
 <hr>
 <h2>3. Procedimientos de Emergencia y Ditching (Amerizaje)</h2>
@@ -544,7 +544,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Técnicas de Supervivencia en Agua:</strong> Formaciones de grupo para conservar el calor corporal, rescate de pasajeros heridos y protocolos de señalización para búsqueda y rescate (SAR).  </li>
 <li><strong>Apertura de Salidas de Emergencia:</strong> Operación manual de puertas y ventanillas de emergencia en condiciones simuladas de estrés.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/5aSkrbKAjK-.webp" alt="Simulación de práctica de ditching en entorno acuático controlado"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/simulacion-de-practica-de-ditching-en-entorno-acuatico.webp" alt="Simulación de práctica de ditching en entorno acuático controlado"></p>
 <p>Si sucede una evacuación acuática, el sobrecargo debe ser capaz de <strong>tomar el mando absoluto de su sección</strong> y garantizar que todos los pasajeros abandonen la aeronave en el tiempo reglamentario.</p>
 <hr>
 <h2>El Valor Diferencial de Entrenar en ICAAS Aviación (Cancún)</h2>
@@ -554,7 +554,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Ubicación Estratégica:</strong> Estar en Cancún permite realizar las prácticas de ditching en escenarios realistas que reflejan las condiciones geográficas de la región.  </li>
 <li><strong>Convenios Exclusivos:</strong> Alianzas con entidades como <strong>SkyMedik</strong> e <strong>Inglés Individual</strong> refuerzan la formación en medicina y bilingüismo, competencias esenciales para el perfil de sobrecargo ejecutivo.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/EHvrUDq7qIs.jpg" alt="Entrenamiento en simulador A320 en las instalaciones de ICAAS Aviación"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/entrenamiento-en-simulador-a320-en-las-instalaciones-de.webp" alt="Entrenamiento en simulador A320 en las instalaciones de ICAAS Aviación"></p>
 <h3>Instrucciones para Iniciar tu Carrera:</h3>
 <ol>
 <li><strong>Verifica los Requisitos:</strong> Asegúrate de cumplir con los criterios de edad, escolaridad y estado de salud exigidos por la AFAC.  </li>
@@ -562,7 +562,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Agenda una Visita:</strong> Conoce nuestras instalaciones en Cancún para observar de cerca el equipamiento técnico y los simuladores.</li>
 </ol>
 <p>Para obtener más información detallada sobre costos, duración y procesos de inscripción, contacta directamente con nuestro equipo de admisiones a través de nuestra sección de <a href="https://vuela-icaas.com/contacto">Contacto</a>.</p>`,
-    imageUrl: 'https://cdn.marblism.com/4W0fwpAovC9.webp',
+    imageUrl: '/images/blog/estudiante-de-sobrecargo-en-cabina-de-entrenamiento-moderna.webp',
     date: '06 Jul 2026',
     category: 'Sobrecargo',
     categories: ['Sobrecargo', 'Prácticas']
@@ -575,7 +575,7 @@ const ALL_BLOGS: BlogPost[] = [
     title: '48 Nuevas Rutas Aéreas en México: Oportunidades Laborales para tu Carrera en Aviación',
     excerpt: 'La industria aeronáutica en México registra una expansión sin precedentes al cierre del primer semestre de 2026, abriendo oportunidades laborales.',
     content: `<h1>48 Nuevas Rutas Aéreas en México: Oportunidades Laborales para tu Carrera en Aviación</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/GuO_DPs1JcM.png" alt="Sobrecargos de aviación en uniforme rojo caminando frente a una aeronave en plataforma aeroportuaria"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/sobrecargos-de-aviacion-en-uniforme-rojo-caminando-frente.webp" alt="Sobrecargos de aviación en uniforme rojo caminando frente a una aeronave en plataforma aeroportuaria"></p>
 <p>La industria aeronáutica en México registra una expansión sin precedentes al cierre del primer semestre de 2026. Según datos oficiales de la <strong>Secretaría de Turismo</strong>, <strong>Infobae</strong> y <strong>A21</strong>, durante el mes de junio se activaron <strong>48 nuevas rutas aéreas</strong>, distribuidas en 29 conexiones nacionales y 19 internacionales. Este incremento eleva el acumulado anual a <strong>102 anuncios de nuevas rutas</strong>, consolidando una demanda crítica de personal técnico especializado para la operación y seguridad de los vuelos.</p>
 <p>Esta dinámica de mercado representa una oportunidad directa para quienes buscan integrarse al sector a través de una <strong>formación aeronáutica en México</strong> de alto nivel. La apertura de rutas no solo implica mayor conectividad, sino la necesidad operativa de incrementar las plantillas de <strong>sobrecargos de aviación</strong> y <strong>oficiales de operaciones aeronáuticas</strong>.</p>
 <h2>Análisis de la Expansión: 48 Nuevas Rutas en Junio 2026</h2>
@@ -610,7 +610,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>El aumento de frecuencias y la apertura de vuelos de largo alcance (como Monterrey-Madrid o Cancún-Brasilia) requiere un mayor número de <strong>sobrecargos de aviación</strong>. Las aerolíneas priorizan perfiles con formación bajo estándares internacionales, dominio de protocolos de seguridad y capacidad de servicio en entornos multiculturales.</p>
 <h3>2. Oficiales de Operaciones Aeronáuticas</h3>
 <p>La gestión de 102 nuevas rutas en lo que va del año demanda un control técnico riguroso en tierra. El <strong>oficial de operaciones</strong> es responsable de la planificación de vuelo, el cálculo de peso y balance, y la coordinación de despacho. Sin este personal, la expansión de la red aérea sería técnicamente inviable.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/rR5v1GBKbC3.webp" alt="Personal de operaciones realizando inspección técnica en rampa bajo el fuselaje de un avión"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/personal-operativo-realizando-inspeccion-tecnica-en-plataforma-aeroportuaria.webp" alt="Personal de operaciones realizando inspección técnica en rampa bajo el fuselaje de un avión"></p>
 <hr>
 <h2>¿Cómo prepararse? Programas Profesionales en ICAAS Aviación</h2>
 <p>Ante este escenario de <strong>oportunidades laborales en aviación en México</strong>, la preparación técnica es el factor determinante para el ingreso a las aerolíneas. En <strong>ICAAS Aviación</strong>, nuestra <strong>escuela de aviación en Cancún</strong>, ofrecemos programas diseñados bajo los lineamientos de las autoridades aeronáuticas y las necesidades reales de la industria.</p>
@@ -642,8 +642,8 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Contacto directo vía WhatsApp:</strong> <a href="https://wa.me/529987510172">998 751 0172</a>  </li>
 <li><strong>Sitio web oficial:</strong> <a href="https://vuela-icaas.com">vuela-icaas.com</a></li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/C7nYGDxfVoQ.jpg" alt="Instructor uniformado en aula moderna de ICAAS Aviación impartiendo clase introductoria"></p>`,
-    imageUrl: 'https://cdn.marblism.com/GuO_DPs1JcM.png',
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instructor-de-icaas-aviacion-guiando-a-estudiante-en.webp" alt="Instructor uniformado en aula moderna de ICAAS Aviación impartiendo clase introductoria"></p>`,
+    imageUrl: '/images/blog/sobrecargos-de-aviacion-en-uniforme-rojo-caminando-frente.webp',
     date: '07 Jul 2026',
     category: 'Aviación',
     categories: ['Aviación', 'México']
@@ -920,7 +920,7 @@ const ALL_BLOGS: BlogPost[] = [
     keywords: 'practicas oficial de operaciones, despacho de vuelos, empresas handler cancun, peso y balance aviacion, icaas aviacion',
     excerpt: 'El programa de formación para el Oficial de Operaciones de Aeronaves en ICAAS Aviación integra una fase crítica de instrucción en entorno real mediante convenios estratégicos con empresas Handler.',
     content: `<h1>Prácticas de Oficial de Operaciones: Tu experiencia real en el Aeropuerto con una empresa Handler</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/vbcyAQ-AFmo.webp" alt="Oficial de Operaciones en formación realizando supervisión en plataforma técnica" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/oficial-de-operaciones-en-formacion-realizando-supervision-en.webp" alt="Oficial de Operaciones en formación realizando supervisión en plataforma técnica" referrerpolicy="no-referrer"></p>
 <p>El programa de formación para el <strong>Oficial de Operaciones de Aeronaves</strong> en <a href="https://vuela-icaas.com">ICAAS Aviación</a> integra una fase crítica de instrucción en entorno real. Esta etapa se desarrolla mediante convenios estratégicos con empresas de servicios de escala en tierra, conocidas técnicamente como <strong>Handlers</strong>. El objetivo es la aplicación de protocolos de seguridad, normativa aeronáutica y gestión logística en el Aeropuerto Internacional de Cancún y otras terminales estratégicas.</p>
 <p>La función del Oficial de Operaciones, a menudo descrito como el "cerebro de la operación", requiere una precisión técnica absoluta. Durante las prácticas profesionales, el alumno asume responsabilidades bajo supervisión directa, enfocándose en la optimización de recursos y el cumplimiento estricto de la <strong>NOM-012-SCT3-2012</strong> y demás regulaciones de la <strong>AFAC</strong>.</p>
 <h2>1. Despacho de vuelos y elaboración de planes de vuelo</h2>
@@ -932,7 +932,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Cálculo de combustible</strong>: Aplica las reservas reglamentarias sumando el combustible de taxi, ruta, contingencia, alterno y reserva final.</li>
 <li><strong>Gestión de NOTAMs</strong>: Verifica los Avisos a Aviadores para asegurar que no existan cierres de pistas o inoperatividad de radioayudas en la ruta planificada.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/_rRUWxecUV5.webp" alt="Estudiante de Oficial de Operaciones analizando planes de vuelo y reportes meteorológicos" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiante-de-oficial-de-operaciones-analizando-planes-de.webp" alt="Estudiante de Oficial de Operaciones analizando planes de vuelo y reportes meteorológicos" referrerpolicy="no-referrer"></p>
 <p>El uso de software especializado y la integración con el <strong>Plan de Vuelo Operacional</strong> permite al alumno comprender la interdependencia entre la seguridad y la eficiencia económica de la aerolínea. Visita nuestra sección de <a href="https://vuela-icaas.com/oficial">Carrera de Oficial de Operaciones</a> para conocer los requisitos técnicos de ingreso.</p>
 <h2>2. Control de Masa y Centrado (Peso y Balance)</h2>
 <p>El control de <strong>Masa y Centrado</strong> es una de las funciones más críticas de un Oficial de Operaciones. Un error en los cálculos de carga puede comprometer la estabilidad estructural y la capacidad de maniobra de la aeronave durante el despegue.</p>
@@ -944,7 +944,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Centro de Gravedad (CG)</strong>: Punto donde se concentra el peso; debe mantenerse siempre dentro de los límites de la envolvente de seguridad.</li>
 </ul>
 <p>Durante las prácticas, el alumno debe elaborar el <strong>Manifiesto de Carga</strong> considerando la distribución de pasajeros por zonas, el pesaje exacto del equipaje y la ubicación de carga pesada o mercancías peligrosas en las bodegas. <strong>Verifica siempre los límites estructurales</strong> del fabricante antes de autorizar el cierre de puertas.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/TnQGiowp7bR.webp" alt="Documentación técnica y cálculos de peso y balance en el entorno de rampa" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/documentacion-tecnica-y-calculos-de-peso-y-balance.webp" alt="Documentación técnica y cálculos de peso y balance en el entorno de rampa" referrerpolicy="no-referrer"></p>
 <h2>3. Coordinación de servicios en rampa y comisariato</h2>
 <p>La <strong>operación en rampa</strong> es un entorno dinámico donde convergen múltiples proveedores de servicios. El Oficial de Operaciones actúa como el nodo central de comunicación para asegurar que el <strong>Turnaround Time</strong> (tiempo de escala) se cumpla sin comprometer la seguridad.</p>
 <h3>Funciones de supervisión en plataforma:</h3>
@@ -954,7 +954,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Servicios de comisariato y limpieza</strong>: Gestiona la entrada de los camiones de servicio para que no interfieran con otras actividades críticas de mantenimiento o carga de combustible.</li>
 <li><strong>Seguridad periférica</strong>: Aplica los protocolos de <strong>FOD (Foreign Object Debris)</strong>, asegurando que la zona de estacionamiento de la aeronave esté libre de objetos extraños que puedan ser succionados por los motores.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/gdU5lNb9ciu.webp" alt="Coordinación de servicios terrestres y comunicación por radio en la plataforma aeroportuaria" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/coordinacion-de-servicios-terrestres-y-comunicacion-por-radio.webp" alt="Coordinación de servicios terrestres y comunicación por radio en la plataforma aeroportuaria" referrerpolicy="no-referrer"></p>
 <p>La capacidad de gestionar el estrés y mantener el control sobre los tiempos de salida es fundamental. Estas habilidades se perfeccionan mediante la práctica constante en los entornos reales que ofrece <a href="https://vuela-icaas.com/nosotros">ICAAS Aviación</a> en colaboración con sus aliados comerciales.</p>
 <h2>4. Comunicación técnica con la tripulación y control de tráfico</h2>
 <p>El Oficial de Operaciones es el enlace directo entre la administración de la aerolínea y la tripulación de mando. La comunicación debe ser <strong>concisa, clara y técnica</strong>, evitando ambigüedades que puedan derivar en errores operacionales.</p>
@@ -965,7 +965,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li>Confirma la carga final de combustible y el número exacto de pasajeros a bordo para el ajuste final del peso y balance.</li>
 </ul>
 <p>La interacción no se limita a la entrega física de documentos. Durante el vuelo, el oficial realiza el <strong>Flight Following</strong>, monitoreando el progreso de la aeronave y proporcionando asistencia remota en caso de desviaciones por clima o emergencias técnicas.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/I7rimvtskd1.webp" alt="Entrega de documentación técnica y coordinación con la tripulación de mando" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/entrega-de-documentacion-tecnica-y-coordinacion-con-la.webp" alt="Entrega de documentación técnica y coordinación con la tripulación de mando" referrerpolicy="no-referrer"></p>
 <h2>5. Convenios de ICAAS: Tu enlace con el sector profesional</h2>
 <p>La formación académica en <a href="https://vuela-icaas.com">ICAAS Aviación</a> se distingue por su enfoque pragmático. No se limita a la teoría en el aula; busca la inmersión total del alumno en la industria desde las primeras etapas del curso.</p>
 <h3>Ventajas de las prácticas con empresas Handler aliadas:</h3>
@@ -983,7 +983,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Prácticas Profesionales</strong>: Aplica tus conocimientos en el aeropuerto con nuestras empresas aliadas.</li>
 </ol>
 <p>Si cumples con la vocación de disciplina y precisión que exige la industria, el rol de Oficial de Operaciones es la vía ideal para una carrera sólida en la aviación comercial o ejecutiva. Para más información sobre costos y planes de pago, visita nuestra página de <a href="https://vuela-icaas.com/contacto">Contacto</a>.</p>`,
-    imageUrl: 'https://cdn.marblism.com/vbcyAQ-AFmo.webp',
+    imageUrl: '/images/blog/oficial-de-operaciones-en-formacion-realizando-supervision-en.webp',
     date: '24 Jul 2026',
     category: 'Oficial de operaciones',
     categories: ['Oficial de operaciones', 'Prácticas', 'Aeropuerto']
@@ -997,7 +997,7 @@ const ALL_BLOGS: BlogPost[] = [
     keywords: 'sobrecargo vs oficial de operaciones, carreras aviacion, tripulante de cabina, despachador de vuelos, estudiar aviacion cancun, icaas',
     excerpt: 'La elección entre las carreras de Sobrecargo de Aviación y Oficial de Operaciones de Aeronaves depende de tus aptitudes técnicas, entorno laboral preferido y objetivos a largo plazo.',
     content: `<h1>Sobrecargo vs Oficial de Operaciones: ¿Qué carrera es para ti?</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/2YaadBN-ttQ.webp" alt="Comparativa entre las carreras de Sobrecargo y Oficial de Operaciones en la industria aeronáutica" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/comparativa-entre-las-carreras-de-sobrecargo-y-oficial.webp" alt="Comparativa entre las carreras de Sobrecargo y Oficial de Operaciones en la industria aeronáutica" referrerpolicy="no-referrer"></p>
 <p>La industria aeronáutica ofrece diversas rutas profesionales más allá de la pilotaje. Dos de las figuras fundamentales para la ejecución de un vuelo seguro y eficiente son el <strong>Sobrecargo de Aviación</strong> y el <strong>Oficial de Operaciones de Aeronaves</strong>. La elección entre ambas disciplinas depende de las aptitudes técnicas, el entorno de trabajo preferido y los objetivos profesionales a largo plazo.</p>
 <p>El presente análisis técnico detalla las funciones, requisitos y perfiles de cada carrera para facilitar la toma de decisiones basada en datos y realidades operativas de la industria aérea.</p>
 <h2>1. Oficial de Operaciones Aeronáuticas: El cerebro en tierra</h2>
@@ -1010,7 +1010,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Gestión de combustible:</strong> Determinación de la carga de combustible necesaria, incluyendo reservas reglamentarias y contingencias.</li>
 <li><strong>Coordinación de despacho:</strong> Enlace directo con la tripulación de vuelo (pilotos) para la entrega y explicación de la carpeta de vuelo.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/u2Rvy4y0O0u.webp" alt="Oficial de operaciones analizando datos técnicos en un centro de control de vuelos" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/oficial-de-operaciones-analizando-datos-tecnicos-en-un.webp" alt="Oficial de operaciones analizando datos técnicos en un centro de control de vuelos" referrerpolicy="no-referrer"></p>
 <h3>Perfil requerido</h3>
 <p>Este puesto demanda una alta capacidad de <strong>análisis numérico</strong>, atención al detalle y resolución de problemas bajo presión cronométrica. Es la opción ideal para individuos que prefieren un entorno de trabajo basado en oficinas de operaciones, plataformas aeroportuarias y centros de control.</p>
 <p>Consulte los detalles del programa académico en nuestra sección de <a href="https://vuela-icaas.com/oficial">Carrera de Oficial de Operaciones</a>.</p>
@@ -1025,7 +1025,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Cumplimiento normativo:</strong> Vigilancia del cumplimiento de las leyes de aviación por parte de los pasajeros (uso de cinturones, dispositivos electrónicos).</li>
 <li><strong>Atención al pasajero:</strong> Gestión de la experiencia de vuelo mediante un servicio profesional y eficiente.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/qeV4a5qfKgD.webp" alt="Sobrecargo de aviación profesional preparada para la gestión de cabina" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/sobrecargo-de-aviacion-profesional-preparada-para-la-gestion.webp" alt="Sobrecargo de aviación profesional preparada para la gestión de cabina" referrerpolicy="no-referrer"></p>
 <h3>Perfil requerido</h3>
 <p>La carrera de sobrecargo requiere habilidades excepcionales de <strong>comunicación interpersonal</strong>, vocación de servicio, dominio del idioma inglés y capacidad de reacción inmediata ante contingencias. Es la trayectoria recomendada para quienes buscan un estilo de vida dinámico, con viajes constantes y cambio frecuente de entornos laborales.</p>
 <p>Para más información, revise el programa de la <a href="https://vuela-icaas.com/sobrecargo">Carrera de Sobrecargo de Aviación</a>.</p>
@@ -1075,7 +1075,7 @@ const ALL_BLOGS: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/C7nYGDxfVoQ.jpg" alt="Instructor de ICAAS impartiendo clase teórica en instalaciones modernas de Cancún" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instructor-de-icaas-aviacion-guiando-a-estudiante-en.webp" alt="Instructor de ICAAS impartiendo clase teórica en instalaciones modernas de Cancún" referrerpolicy="no-referrer"></p>
 <hr>
 <h2>4. Lógica de selección: ¿Cómo decidir?</h2>
 <p>Aplique los siguientes criterios de lógica condicional para identificar su carrera ideal dentro de la industria:</p>
@@ -1094,7 +1094,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Certificaciones de Salud:</strong> A través de la alianza con <em>SkyMedik</em>, facilitamos el proceso de obtención de certificados médicos aeronáuticos.</li>
 <li><strong>Ubicación Estratégica:</strong> Estudiar en Cancún proporciona una cercanía inmediata con uno de los aeropuertos con mayor conectividad internacional del mundo.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/bgYa1Q3tuXI.jpg" alt="Entrenamiento práctico en simulador de aviación en ICAAS" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/entrenamiento-practico-en-simulador-de-aviacion-en-icaas.webp" alt="Entrenamiento práctico en simulador de aviación en ICAAS" referrerpolicy="no-referrer"></p>
 <h2>Instrucciones para el inicio de carrera</h2>
 <p>Para iniciar su proceso de formación profesional en <strong>ICAAS Aviación</strong>, siga los pasos listados a continuación:</p>
 <ol>
@@ -1104,7 +1104,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Formalice su inscripción:</strong> Presente la documentación académica requerida para asegurar su lugar en la próxima generación.</li>
 </ol>
 <p>La industria aérea demanda profesionales altamente capacitados. La decisión tomada hoy definirá su trayectoria en uno de los sectores más dinámicos de la economía global. Para más artículos técnicos sobre formación aérea, visite nuestro <a href="https://vuela-icaas.com/blog">Blog</a>.</p>`,
-    imageUrl: 'https://cdn.marblism.com/2YaadBN-ttQ.webp',
+    imageUrl: '/images/blog/comparativa-entre-las-carreras-de-sobrecargo-y-oficial.webp',
     date: '27 Jul 2026',
     category: 'Orientación vocacional',
     categories: ['Sobrecargo', 'Oficial de operaciones', 'Carreras', 'Aviación']
@@ -1118,7 +1118,7 @@ const ALL_BLOGS: BlogPost[] = [
     keywords: 'carreras de aviacion sin ser piloto, sobrecargo de aviacion, oficial de operaciones, estudiar aviacion cancun, cursos de aviacion',
     excerpt: 'La industria aeronáutica requiere un ecosistema de profesionales técnicos especializados. Conoce las carreras de aviación que puedes estudiar sin necesidad de contar con una licencia de piloto.',
     content: `<h1>¿Qué carreras de aviación puedes estudiar sin ser piloto?</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/H1LpraS9-3-.webp" alt="Sobrecargos y oficiales de operaciones profesionales en aeropuerto moderno" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/sobrecargos-y-oficiales-de-operaciones-profesionales-en-aeropuerto.webp" alt="Sobrecargos y oficiales de operaciones profesionales en aeropuerto moderno" referrerpolicy="no-referrer"></p>
 <p>La industria aeronáutica requiere un ecosistema de profesionales técnicos especializados que garantizan la seguridad y eficiencia de las operaciones sin necesidad de contar con una licencia de piloto comercial. En <strong>ICAAS Aviación</strong>, la formación se centra en roles críticos de soporte y ejecución técnica que permiten la continuidad del transporte aéreo comercial y privado.</p>
 <p>A continuación, se detallan las opciones académicas para profesionalizarse en el sector aeronáutico desde perspectivas operativas y de servicio.</p>
 <h2>1. Carrera de Sobrecargo de Aviación</h2>
@@ -1132,7 +1132,7 @@ const ALL_BLOGS: BlogPost[] = [
 </ul>
 <h3>Requisitos Técnicos en ICAAS</h3>
 <p>En nuestra escuela de aviación en Cancún, el programa incluye entrenamiento en <strong>Simulador de Cabina de pasajeros</strong>, permitiendo a los alumnos practicar procedimientos reales en un entorno controlado. Los egresados pueden optar por la especialidad en <a href="https://vuela-icaas.com/sobrecargo">Sobrecargo Ejecutivo</a>, enfocada en la aviación privada de lujo y protocolos VIP.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/LoUcIe_bvBD.webp" alt="Sobrecargos en entrenamiento práctico de cabina con equipo de emergencia" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/sobrecargos-en-entrenamiento-practico-de-cabina-con-equipo.webp" alt="Sobrecargos en entrenamiento práctico de cabina con equipo de emergencia" referrerpolicy="no-referrer"></p>
 <h2>2. Carrera de Oficial de Operaciones</h2>
 <p>El <strong>Oficial de Operaciones</strong> (o Despachador de Vuelos) es el cerebro técnico detrás de cada itinerario. Su función es planificar y supervisar todos los aspectos técnicos del vuelo desde tierra.</p>
 <h3>Áreas de Responsabilidad</h3>
@@ -1143,7 +1143,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Despacho y Seguimiento</strong>: Coordinación con la tripulación de mando y servicios de tránsito aéreo.</li>
 </ul>
 <p>Esta carrera es ideal para perfiles con capacidad analítica y enfoque en la resolución de problemas lógicos. Consulta los detalles del programa aquí: <a href="https://vuela-icaas.com/oficial">Oficial de Operaciones en Cancún</a>.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/Q4ViyIR3wIT.webp" alt="Oficial de operaciones en centro de despacho analizando rutas de vuelo" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/oficial-de-operaciones-en-centro-de-despacho-analizando.webp" alt="Oficial de operaciones en centro de despacho analizando rutas de vuelo" referrerpolicy="no-referrer"></p>
 <h2>3. Cursos de Especialización y Gestión (Continuidad Profesional)</h2>
 <p>Una vez obtenida la licencia técnica, la industria exige capacitación continua para mantener los estándares de seguridad (<strong>Safety Management Systems</strong>). <strong>ICAAS Aviación</strong> provee módulos específicos para profesionales activos y recién egresados.</p>
 <h3>Introducción al A320</h3>
@@ -1155,7 +1155,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>ALAR (Approach-and-Landing Accident Reduction)</strong>: Estrategias críticas para la fase de aproximación y aterrizaje.</li>
 </ul>
 <p>Puedes revisar la oferta completa de formación técnica en nuestra sección de <a href="https://vuela-icaas.com/cursos">Cursos Especializados</a>.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/dHZO83LTPhi.webp" alt="Pilotos en curso de introducción al A320 dentro de simulador" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/pilotos-en-curso-de-introduccion-al-a320-dentro.webp" alt="Pilotos en curso de introducción al A320 dentro de simulador" referrerpolicy="no-referrer"></p>
 <h2>Ventajas Competitivas de Estudiar en ICAAS</h2>
 <p>La elección de una institución educativa debe basarse en la infraestructura y los avales legales. <strong>ICAAS Aviación</strong> (Permiso AFAC: F-213) ofrece beneficios estructurados para optimizar la inserción laboral:</p>
 <ol>
@@ -1173,8 +1173,8 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Inscripción</strong>: Formaliza tu ingreso para las próximas aperturas de grupo.</li>
 </ol>
 <p>Para recibir asesoría directa sobre las fechas de inicio y costos, accede a nuestro formulario de <a href="https://vuela-icaas.com/contacto">Contacto</a> o comunícate vía WhatsApp al <strong>998 751 0172</strong>.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/JTNdyMzNvdq.webp" alt="Estudiante de aviación recibiendo asesoría profesional en oficina moderna" referrerpolicy="no-referrer"></p>`,
-    imageUrl: 'https://cdn.marblism.com/H1LpraS9-3-.webp',
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiante-de-aviacion-recibiendo-asesoria-profesional-en-oficina.webp" alt="Estudiante de aviación recibiendo asesoría profesional en oficina moderna" referrerpolicy="no-referrer"></p>`,
+    imageUrl: '/images/blog/sobrecargos-y-oficiales-de-operaciones-profesionales-en-aeropuerto.webp',
     date: '30 Jul 2026',
     category: 'Orientación vocacional',
     categories: ['Carreras', 'Aviación', 'Sobrecargo', 'Oficial de operaciones']
@@ -1188,7 +1188,7 @@ const ALL_BLOGS: BlogPost[] = [
     keywords: 'aviacion para principiantes, caja negra avion, luces de navegacion avion, galley sobrecargo, jumpseat avion, ventanillas avion',
     excerpt: 'El sector de la aviación civil opera bajo normativas internacionales estrictas diseñadas para maximizar la seguridad operacional. Respondemos a seis preguntas críticas sobre los aviones.',
     content: `<h1>Aviación Explicada para Principiantes: 6 preguntas que siempre te hiciste sobre los aviones</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/YfJDR0zzvmr.webp" alt="Cabina de avión comercial moderna con pasajeros sentados y ambiente operativo realista" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/cabina-de-avion-comercial-moderna-con-pasajeros-sentados.webp" alt="Cabina de avión comercial moderna con pasajeros sentados y ambiente operativo realista" referrerpolicy="no-referrer"></p>
 <p>El sector de la <strong>aviación civil</strong> opera bajo normativas internacionales estrictas diseñadas para maximizar la <strong>seguridad operacional</strong>. Para quienes inician su formación en una <a href="https://vuela-icaas.com">escuela de aviación en Cancún</a>, comprender los fundamentos técnicos detrás de los procedimientos cotidianos es esencial. </p>
 <p>Este documento detalla las funciones operativas y de seguridad de seis elementos críticos presentes en las aeronaves modernas.</p>
 <h2>1. El Registrador de Vuelo: La "Caja Negra"</h2>
@@ -1198,11 +1198,11 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>CVR (Cockpit Voice Recorder):</strong> Almacena las comunicaciones por radio y los sonidos ambientales dentro de la cabina de mando, incluyendo alarmas y diálogos de la tripulación.</li>
 </ul>
 <p>El propósito funcional de estos equipos es facilitar la reconstrucción técnica de eventos tras un incidente, permitiendo la mejora continua de los estándares de seguridad global.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/1zlmVi1BwBY.webp" alt="Caja negra naranja en contexto de investigación técnica aeronáutica" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/caja-negra-naranja-en-contexto-de-investigacion-tecnica.webp" alt="Caja negra naranja en contexto de investigación técnica aeronáutica" referrerpolicy="no-referrer"></p>
 <h2>2. Gestión de Iluminación en Cabina durante Críticas de Vuelo</h2>
 <p>La atenuación de las luces de cabina durante el despegue y el aterrizaje responde a un protocolo de <strong>seguridad preventiva</strong>. Estas fases se consideran las más críticas de la operación aérea.</p>
 <p>La reducción de la intensidad lumínica permite que la visión de los pasajeros y la tripulación se <strong>adapte a la luz exterior</strong>. En caso de una evacuación de emergencia, el ojo humano ya estará ajustado a la oscuridad o a la luz ambiental, facilitando la identificación de las <strong>luces de emergencia</strong> en el suelo y permitiendo una salida del avión en menos de <strong>90 segundos</strong>, cumpliendo con la normativa de certificación.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/jC-Iy1rk7ko.webp" alt="Pasajeros en cabina con luces atenuadas durante una fase nocturna de aterrizaje" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/pasajeros-en-cabina-con-luces-atenuadas-durante-una.webp" alt="Pasajeros en cabina con luces atenuadas durante una fase nocturna de aterrizaje" referrerpolicy="no-referrer"></p>
 <h2>3. Sistema de Luces de Navegación: Roja, Verde y Blanca</h2>
 <p>Las aeronaves utilizan un sistema de luces de posición estandarizado internacionalmente para permitir la identificación de la <strong>orientación y trayectoria</strong> del avión por parte de otros tráficos y controladores.</p>
 <ul>
@@ -1211,7 +1211,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Luz Blanca:</strong> Situada en el cono de cola de la aeronave.</li>
 </ul>
 <p>Si un piloto observa una luz roja a la derecha y una verde a la izquierda, el avión se dirige <strong>de frente</strong>. Si solo visualiza la luz blanca, la aeronave se está <strong>alejando</strong>. Este código visual es fundamental para evitar colisiones aéreas en condiciones de baja visibilidad o vuelo nocturno.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/GVZqucsy-eH.webp" alt="Primer plano de ala de avión con luces de navegación roja y verde" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/primer-plano-de-ala-de-avion-con-luces.webp" alt="Primer plano de ala de avión con luces de navegación roja y verde" referrerpolicy="no-referrer"></p>
 <h2>4. El Galley: Centro de Operaciones de Servicio</h2>
 <p>El <strong>galley</strong> es el área técnica destinada a la preparación de alimentos y almacenamiento de suministros. A diferencia de una cocina convencional, este espacio debe cumplir con requerimientos de <strong>seguridad estructural</strong>:</p>
 <ol>
@@ -1219,11 +1219,11 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Control Eléctrico:</strong> Cuenta con disyuntores específicos para gestionar hornos y cafeteras sin comprometer los sistemas críticos de la aeronave.</li>
 <li><strong>Higiene Operativa:</strong> Las superficies deben mantenerse libres de objetos sueltos para evitar proyecciones en caso de <strong>turbulencia severa</strong>.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/fQPngUOTu9P.webp" alt="Galley de avión con sobrecargo realizando tareas operativas de servicio" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/galley-de-avion-con-sobrecargo-realizando-tareas-operativas.webp" alt="Galley de avión con sobrecargo realizando tareas operativas de servicio" referrerpolicy="no-referrer"></p>
 <h2>5. El Jumpseat: Asientos para Tripulación de Cabina</h2>
 <p>El <strong>jumpseat</strong> es un asiento plegable diseñado para la tripulación de cabina (sobrecargos). Su diseño prioriza la funcionalidad sobre el confort, incluyendo <strong>arneses de seguridad de cuatro o cinco puntos</strong>.</p>
 <p>Se ubican estratégicamente junto a las <strong>salidas de emergencia</strong> para permitir que la tripulación inicie los protocolos de evacuación de inmediato. El uso del jumpseat es obligatorio durante las fases de rodaje, despegue, aterrizaje y cuando la señal de cinturones está encendida por turbulencia. Para quienes aspiran a ocupar estos asientos, la <a href="https://vuela-icaas.com/sobrecargo">Carrera de Sobrecargo de Aviación</a> proporciona el entrenamiento técnico necesario para su operación.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/y-qKQlAQOte.webp" alt="Tripulante de cabina sentado en jumpseat junto a puerta de emergencia" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/tripulante-de-cabina-sentado-en-jumpseat-junto-a.webp" alt="Tripulante de cabina sentado en jumpseat junto a puerta de emergencia" referrerpolicy="no-referrer"></p>
 <h2>6. Protocolo de Persianas en Ventanillas</h2>
 <p>Mantener las persianas abiertas durante el despegue y aterrizaje es una instrucción directa orientada a la <strong>conciencia situacional</strong>. Este procedimiento permite:</p>
 <ul>
@@ -1231,7 +1231,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Evaluación de Riesgos:</strong> Determinar qué lado de la aeronave es seguro para el desplégue de toboganes en caso de emergencia (evitando obstáculos o incendios externos).</li>
 <li><strong>Visibilidad para Rescate:</strong> Facilitar que los servicios de emergencia externos vean el interior de la cabina y localicen focos de fuego o pasajeros en necesidad de asistencia.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/YoTa5Xa9aGd.webp" alt="Ventanilla de avión con persiana abierta mostrando el ala desde el interior" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/ventanilla-de-avion-con-persiana-abierta-mostrando-el.webp" alt="Ventanilla de avión con persiana abierta mostrando el ala desde el interior" referrerpolicy="no-referrer"></p>
 <h3>Formación Profesional en ICAAS Aviación</h3>
 <p>La comprensión de estos sistemas es solo el primer paso para una carrera exitosa en la industria aérea. En <strong>ICAAS Aviación</strong>, formamos especialistas capaces de gestionar estos protocolos bajo los más altos estándares globales.</p>
 <p>Si tu objetivo es dominar la operación técnica de una aeronave, consulta nuestros programas:</p>
@@ -1240,7 +1240,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><a href="https://vuela-icaas.com/cursos">Entrenamiento en Simulador A320</a></li>
 </ul>
 <p><strong>Procedimiento:</strong> Para inscripciones o consultas técnicas, contacta a nuestro equipo de admisiones en Cancún a través de nuestra sección de <a href="https://vuela-icaas.com/contacto">contacto</a>.</p>`,
-    imageUrl: 'https://cdn.marblism.com/YfJDR0zzvmr.webp',
+    imageUrl: '/images/blog/cabina-de-avion-comercial-moderna-con-pasajeros-sentados.webp',
     date: '3 Aug 2026',
     category: 'Aviación',
     categories: ['Aviación', 'Seguridad', 'Curiosidades', 'Principiantes']
@@ -1254,7 +1254,7 @@ const ALL_BLOGS: BlogPost[] = [
     keywords: 'diversidad de genero aviacion, carreras unisex aviacion, sobrecargo unisex, oficial de operaciones equidad, icaas aviacion',
     excerpt: 'La industria aeronáutica contemporánea opera bajo normativas estrictas de competencia técnica y meritocracia. Las carreras en ICAAS Aviación son unisex y libres de sesgos.',
     content: `<h1>Diversidad de género en la aviación: carreras sin etiquetas en ICAAS</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/b86j3DAPhll.webp" alt="Estudiantes de aviación mixtos en clase moderna" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiantes-de-aviacion-mixtos-en-clase-moderna.webp" alt="Estudiantes de aviación mixtos en clase moderna" referrerpolicy="no-referrer"></p>
 <p>La industria aeronáutica contemporánea opera bajo normativas estrictas de competencia técnica y meritocracia. En este contexto, los programas de formación en <a href="https://vuela-icaas.com">ICAAS Aviación</a> están diseñados bajo un esquema estricto de <strong>igualdad de acceso</strong>, eliminando cualquier sesgo histórico o distinción basada en género. Tanto la <strong>Carrera de Sobrecargo de Aviación</strong> como la <strong>Carrera de Oficial de Operaciones</strong> son disciplinas <strong>unisex</strong>, estructuradas exclusivamente sobre competencias operativas, normativas internacionales y protocolos de seguridad aérea.</p>
 <hr>
 <h2>1. Parámetros normativos y accesibilidad en la formación aeronáutica</h2>
@@ -1271,7 +1271,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Ejecuta</strong> simulacros de despresurización, ditching y control de pasajeros bajo los mismos estándares internacionales de desempeño, sin excepciones basadas en género.</li>
 </ul>
 <p>Si evalúas la oferta educativa de <a href="https://vuela-icaas.com">ICAAS Aviación</a>, revisa los detalles específicos en la sección <a href="https://vuela-icaas.com/sobrecargo">sobrecargo</a> para comprobar que la carga académica y física es idéntica para todos los alumnos matriculados.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/A4Pk9EgbDUc.webp" alt="Colaboración mixta en planificación de vuelos y operaciones" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/colaboracion-mixta-en-planificacion-de-vuelos-y-operaciones.webp" alt="Colaboración mixta en planificación de vuelos y operaciones" referrerpolicy="no-referrer"></p>
 <hr>
 <h2>3. Protocolos de admisión y selección para Oficial de Operaciones sin distinción</h2>
 <p>El <strong>Oficial de Operaciones Aeronáuticas</strong> (despachador de vuelo) es la figura responsable del cálculo de peso y balance, planes de vuelo, monitoreo meteorológico y coordinación directa con el Comandante de la aeronave. Esta función requiere rigor matemático, toma de decisiones bajo presión y dominio de normativas de navegación.</p>
@@ -1280,7 +1280,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Supervisa</strong> el rendimiento operativo en los módulos de despacho mediante simulaciones de escenarios críticos de vuelo, evaluando la competencia técnica de forma neutral.</li>
 </ul>
 <p>Consulta la estructura curricular completa en la página de <a href="https://vuela-icaas.com/oficial">oficial de operaciones</a> para conocer los requisitos técnicos de ingreso.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/2Hr3GRtHDgE.webp" alt="Alumnos en aula moderna de ICAAS Aviación en Cancún" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/alumnos-en-aula-moderna-de-icaas-aviacion-en.webp" alt="Alumnos en aula moderna de ICAAS Aviación en Cancún" referrerpolicy="no-referrer"></p>
 <hr>
 <h2>4. Instrucciones operativas para aspirantes: selección de programa formativo</h2>
 <p>Para iniciar tu proceso de ingreso a cualquier programa de <a href="https://vuela-icaas.com">ICAAS Aviación</a>, sigue estrictamente el siguiente procedimiento operativo:</p>
@@ -1297,7 +1297,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li>Si un estudiante no alcanza el puntaje mínimo aprobatorio en los exámenes teóricos o prácticos de evacuación, meteorología o normativas, <strong>aplica</strong> de inmediato el protocolo de regularización académica, sin distinción de género o antecedentes.</li>
 <li><strong>Verifica</strong> que el porcentaje de aprobación esté documentado en las actas de evaluación interna bajo criterios estrictamente cuantitativos.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/fzga2hi_CoQ.webp" alt="Inspección operativa en plataforma aeroportuaria" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/inspeccion-operativa-en-plataforma-aeroportuaria.webp" alt="Inspección operativa en plataforma aeroportuaria" referrerpolicy="no-referrer"></p>
 <hr>
 <h2>6. Referencias institucionales y canales de contacto</h2>
 <p>Para mayor información técnica sobre los planes de estudio, convenios estratégicos con aliados educativos e instalaciones de vanguardia, consulta las páginas oficiales de <a href="https://vuela-icaas.com/nosotros">nosotros</a> y el <a href="https://vuela-icaas.com/blog">blog</a> institucional.</p>
@@ -1305,7 +1305,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li>Si requieres asistencia directa con los requisitos de admisión, <strong>contacta</strong> al departamento de admisiones a través de los medios publicados en <a href="https://vuela-icaas.com/contacto">contacto</a>.</li>
 <li><strong>Cumple</strong> con cada una de las directrices normativas para asegurar tu ingreso exitoso a la industria aérea global bajo los más altos estándares de profesionalismo y equidad técnica.</li>
 </ul>`,
-    imageUrl: 'https://cdn.marblism.com/b86j3DAPhll.webp',
+    imageUrl: '/images/blog/estudiantes-de-aviacion-mixtos-en-clase-moderna.webp',
     date: '8 Aug 2026',
     category: 'Diversidad',
     categories: ['Aviación', 'Diversidad', 'Sobrecargo', 'Oficial de operaciones']
@@ -1319,7 +1319,7 @@ const ALL_BLOGS: BlogPost[] = [
     keywords: 'entrenamiento sobrecargo cabina, trolley servicio avion, galley sobrecargo, crm tripulacion, seguridad a bordo sobrecargo, icaas aviacion',
     excerpt: 'El entrenamiento de un Sobrecargo de Aviación trasciende la cortesía básica; se fundamenta en la ejecución precisa de protocolos técnicos y operativos.',
     content: `<h1>Detrás del carrito de servicio: cómo se entrena a un sobrecargo en cabina</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/SX3q3jXDwPv.webp" alt="Instructores y profesionales de aviación en un entorno de cabina moderno" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instructores-y-profesionales-de-aviacion-en-un-entorno.webp" alt="Instructores y profesionales de aviación en un entorno de cabina moderno" referrerpolicy="no-referrer"></p>
 <p>El entrenamiento de un <strong>Sobrecargo de Aviación</strong> trasciende la cortesía básica; se fundamenta en la ejecución precisa de protocolos técnicos y operativos diseñados para garantizar la <strong>seguridad operacional</strong> y la eficiencia en el servicio. En <strong>ICAAS Aviación</strong>, la formación práctica se realiza bajo estándares internacionales, simulando entornos reales para que el aspirante domine la gestión de la <strong>seguridad a bordo</strong>, el manejo del <strong>servicio a pasajeros</strong> y la coordinación técnica de la tripulación.</p>
 <p>Este artículo detalla los componentes técnicos del entrenamiento de servicio a bordo, analizando las fases críticas que un sobrecargo debe ejecutar antes, durante y después de la interacción con los pasajeros.</p>
 <h2>1. Organización del Galley: El Centro de Operaciones</h2>
@@ -1333,7 +1333,7 @@ const ALL_BLOGS: BlogPost[] = [
 </ul>
 <h3>Gestión de Residuos y Seguridad</h3>
 <p>La organización del galley también incluye la segregación de desechos y la estiba segura de contenedores. En el programa de <a href="https://vuela-icaas.com/sobrecargo">Carrera de Sobrecargo de Aviación</a>, se enfatiza que un galley desordenado representa un riesgo de seguridad en caso de una evacuación de emergencia o turbulencia severa.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/FfiURLvyFHz.webp" alt="Estudiante de sobrecargo organizando el galley en un simulador de cabina" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiante-de-sobrecargo-organizando-el-galley-en-un.webp" alt="Estudiante de sobrecargo organizando el galley en un simulador de cabina" referrerpolicy="no-referrer"></p>
 <h2>2. Dinámica y Manejo Técnico de Trolleys</h2>
 <p>El manejo del <strong>trolley</strong> (carrito de servicio) es una de las habilidades motoras más críticas. No se trata simplemente de desplazar un carro; implica el control de una unidad que puede pesar hasta <strong>100 kg</strong> en un pasillo estrecho y en un entorno móvil.</p>
 <h3>Protocolos de Bloqueo y Seguridad</h3>
@@ -1344,7 +1344,7 @@ const ALL_BLOGS: BlogPost[] = [
 </ol>
 <h3>Ergonomía Operativa</h3>
 <p>Para prevenir lesiones laborales, los estudiantes aprenden la postura correcta para empujar y jalar las unidades de servicio. El uso de la fuerza debe provenir de las piernas y el torso, evitando tensión innecesaria en la espalda y los brazos.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/vVYO_kKFvFr.webp" alt="Práctica técnica de maniobra de trolley en el pasillo de una aeronave" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/practica-tecnica-de-maniobra-de-trolley-en-el.webp" alt="Práctica técnica de maniobra de trolley en el pasillo de una aeronave" referrerpolicy="no-referrer"></p>
 <h2>3. Protocolos de Servicio y Atención Técnica</h2>
 <p>La interacción con el pasajero está estandarizada mediante manuales de procedimientos (SOP). El entrenamiento desglosa el servicio en secuencias lógicas que optimizan el tiempo y mantienen la profesionalidad.</p>
 <h3>Secuencia de Servicio Estándar</h3>
@@ -1360,7 +1360,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>PRM (Persons with Reduced Mobility):</strong> Pasajeros con movilidad reducida que necesitan asistencia técnica para el uso de equipos en cabina.</li>
 <li><strong>Pasajeros Disruptivos:</strong> Aplicación de técnicas de comunicación asertiva y niveles de autoridad para mantener el orden en la cabina.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/I0rPISBjx9f.webp" alt="Instructor de aviación detallando la organización de equipos de servicio" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instructor-de-aviacion-detallando-la-organizacion-de-equipos.webp" alt="Instructor de aviación detallando la organización de equipos de servicio" referrerpolicy="no-referrer"></p>
 <h2>4. Coordinación de Tripulación y CRM</h2>
 <p>El éxito del servicio a bordo depende de la <strong>Gestión de Recursos de la Tripulación (CRM)</strong>. La comunicación entre los sobrecargos y la cabina de mando es fundamental para sincronizar los tiempos de servicio con las fases del vuelo.</p>
 <h3>Sincronización con la Cabina de Mando</h3>
@@ -1371,7 +1371,7 @@ const ALL_BLOGS: BlogPost[] = [
 </ul>
 <h3>Briefing de Vuelo</h3>
 <p>Cada servicio inicia con un briefing donde se asignan posiciones (L1, R1, L2, R2, etc.) y responsabilidades específicas. Esta estructura jerárquica asegura que cada zona de la aeronave esté cubierta tanto para el servicio como para una posible emergencia. En los cursos de especialización como el de <a href="https://vuela-icaas.com/cursos">Sobrecargo Ejecutivo</a>, estos briefings incluyen detalles sobre protocolos VIP y gastronomía de alta gama.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/NNlwwGrs10K.jpg" alt="Alumnos de ICAAS participando en una sesión teórica de procedimientos aeronáuticos" referrerpolicy="no-referrer"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/alumnos-de-icaas-participando-en-una-sesion-teorica.webp" alt="Alumnos de ICAAS participando en una sesión teórica de procedimientos aeronáuticos" referrerpolicy="no-referrer"></p>
 <h2>5. El Factor Seguridad en el Servicio</h2>
 <p>Es fundamental comprender que el servicio a bordo es secundario a la seguridad. Durante el entrenamiento en <strong>ICAAS Aviación</strong>, se instruye a los estudiantes a priorizar siempre la vigilancia de la cabina.</p>
 <h3>Vigilancia Silenciosa</h3>
@@ -1392,7 +1392,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li>Consultas técnicas sobre requisitos de ingreso: <a href="https://vuela-icaas.com/contacto">Contacto ICAAS</a>.</li>
 <li>Apoyo en trámites médicos aeronáuticos: Convenio con <strong>SkyMedik</strong>.</li>
 </ul>`,
-    imageUrl: 'https://cdn.marblism.com/SX3q3jXDwPv.webp',
+    imageUrl: '/images/blog/instructores-y-profesionales-de-aviacion-en-un-entorno.webp',
     date: '13 Aug 2026',
     category: 'Sobrecargo',
     categories: ['Sobrecargo', 'Aviación', 'Entrenamiento', 'Seguridad']
