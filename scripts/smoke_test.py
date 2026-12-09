@@ -32,7 +32,7 @@ with sync_playwright() as p:
         revisar(page, '/cursos/simulador-de-vuelo-cancun', ['$1,200 MXN'], errores)
         revisar(page, '/cursos/simulador-realidad-virtual-cancun', ['$1,400 MXN'], errores)
         revisar(page, '/aviso-de-privacidad', ['ICAAS AVIACIÓN S.A.S. de C.V.', 'derechos ARCO'], errores)
-        revisar(page, '/blog/guia-definitiva-para-ser-sobrecargo-en-mexico', ['Estructura de la carrera de sobrecargo de aviación'], errores)
+        revisar(page, '/blog/guia-definitiva-para-ser-sobrecargo-en-mexico', ['Paso 1: reúne los requisitos para inscribirte'], errores)
         revisar(page, '/blog', ['Leer artículo'], errores)
         # Inicio: un solo H1 y el bloque del blog carga al bajar
         page.goto(BASE + '/', wait_until='networkidle')

@@ -1,4 +1,3 @@
-import img1 from '../assets/images/instalaciones-icaas-pabellon-bonampak.webp';
 import imgAzafata from '../assets/images/sobrecargo-profesion.webp';
 import imgCopiloto from '../assets/images/primer-oficial-cabina-de-vuelo.webp';
 import imgEntrenamiento from '../assets/images/sobrecargo-profesion.webp';
@@ -111,113 +110,102 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '0',
     slug: 'guia-definitiva-para-ser-sobrecargo-en-mexico',
-    seoTitle: 'Cómo ser sobrecargo en México: guía completa | ICAAS',
-    seoDescription: 'Requisitos, formación, examen médico y campo laboral para ser sobrecargo de aviación en México. Guía de ICAAS, escuela de aviación en Cancún.',
-    title: 'Guía definitiva para ser sobrecargo en México: Todo lo que necesitas para tener éxito',
-    excerpt: 'El sector aeronáutico en México exige perfiles técnicos altamente capacitados para garantizar la seguridad y eficiencia de las operaciones de vuelo. Conoce todo sobre la carrera de sobrecargo de aviación.',
-    content: `<h1>Guía definitiva para ser sobrecargo en México: Todo lo que necesitas para tener éxito</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/profesional-de-aviacion-en-cabina-de-pasajeros-moderna.webp" alt="Profesional de aviación en cabina de pasajeros moderna"></p>
-<p>El sector aeronáutico en México exige perfiles técnicos altamente capacitados para garantizar la seguridad y eficiencia de las operaciones de vuelo. La <strong>carrera de sobrecargo de aviación</strong> es una de las funciones críticas dentro de una aerolínea, regulada por estrictos estándares internacionales y nacionales. Este documento detalla los procedimientos técnicos, las normativas vigentes y los parámetros salariales necesarios para incorporarse a esta industria.</p>
-<h2>Perfil técnico y requisitos para ser sobrecargo</h2>
-<p>Para acceder a la formación profesional y posterior contratación en una aerolínea mexicana, el aspirante debe cumplir con una serie de criterios administrativos y físicos obligatorios. El cumplimiento de estos <strong>requisitos para ser sobrecargo</strong> es indispensable para la obtención de la licencia otorgada por la Agencia Federal de Aviación Civil (AFAC).</p>
-<h3>Requisitos administrativos obligatorios</h3>
-<ol>
-<li><strong>Nacionalidad</strong>: Poseer la nacionalidad mexicana por nacimiento. Es un requisito legal para ejercer funciones técnicas en aeronaves con matrícula mexicana.</li>
-<li><strong>Edad</strong>: Tener 18 años cumplidos al momento de iniciar el proceso de certificación.</li>
-<li><strong>Educación</strong>: Presentar el certificado oficial de Bachillerato o Preparatoria terminada.</li>
-<li><strong>Documentación de viaje</strong>: Contar con pasaporte mexicano vigente y Visa Americana (clase B1/B2) vigente o en trámite avanzado.</li>
-<li><strong>Situación legal</strong>: Presentar carta de antecedentes no penales reciente.</li>
-</ol>
-<h3>Requisitos de aptitud psicofísica</h3>
-<p>El aspirante debe someterse al examen psicofísico integral realizado por médicos autorizados por la AFAC. Este examen evalúa:</p>
+    seoTitle: 'Cómo ser sobrecargo en México: requisitos y pasos | ICAAS',
+    seoDescription: 'Descubre cómo ser sobrecargo en México: requisitos, examen médico, estudios y licencia AFAC, paso a paso. ¿Tienes dudas? Escríbenos por WhatsApp.',
+    title: 'Cómo ser sobrecargo de aviación en México: requisitos y pasos',
+    keywords: 'cómo ser sobrecargo en México, requisitos para ser sobrecargo, licencia de sobrecargo AFAC, escuela de sobrecargo en Cancún, azafata, tripulante de cabina, escuela de aviación Cancún',
+    excerpt: 'Requisitos, examen médico, estudios y licencia: la ruta paso a paso para ser sobrecargo en México, explicada por el coordinador académico de ICAAS, escuela de aviación en Cancún.',
+    content: `<h1>Cómo ser sobrecargo de aviación en México: requisitos y pasos</h1>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/cabina-mock-up-escuela-aviacion-cancun.webp" alt="Mock-up de cabina donde se entrena para ser sobrecargo en ICAAS, escuela de aviación en Cancún"></p>
+<p><em>Por <strong>Andrés Reza</strong>, coordinador académico de ICAAS, instructor y piloto aviador comercial · Actualizado el 9 de diciembre de 2026</em></p>
+<p>¿Quieres saber <strong>cómo ser sobrecargo en México</strong>? Es una de las preguntas que más me hacen los aspirantes, y la respuesta tiene un orden claro: cumplir los requisitos, pasar el examen médico, estudiar la carrera y tramitar la licencia. Soy Andrés Reza, coordinador académico de <strong>ICAAS, escuela de aviación en Cancún</strong>, instructor y piloto aviador comercial. En esta guía te explico cada paso para que sepas exactamente por dónde empezar.</p>
+<h2>¿Qué hace un sobrecargo de aviación?</h2>
+<p>En México el nombre oficial es <strong>sobrecargo</strong>, aunque también se le conoce como azafata, tripulante de cabina, asistente de vuelo o <em>flight attendant</em>. Forma parte de la tripulación y trabaja bajo el mando del piloto al mando de la aeronave.</p>
+<p>Su trabajo principal es la <strong>seguridad de los pasajeros</strong>. El servicio a bordo es parte del día, pero no es lo más importante. Un sobrecargo:</p>
 <ul>
-<li><strong>Capacidad auditiva y visual</strong>: El personal debe ser capaz de reaccionar a señales sonoras y visuales de emergencia sin impedimentos.</li>
-<li><strong>Salud cardiovascular</strong>: Es obligatorio mantener un estado de salud que permita operar en ambientes de baja presión (cabina presurizada).</li>
-<li><strong>Aptitud física general</strong>: Poseer la fuerza y coordinación necesarias para manipular salidas de emergencia, toboganes y equipos de supervivencia.</li>
-<li><strong>Habilidades de natación</strong>: Es obligatorio saber nadar para superar las pruebas de amarizaje (ditching) requeridas en el entrenamiento práctico.</li>
+<li>Revisa el equipo de emergencia antes de cada vuelo.</li>
+<li>Explica a los pasajeros las medidas de seguridad.</li>
+<li>Dirige una evacuación si hace falta, en tierra o en agua.</li>
+<li>Da primeros auxilios cuando un pasajero se siente mal.</li>
+<li>Ofrece un servicio cordial y atento durante el vuelo.</li>
 </ul>
-<h3>Dominio de idiomas</h3>
-<p>El estándar de la industria exige un nivel de <strong>inglés técnico y conversacional</strong> intermedio-alto. La comunicación entre tripulantes y los manuales de procedimientos de aeronaves como el A320 se encuentran frecuentemente en este idioma. ICAAS integra convenios con instituciones especializadas para garantizar que el alumno alcance las competencias lingüísticas necesarias para la operación internacional.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/entrenamiento-en-simulador-y-cabina-de-procedimientos.webp" alt="Entrenamiento en simulador y cabina de procedimientos"></p>
-<h2>Estructura de la carrera de sobrecargo de aviación</h2>
-<p>La formación técnica se divide en fases teóricas y prácticas diseñadas para instruir al personal en la gestión de riesgos y el servicio a bordo bajo estándares globales. Seleccionar una <strong>escuela de sobrecargos México</strong> que cuente con las certificaciones adecuadas es el primer paso crítico para el éxito profesional.</p>
-<h3>Fase Teórica: Plan de Estudios</h3>
-<p>Un programa de formación profesional debe cubrir las siguientes áreas de conocimiento técnico:</p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/demostracion-seguridad-sobrecargo.webp" alt="Demostración de seguridad con chaleco salvavidas, una de las funciones del sobrecargo" loading="lazy"></p>
+<h2>¿La carrera de sobrecargo es para ti?</h2>
+<p>Antes de dar el primer paso, piensa si te identificas con este perfil:</p>
 <ul>
-<li><strong>Introducción al medio aeronáutico</strong>: Historia, conceptos básicos de aviación y organización de las aerolíneas.</li>
-<li><strong>Reglamentación aérea</strong>: Conocimiento de la Ley de Aviación Civil y reglamentos internacionales (OACI).</li>
-<li><strong>Aerodinámica y meteorología</strong>: Principios básicos que permiten el vuelo de una aeronave y el impacto de los fenómenos climáticos en la operación.</li>
-<li><strong>Factores Humanos y CRM (Crew Resource Management)</strong>: Optimización del trabajo en equipo, comunicación efectiva y gestión del error humano en cabina.</li>
-<li><strong>Primeros Auxilios y Curso Aeromédico</strong>: Protocolos de actuación ante emergencias médicas a bordo y uso de botiquines.</li>
+<li>Te gusta el trato con las personas.</li>
+<li>Mantienes la calma cuando algo sale de lo planeado.</li>
+<li>Disfrutas trabajar en equipo.</li>
+<li>Tienes ganas de aprender y mejorar tu inglés.</li>
+<li>Te adaptas a horarios variables.</li>
 </ul>
-<h3>Fase Práctica y Entrenamiento de Seguridad</h3>
-<p>El entrenamiento práctico es donde se validan las capacidades del aspirante para manejar situaciones críticas. Realice las siguientes actividades para completar su formación:</p>
-<ol>
-<li><strong>Evacuación de emergencia</strong>: Práctica de apertura de puertas y despliegue de toboganes en tiempos reglamentarios.</li>
-<li><strong>Combate de incendios</strong>: Manejo de extintores y procedimientos de control de fuego y humo en cabina.</li>
-<li><strong>Amarizaje (Ditching)</strong>: Supervivencia en el agua, uso de chalecos salvavidas y balsas de emergencia.</li>
-<li><strong>Servicio a bordo</strong>: Protocolos de atención, manejo de alimentos y bebidas, y atención a pasajeros con necesidades especiales.</li>
-</ol>
-<p>ICAAS ofrece un enfoque especializado en aeronaves de alta demanda como el <strong>Airbus A320</strong>, proporcionando una ventaja competitiva inmediata en los procesos de reclutamiento de las principales aerolíneas comerciales.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/demostracion-de-equipo-de-seguridad-y-procedimientos-tecnicos.webp" alt="Demostración de equipo de seguridad y procedimientos técnicos"></p>
-<h2>Cuánto gana un sobrecargo en México: Proyección 2026</h2>
-<p>La remuneración en el sector aeronáutico se compone de varios elementos que exceden el sueldo base. Entender esta estructura es fundamental para evaluar el retorno de inversión de la carrera profesional.</p>
-<h3>Desglose de ingresos mensuales</h3>
-<p>Para el año 2026, se estima que el ingreso total de un sobrecargo en México oscila entre los <strong>$18,000 y $45,000 MXN mensuales</strong>, dependiendo de la aerolínea y el nivel de antigüedad. Los componentes del salario incluyen:</p>
+<p>Si dijiste que sí a la mayoría, vas por buen camino.</p>
+<h2>Paso 1: reúne los requisitos para inscribirte</h2>
+<p>Para estudiar la carrera de <strong>Sobrecargo de Aviación</strong> en ICAAS necesitas:</p>
 <ul>
-<li><strong>Sueldo base</strong>: Cantidad fija estipulada por contrato.</li>
-<li><strong>Horas de vuelo</strong>: Compensación adicional por cada hora volada por encima de la jornada mínima garantizada.</li>
-<li><strong>Viáticos y dietas</strong>: Montos asignados para alimentación y gastos durante pernoctas fuera de la base.</li>
-<li><strong>Primas dominicales y festivos</strong>: Pagos adicionales por laborar en días de alta demanda operativa.</li>
+<li>Acta de nacimiento.</li>
+<li>Certificado de bachillerato.</li>
+<li>Constancia de aptitud psicofísica Clase 3 vigente.</li>
+<li>4 fotografías tamaño pasaporte.</li>
 </ul>
-<h3>Beneficios adicionales de la industria</h3>
-<p>Además de la compensación monetaria, el personal de cabina accede a:</p>
-<ol>
-<li><strong>Seguro de gastos médicos mayores</strong>: Cobertura integral para el titular y dependientes.</li>
-<li><strong>Boletos de beneficio (Staff Travel)</strong>: Acceso a vuelos gratuitos o con descuentos significativos para el empleado y familiares directos.</li>
-<li><strong>Fondo de ahorro y vales de despensa</strong>: Herramientas de previsión social superiores a las de ley.</li>
-<li><strong>Crecimiento profesional</strong>: Oportunidades para ascender a puestos de Sobrecargo Mayor, Instructor o puestos administrativos en operaciones de vuelo.</li>
-</ol>
-<p>Determinar <strong>cuánto gana un sobrecargo en México</strong> requiere analizar si la operación es de bajo costo (low-cost) o de servicio completo (full-service), así como el tipo de rutas (nacionales vs. internacionales).</p>
-<h2>Especialización: Sobrecargo Ejecutivo y Aviación VIP</h2>
-<p>La industria aérea no se limita a las aerolíneas comerciales masivas. Existe un segmento de alta rentabilidad enfocado en la aviación corporativa y privada de lujo.</p>
-<h3>Diferencias técnicas con la aviación comercial</h3>
-<p>El programa de <strong>Sobrecargo Ejecutivo</strong> en ICAAS está diseñado para profesionales que buscan operar en aeronaves privadas de gran alcance. Los protocolos en este sector priorizan:</p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/requisitos-para-ser-sobrecargo.webp" alt="Documentos de requisitos para estudiar la carrera de sobrecargo" loading="lazy"></p>
+<p>Toma en cuenta que, para tramitar la licencia, la autoridad aeronáutica pide ser mayor de 18 años y comprobar la nacionalidad mexicana por nacimiento. Si tienes dudas sobre tu caso, pregúntanos antes de inscribirte.</p>
+<h2>Paso 2: haz tu examen médico</h2>
+<p>La constancia de aptitud psicofísica es el documento que confirma que tu salud te permite desempeñar actividades aeronáuticas. Para quienes aspiran a ser sobrecargo se solicita la <strong>Clase 3</strong>.</p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/examen-psicofisico-clase-3.webp" alt="Examen médico psicofísico Clase 3 para aspirantes a sobrecargo" loading="lazy"></p>
+<p>La evaluación médica forma parte del sistema de medicina de aviación civil de la <strong>AFAC</strong> (Agencia Federal de Aviación Civil). Antes de agendar, confirma que el lugar donde harás tu examen esté autorizado por la AFAC. Si es tu primer examen, al registrarte indica la licencia a la que aspiras: sobrecargo.</p>
+<p>Mi consejo es que hagas el examen <strong>antes</strong> de inscribirte. Así sabes desde el principio que cumples con los requisitos médicos. En ICAAS tenemos un convenio con descuento para este examen; pregúntanos por él.</p>
+<h2>Paso 3: estudia la carrera de sobrecargo en una escuela de aviación</h2>
+<p>Aquí es donde te preparas de verdad. En ICAAS, la carrera de Sobrecargo de Aviación dura <strong>6 meses en modalidad escolarizada</strong> o <strong>10 meses en modalidad sabatina</strong>, pensada para quienes trabajan entre semana.</p>
+<p>Entre las materias que estudias están:</p>
 <ul>
-<li><strong>Atención personalizada</strong>: Gestión de menús gourmet y servicios de alta gama.</li>
-<li><strong>Confidencialidad</strong>: Manejo estricto de la privacidad de pasajeros VIP.</li>
-<li><strong>Autogestión</strong>: En muchas operations ejecutivas, el sobrecargo es responsable de la coordinación total del catering y suministros de la cabina.</li>
+<li>Seguridad y procedimientos de emergencia.</li>
+<li>Primeros auxilios.</li>
+<li>Mercancías peligrosas.</li>
+<li>Inglés técnico aeronáutico.</li>
+<li>Servicio a bordo.</li>
 </ul>
-<p>Este nicho ofrece salarios competitivos y una exposición a entornos laborales de alto perfil, ideales para quienes poseen vocación de servicio excepcional.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/interior-de-cabina-ejecutiva-y-servicio-de-alta.webp" alt="Interior de cabina ejecutiva y servicio de alta gama"></p>
-<h2>Por qué elegir ICAAS como su escuela de sobrecargos México</h2>
-<p>Ubicada estratégicamente en Cancún, Quintana Roo, <a href="https://vuela-icaas.com">ICAAS</a> se posiciona como el centro de formación líder en el Caribe Mexicano. La ubicación en uno de los centros de conexión aérea más importantes de América Latina permite a los estudiantes un contacto directo con el entorno operativo real.</p>
-<h3>Ventajas Competitivas de ICAAS</h3>
+<p>Lo que más disfrutan los aspirantes es la práctica. En nuestro <strong>mock-up de cabina</strong> hay asientos con pantalla, mascarillas de oxígeno que se despliegan y equipo de emergencia, para que practiques los procedimientos antes de subirte a un avión real.</p>
+<p>Además, manejamos un ingreso semi carrusel: puedes incorporarte al inicio de una nueva materia, sin esperar un arranque único. <strong>Las inscripciones están abiertas.</strong> Conoce todo el plan en la página de la <a href="/sobrecargo">carrera de Sobrecargo de Aviación</a>.</p>
+<h2>Paso 4: tramita tu licencia de sobrecargo ante la AFAC</h2>
+<p>Al terminar tus estudios sigue el trámite de la licencia. De acuerdo con los requisitos que publica la AFAC, para la expedición de la licencia de sobrecargo se pide, entre otros:</p>
 <ol>
-<li><strong>Infraestructura de Vanguardia</strong>: Instalaciones diseñadas para replicar el entorno de trabajo real, incluyendo laboratorios y áreas de entrenamiento práctico.</li>
-<li><strong>Cuerpo Docente</strong>: Instructores activos en la industria con amplia experiencia en aerolíneas globales y aviación ejecutiva.</li>
-<li><strong>Convenios Estratégicos</strong>: Alianzas con <strong>SkyMedik</strong> para agilizar los procesos médicos y con <strong>Inglés Individual</strong> para fortalecer la competencia lingüística.</li>
-<li><strong>Enfoque en la Empleabilidad</strong>: Nuestros egresados reciben capacitación específica para superar las evaluaciones de las aerolíneas más importantes del país.</li>
+<li>Solicitud por escrito, firmada y con fecha reciente.</li>
+<li>Permiso de formación.</li>
+<li>Constancia de aptitud psicofísica vigente.</li>
+<li>Certificado del curso de instrucción reconocido, emitido dentro de los 2 meses anteriores a la solicitud.</li>
+<li>Constancia de un curso aeromédico.</li>
+<li>Haber presentado y aprobado los exámenes teórico-prácticos de la autoridad.</li>
+<li>Ser mayor de 18 años y mexicano por nacimiento.</li>
+<li>Cédulas de registro llenas y comprobante de pago de derechos.</li>
 </ol>
-<h3>Procedimiento de inscripción</h3>
-<p>Si el objetivo es profesionalizarse en el sector, siga estos pasos:</p>
+<p>Los trámites pueden cambiar, así que antes de iniciar confirma la versión vigente en gob.mx/afac. En ICAAS te orientamos para que llegues preparado.</p>
+<h2>Checklist: tu ruta para ser sobrecargo</h2>
 <ul>
-<li><strong>Consulte la disponibilidad</strong>: Contacte al área de admisiones para conocer las fechas de inicio de los próximos ciclos de la carrera de sobrecargo de aviación.</li>
-<li><strong>Agende una visita</strong>: Conozca las instalaciones en Cancún y resuelva dudas técnicas sobre el programa de estudios.</li>
-<li><strong>Inicie su certificación</strong>: Complete el proceso de inscripción y asegure su lugar en la industria con mayor crecimiento global.</li>
+<li>☐ Revisé si el perfil de sobrecargo va conmigo.</li>
+<li>☐ Junté acta de nacimiento, certificado de bachillerato y 4 fotos.</li>
+<li>☐ Hice mi examen médico y tengo mi constancia Clase 3 vigente.</li>
+<li>☐ Elegí escuela y modalidad (escolarizada o sabatina).</li>
+<li>☐ Terminé la carrera y practiqué en cabina.</li>
+<li>☐ Tramité mi licencia de sobrecargo ante la AFAC.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="${img1}" alt="Instalaciones de ICAAS en Cancún para formación aeronáutica"></p>
-<h2>Instrucciones finales para el éxito profesional</h2>
-<ol>
-<li><strong>Mantenga la disciplina operativa</strong>: La puntualidad y el cumplimiento de estándares son críticos en aviación.</li>
-<li><strong>Actualice sus documentos</strong>: Asegúrese de que su pasaporte, visa y examen médico estén siempre vigentes.</li>
-<li><strong>Priorice la seguridad</strong>: Recuerde que su función principal es salvaguardar la integridad de los pasajeros.</li>
-<li><strong>Capacitación continua</strong>: El aprendizaje en aviación no termina con la licencia; manténgase actualizado en normativas y nuevos procedimientos de emergencia.</li>
-</ol>
-<p>Para obtener más información sobre cómo iniciar su carrera profesional, visite nuestra sección de <a href="https://vuela-icaas.com">programas académicos</a> o comuníquese directamente con nuestro equipo de admisiones técnicas.</p>`,
-    imageUrl: '/images/blog/profesional-de-aviacion-en-cabina-de-pasajeros-moderna.webp',
-    date: '08 Jun 2026',
-    category: 'Sobrecargo'
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cuánto dura la carrera de sobrecargo en Cancún?</h3>
+<p>En ICAAS dura 6 meses en modalidad escolarizada o 10 meses en modalidad sabatina.</p>
+<h3>¿Puedo estudiar para sobrecargo si trabajo?</h3>
+<p>Sí. La modalidad sabatina está pensada para que mantengas tu horario entre semana.</p>
+<h3>¿Necesito hablar inglés para empezar?</h3>
+<p>El inglés no está en la lista de requisitos de inscripción. Durante la carrera llevas inglés técnico aeronáutico, y entre más practiques, mejor.</p>
+<h3>¿Es lo mismo sobrecargo que azafata?</h3>
+<p>Sí. En México el nombre oficial es sobrecargo; azafata, tripulante de cabina y asistente de vuelo son otros nombres para la misma profesión.</p>
+<h3>¿Cuánto cuesta la carrera?</h3>
+<p>Tenemos planes de pago para distintas necesidades. Un asesor te los explica por WhatsApp.</p>
+<h2>Da el primer paso</h2>
+<p>Ya conoces la ruta para ser sobrecargo en México. Si quieres empezar en Cancún, <a href="https://wa.me/529987510172?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20informaci%C3%B3n%20de%20Sobrecargo" target="_blank" rel="noopener noreferrer"><strong>escríbenos por WhatsApp al (998) 751-01-72</strong></a> y un asesor te explica cómo inscribirte. Inscripciones abiertas.</p>`,
+    imageUrl: '/images/blog/cabina-mock-up-escuela-aviacion-cancun.webp',
+    date: '09 Dec 2026',
+    category: 'Sobrecargo',
+    categories: ['Sobrecargo', 'Aviación', 'Requisitos', 'Licencia']
   },
   {
     id: '1',

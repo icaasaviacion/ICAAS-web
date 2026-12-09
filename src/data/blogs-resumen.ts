@@ -24,6 +24,20 @@ export interface BlogResumen {
 
 export const BLOGS_RESUMEN: BlogResumen[] = [
   {
+    id: "0",
+    slug: "guia-definitiva-para-ser-sobrecargo-en-mexico",
+    title: "Cómo ser sobrecargo de aviación en México: requisitos y pasos",
+    seoTitle: "Cómo ser sobrecargo en México: requisitos y pasos | ICAAS",
+    seoDescription: "Descubre cómo ser sobrecargo en México: requisitos, examen médico, estudios y licencia AFAC, paso a paso. ¿Tienes dudas? Escríbenos por WhatsApp.",
+    keywords: "cómo ser sobrecargo en México, requisitos para ser sobrecargo, licencia de sobrecargo AFAC, escuela de sobrecargo en Cancún, azafata, tripulante de cabina, escuela de aviación Cancún",
+    excerpt: "Requisitos, examen médico, estudios y licencia: la ruta paso a paso para ser sobrecargo en México, explicada por el coordinador académico de ICAAS, escuela de aviación en Cancún.",
+    imageUrl: "/images/blog/cabina-mock-up-escuela-aviacion-cancun.webp",
+    thumbUrl: "/images/blog/small/cabina-mock-up-escuela-aviacion-cancun.webp",
+    date: "09 Dec 2026",
+    category: "Sobrecargo",
+    categories: ["Sobrecargo","Aviación","Requisitos","Licencia"],
+  },
+  {
     id: "blog-teoria-vs-practica",
     slug: "teoria-vs-practica-en-aviacion",
     title: "Teoría vs. Práctica en aviación: por qué tu primera experiencia en cabina no debería ser en un vuelo real",
@@ -231,20 +245,6 @@ export const BLOGS_RESUMEN: BlogResumen[] = [
     thumbUrl: "/images/blog/small/profesional-en-centro-de-control-de-operaciones-aereas.webp",
     date: "09 Jun 2026",
     category: "Oficial de operaciones",
-    categories: undefined,
-  },
-  {
-    id: "0",
-    slug: "guia-definitiva-para-ser-sobrecargo-en-mexico",
-    title: "Guía definitiva para ser sobrecargo en México: Todo lo que necesitas para tener éxito",
-    seoTitle: "Cómo ser sobrecargo en México: guía completa | ICAAS",
-    seoDescription: "Requisitos, formación, examen médico y campo laboral para ser sobrecargo de aviación en México. Guía de ICAAS, escuela de aviación en Cancún.",
-    keywords: undefined,
-    excerpt: "El sector aeronáutico en México exige perfiles técnicos altamente capacitados para garantizar la seguridad y eficiencia de las operaciones de vuelo. Conoce todo sobre la carrera de sobrecargo de aviación.",
-    imageUrl: "/images/blog/profesional-de-aviacion-en-cabina-de-pasajeros-moderna.webp",
-    thumbUrl: "/images/blog/small/profesional-de-aviacion-en-cabina-de-pasajeros-moderna.webp",
-    date: "08 Jun 2026",
-    category: "Sobrecargo",
     categories: undefined,
   }
 ];
