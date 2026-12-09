@@ -30,9 +30,9 @@ const Nosotros = withChunkReload(() => import('./pages/Nosotros'));
 const Contacto = withChunkReload(() => import('./pages/Contacto'));
 const Blog = withChunkReload(() => import('./pages/Blog'));
 
-import { initGA, trackPageView } from './lib/analytics';
+import { initGA, trackPageView, getMeasurementId } from './lib/analytics';
 
-const GA_MEASUREMENT_ID = import.meta.env.VITE_GA_MEASUREMENT_ID || "";
+const GA_MEASUREMENT_ID = getMeasurementId();
 
 function AnalyticsTracker() {
   const location = useLocation();
@@ -44,10 +44,11 @@ function AnalyticsTracker() {
   }, []);
 
   useEffect(() => {
-    if (GA_MEASUREMENT_ID) {
-      trackPageView(GA_MEASUREMENT_ID, location.pathname + location.search);
-    }
-  }, [location]);
+    if (!GA_MEASUREMENT_ID) return;
+    // Espera a que la página actualice su título (useSEO) antes de registrar la vista
+    const t = window.setTimeout(() => trackPageView(GA_MEASUREMENT_ID, location.pathname + location.search), 300);
+    return () => window.clearTimeout(t);
+  }, [location.pathname, location.search]);
 
   return null;
 }
