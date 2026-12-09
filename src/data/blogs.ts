@@ -639,7 +639,7 @@ const ALL_BLOGS: BlogPost[] = [
 <ul>
 <li><strong>Ubicación:</strong> Pabellón Bonampak, Cancún, Quintana Roo.  </li>
 <li><strong>Inicio de cursos:</strong> Agosto 2026.  </li>
-<li><strong>Contacto directo vía WhatsApp:</strong> <a href="https://wa.me/529988745882">998 874 5882</a>  </li>
+<li><strong>Contacto directo vía WhatsApp:</strong> <a href="https://wa.me/529987510172">998 751 0172</a>  </li>
 <li><strong>Sitio web oficial:</strong> <a href="https://vuela-icaas.com">vuela-icaas.com</a></li>
 </ul>
 <p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/C7nYGDxfVoQ.jpg" alt="Instructor uniformado en aula moderna de ICAAS Aviación impartiendo clase introductoria"></p>`,
@@ -1172,7 +1172,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Examen Médico</strong>: Realiza el proceso de aptitud psicofísica ante la AFAC.</li>
 <li><strong>Inscripción</strong>: Formaliza tu ingreso para las próximas aperturas de grupo.</li>
 </ol>
-<p>Para recibir asesoría directa sobre las fechas de inicio y costos, accede a nuestro formulario de <a href="https://vuela-icaas.com/contacto">Contacto</a> o comunícate vía WhatsApp al <strong>998 874 5882</strong>.</p>
+<p>Para recibir asesoría directa sobre las fechas de inicio y costos, accede a nuestro formulario de <a href="https://vuela-icaas.com/contacto">Contacto</a> o comunícate vía WhatsApp al <strong>998 751 0172</strong>.</p>
 <p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/JTNdyMzNvdq.webp" alt="Estudiante de aviación recibiendo asesoría profesional en oficina moderna" referrerpolicy="no-referrer"></p>`,
     imageUrl: 'https://cdn.marblism.com/H1LpraS9-3-.webp',
     date: '30 Jul 2026',

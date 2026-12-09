@@ -130,7 +130,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       title: "Sobrecargo de Aviación",
       tagline: "El corazón de la seguridad y el servicio en el cielo",
       image: sobrecargoImg,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Sobrecargo%20de%20Aviaci%C3%B3n.",
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Sobrecargo%20de%20Aviaci%C3%B3n.",
       queEs: {
         heading: "¿Qué es un Sobrecargo de Aviación?",
         text1: "El Sobrecargo de Aviación (oficialmente Tripulante de Cabina de Pasajeros o TCP) es el profesional aeronáutico encargado primordialmente de salvaguardar la seguridad de los pasajeros a bordo de una aeronave y, de manera complementaria, de asegurar su máximo confort y servicio a bordo.",
@@ -233,7 +233,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       title: "Oficial de Operaciones",
       tagline: "La precisión matemática y estrategia detrás de cada vuelo",
       image: oficialImg,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Oficial%20de%20Operaciones.",
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Oficial%20de%20Operaciones.",
       queEs: {
         heading: "¿Qué es un Oficial de Operaciones con Capacidad RTAR?",
         text1: "El Oficial de Operaciones con Capacidad RTAR (internacionalmente conocido como Flight Dispatcher o Despachador de Vuelo) es la máxima autoridad terrestre responsable de la planificación y seguridad de los vuelos a cargo.",
@@ -768,9 +768,9 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                   <h3 className="text-2xl font-black text-white mb-4 italic">ICAAS</h3>
                   <p className="text-[10px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
                   <div className="flex flex-col gap-3">
-                    <a href="https://wa.me/529988745882" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
+                    <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                       <Phone size={16} className="text-primary" />
-                      998 874 5882
+                      998 751 0172
                     </a>
                     <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                        <MapPin size={16} className="text-primary" />

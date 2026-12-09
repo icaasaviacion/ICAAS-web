@@ -303,9 +303,9 @@ export default function Nosotros({ id }: { id: string }) {
                 <h3 className="text-2xl font-black text-white mb-4 italic">ICAAS</h3>
                 <p className="text-[10px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
                 <div className="flex flex-col gap-3">
-                  <a href="https://wa.me/529988745882" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
+                  <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                     <Phone size={16} className="text-primary" />
-                    998 874 5882
+                    998 751 0172
                   </a>
                   <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                      <MapPin size={16} className="text-primary" />

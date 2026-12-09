@@ -214,7 +214,7 @@ export default function Navbar({ id }: { id: string }) {
             );
           })}
           <a
-            href="https://wa.me/529988745882?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n."
+            href="https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n."
             target="_blank"
             rel="noopener noreferrer"
             className="bg-primary text-white px-3 py-2 lg:px-5 lg:py-2 rounded text-[8px] lg:text-[9px] font-black uppercase tracking-[0.2em] hover:bg-secondary transition-all shadow-lg shadow-primary/20"
@@ -300,7 +300,7 @@ export default function Navbar({ id }: { id: string }) {
               );
             })}
             <a
-              href="https://wa.me/529988745882?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n."
+              href="https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n."
               target="_blank"
               rel="noopener noreferrer"
               className="bg-primary text-white px-6 py-4 rounded-2xl text-center font-black uppercase tracking-widest text-[10px] shadow-primary-glow mt-2"
