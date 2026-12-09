@@ -1,0 +1,28 @@
+name: Copiar imágenes del blog (una vez)
+
+on:
+  push:
+    branches: ["fotos-blog"]
+    paths: [".github/workflows/mirror-blog-images.yml", "scripts/mirror-blog-images.mjs"]
+
+permissions:
+  contents: write
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'npm'
+      - run: npm install
+      - run: node scripts/mirror-blog-images.mjs
+      - name: Guardar cambios en la rama
+        run: |
+          git config user.name "ICAAS Aviación"
+          git config user.email "icaasaviacion@gmail.com"
+          git add public/images/blog src/data/blogs.ts
+          git commit -m "Blog: imágenes alojadas en el propio sitio" || echo "sin cambios"
+          git push

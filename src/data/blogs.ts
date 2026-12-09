@@ -33,7 +33,7 @@ const ALL_BLOGS: BlogPost[] = [
     title: 'Teoría vs. Práctica en aviación: por qué tu primera experiencia en cabina no debería ser en un vuelo real',
     excerpt: 'La formación aeronáutica se fundamenta en un equilibrio técnico entre la adquisición de conocimientos teóricos y la ejecución de habilidades prácticas. Este artículo analiza por qué la formación práctica es un requisito indispensable para la seguridad y la empleabilidad.',
     content: `<h1>Teoría vs. Práctica en aviación: por qué tu primera experiencia en cabina no debería ser en un vuelo real</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/IcfWTCMX3H8.webp" alt="Sobrecargos y oficiales de operaciones con uniformes institucionales en plataforma aeroportuaria sin marcas de aerolíneas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/IcfWTCMX3H8.webp" alt="Sobrecargos y oficiales de operaciones con uniformes institucionales en plataforma aeroportuaria"></p>
 <p>La formación aeronáutica se fundamenta en un equilibrio técnico entre la <strong>adquisición de conocimientos teóricos</strong> y la <strong>ejecución de habilidades prácticas</strong>. En las carreras de <strong>Sobrecargo de Aviación</strong> y <strong>Oficial de Operaciones</strong>, la industria aérea demanda profesionales capaces de reaccionar con precisión ante contingencias operacionales, procedimientos de seguridad y escenarios de coordinación en tierra. Un error común en los aspirantes es priorizar programas basados exclusivamente en teoría, omitiendo la fase de simulación y práctica aplicada. Este artículo analiza por qué la formación práctica es un requisito indispensable para la seguridad y la empleabilidad en estas dos carreras.</p>
 <h2>Limitaciones de la educación puramente teórica</h2>
 <p>La <strong>formación teórica</strong> establece el marco conceptual necesario: reglamentación aérea, meteorología, factores humanos, procedimientos de seguridad, despacho operacional y sistemas de la aeronave. No obstante, el aprendizaje basado solo en manuales presenta deficiencias críticas al momento de la operación real.</p>
@@ -45,7 +45,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>Si un estudiante se enfrenta por primera vez a una cabina real durante su periodo de prueba en una aerolínea, el riesgo de error operacional aumenta significativamente. La formación integral en <a href="https://vuela-icaas.com/nosotros">ICAAS Aviación</a> resuelve esta brecha mediante el uso de infraestructura avanzada.</p>
 <h2>El rol del simulador A320 en la formación técnica</h2>
 <p>El uso de dispositivos de entrenamiento sintético, específicamente entornos de práctica basados en <strong>Airbus A320</strong>, es una herramienta relevante para la capacitación de <strong>sobrecargos</strong> y <strong>oficiales de operaciones</strong>. Estos recursos permiten replicar con exactitud procedimientos de cabina de pasajeros y escenarios de coordinación operacional sin los riesgos inherentes a la operación real.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/UIwjoLe7wEc.webp" alt="Oficiales de operaciones con polo gris en simulador o centro de despacho sin logos ni marcas de aerolíneas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/UIwjoLe7wEc.webp" alt="Oficiales de operaciones con polo gris en simulador o centro de despacho"></p>
 <h3>Aplicación para Sobrecargos de Aviación</h3>
 <p>Para el personal de cabina, el entrenamiento en simulador se enfoca en:</p>
 <ul>
@@ -65,7 +65,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>Puedes consultar los detalles de estos programas en nuestra sección de <a href="https://vuela-icaas.com/oficial">Carrera de Oficial de Operaciones</a>.</p>
 <h2>Prácticas operacionales en el Aeropuerto de Cancún</h2>
 <p>La ubicación estratégica de ICAAS en el Caribe Mexicano facilita el acceso a entornos operacionales de alta densidad. El entrenamiento práctico en esta sede incluye actividades vinculadas con <strong>ground handling</strong>, atención operativa y observación de procesos aeroportuarios relevantes para <strong>sobrecargos</strong> y <strong>oficiales de operaciones</strong>.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/oiQS2fg3ykX.webp" alt="Estudiantes de sobrecargo y oficial de operaciones con uniformes institucionales en entorno aeroportuario sin marcas de aerolíneas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/oiQS2fg3ykX.webp" alt="Estudiantes de sobrecargo y oficial de operaciones con uniformes institucionales en entorno aeroportuario"></p>
 <p><strong>Procedimiento de práctica operacional:</strong></p>
 <ol>
 <li><strong>Identificar procesos clave:</strong> Ubica áreas de embarque, flujo de pasajeros, coordinación en plataforma y puntos de control operativo.</li>
@@ -75,7 +75,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>La exposición directa a la operación aeroportuaria elimina la ambigüedad de los diagramas técnicos estudiados en aula. Este enfoque orientado a la resolución de problemas asegura que el egresado posea un criterio operativo alineado con las necesidades de las aerolíneas actuales.</p>
 <h2>Simulación de cabina y servicio a bordo</h2>
 <p>A diferencia de las escuelas tradicionales, el entrenamiento en <a href="https://vuela-icaas.com/sobrecargo">Carrera de Sobrecargo de Aviación</a> incluye sesiones intensivas en simuladores de <strong>cabina de pasajeros</strong>. De forma complementaria, la formación de <strong>Oficial de Operaciones</strong> se apoya en entornos de simulación y práctica de <strong>despacho operacional</strong>. El propósito es entrenar funciones específicas de ambas carreras.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/RSyOwdUEzHx.webp" alt="Sobrecargos en cabina de pasajeros con uniforme institucional y sin marcas de aerolíneas visibles"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/RSyOwdUEzHx.webp" alt="Sobrecargos en cabina de pasajeros con uniforme institucional"></p>
 <p><strong>Variables entrenadas en simulación de cabina y despacho:</strong></p>
 <ul>
 <li><strong>Configuración de emergencia en cabina de pasajeros:</strong> Preparación de la cabina para aterrizajes forzosos o amarizajes.</li>
@@ -92,7 +92,7 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Convenios de formación:</strong> Alianzas con SkyMedik e Inglés Individual para una formación integral.</li>
 <li><strong>Familiarización con operación comercial:</strong> Conocimiento aplicado de procedimientos de cabina, seguridad operacional y despacho.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/0V9V1_wofsA.webp" alt="Instructor supervisando a oficial de operaciones con polo gris en simulador sin logos ni marcas de aerolíneas"></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/0V9V1_wofsA.webp" alt="Instructor supervisando a oficial de operaciones con polo gris en simulador"></p>
 <h2>Instrucciones para aspirantes</h2>
 <p>Para jóvenes interesados en iniciar su carrera profesional como <strong>Sobrecargo de Aviación</strong> u <strong>Oficial de Operaciones</strong>, se recomienda seguir los siguientes pasos técnicos:</p>
 <ol>
