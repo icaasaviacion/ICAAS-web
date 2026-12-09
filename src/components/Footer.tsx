@@ -67,7 +67,7 @@ export default function Footer({ id }: { id: string }) {
           <ul className="flex flex-col gap-4 text-gray-400 text-sm items-start text-left">
             <li className="flex items-start gap-3">
               <MapPin size={20} className="text-primary shrink-0" />
-              <span>Av. Bonampak, Cancun, QR 77500, México</span>
+              <span>Av. Sayil SM 6, Mz 5, Lt 2, Locales 205 y 206, Pabellón Bonampak, Cancún, Q. Roo 77503</span>
             </li>
             <li className="flex items-center gap-3">
               <Phone size={20} className="text-primary shrink-0" />

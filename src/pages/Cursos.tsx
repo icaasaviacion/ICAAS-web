@@ -117,7 +117,7 @@ export default function Cursos({ id }: { id: string }) {
       duracion: "24 h Teoría / 20 h Simulador de Vuelo",
       paquetes: [],
       image: a320Img,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20Introducci%C3%B3n%20al%20A320.",
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20Introducci%C3%B3n%20al%20A320.",
       proximamente: true
     },
     {
@@ -157,7 +157,7 @@ export default function Cursos({ id }: { id: string }) {
       duracion: "8 horas presenciales intensivas",
       paquetes: [],
       image: ejecutivoImg,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Sobrecargo%20Ejecutivo."
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20curso%20de%20Sobrecargo%20Ejecutivo."
     },
 
     // --- CURSES PERIODICOS PARA PERSONAL DE VUELO ---
@@ -195,7 +195,7 @@ export default function Cursos({ id }: { id: string }) {
       duracion: "8 horas teórico-prácticas",
       paquetes: [],
       image: genericImg,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20CRM.",
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20CRM.",
       proximamente: true
     },
     {
@@ -230,7 +230,7 @@ export default function Cursos({ id }: { id: string }) {
       duracion: "8 horas teórico-prácticas",
       paquetes: [],
       image: genericImg,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20CFIT.",
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20CFIT.",
       proximamente: true
     },
     {
@@ -264,7 +264,7 @@ export default function Cursos({ id }: { id: string }) {
       duracion: "8 horas",
       paquetes: [],
       image: genericImg,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20ALAR.",
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20pr%C3%B3ximo%20curso%20de%20ALAR.",
       proximamente: true
     },
     {
@@ -300,7 +300,7 @@ export default function Cursos({ id }: { id: string }) {
         { label: "Paquete a partir de la 6ta hora", price: "$900 MXN / hr" }
       ],
       image: horaSimuladorImg,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20horas%20de%20simulador."
     },
     {
       id: "simulador-vr",
@@ -335,7 +335,7 @@ export default function Cursos({ id }: { id: string }) {
         { label: "A partir de la 6ta hora de vuelo VR", price: "$1,000 MXN / hr" }
       ],
       image: simuladorVRImg,
-      whatsapp: "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20Simulador%20VR."
+      whatsapp: "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20el%20Simulador%20VR."
     }
   ];
 
@@ -716,9 +716,9 @@ export default function Cursos({ id }: { id: string }) {
                 <h3 className="text-2xl font-black text-white mb-4 italic">ICAAS</h3>
                 <p className="text-[10px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
                 <div className="flex flex-col gap-3">
-                  <a href="https://wa.me/529988745882" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
+                  <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                     <Phone size={16} className="text-primary" />
-                    998 874 5882
+                    998 751 0172
                   </a>
                   <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
                     <MapPin size={16} className="text-primary" />

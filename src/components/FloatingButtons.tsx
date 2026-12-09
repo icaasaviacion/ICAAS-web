@@ -51,13 +51,13 @@ export default function FloatingButtons() {
     return null;
   }
 
-  let whatsappUrl = "https://wa.me/529988745882?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n.";
+  let whatsappUrl = "https://wa.me/529987510172?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n.";
   let careerLabel = "general";
   if (pathname === '/sobrecargo') {
-    whatsappUrl = "https://wa.me/529988745882?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Sobrecargo%20de%20Aviaci%C3%B3n.";
+    whatsappUrl = "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Sobrecargo%20de%20Aviaci%C3%B3n.";
     careerLabel = "sobrecargo";
   } else if (pathname === '/oficial') {
-    whatsappUrl = "https://wa.me/529988745882?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Oficial%20de%20Operaciones.";
+    whatsappUrl = "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Oficial%20de%20Operaciones.";
     careerLabel = "oficial";
   }
 
