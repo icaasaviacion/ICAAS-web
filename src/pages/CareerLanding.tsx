@@ -2,17 +2,14 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useSEO } from '../hooks/useSEO';
-import { 
-  Plane, Award, CheckCircle2, Clock, ShieldCheck, 
-  Layers, Globe, Users, Check, Plus, ArrowRight, 
-  GraduationCap, BookOpen, AlertTriangle, MessageSquare, ChevronDown, ChevronRight,
-  Facebook, Instagram, MessageCircle, Phone, MapPin
+import {
+  Plane, CheckCircle2, Clock, ShieldCheck, Users, Check,
+  GraduationCap, AlertTriangle, MessageSquare, ChevronDown, ChevronRight,
+  Phone, MapPin
 } from 'lucide-react';
 import { LazyMap } from '../components/LazyMap';
 
 // Import images
-import sobrecargoImg from '../assets/images/sobrecargos-de-aviacion-en-plataforma.webp';
-import oficialImg from '../assets/images/oficial-de-operaciones-plataforma-aeropuerto.webp';
 import sobrecargoQueEsImg from '../assets/images/que-es-un-sobrecargo-de-aviacion.webp';
 import oficialQueEsImg from '../assets/images/que-es-un-oficial-de-operaciones.webp';
 
@@ -27,19 +24,21 @@ import trainer2 from '../assets/images/entrenador-sintetico-de-vuelo-2.webp';
 import trainer3 from '../assets/images/entrenador-sintetico-de-vuelo-3.webp';
 import trainer4 from '../assets/images/entrenador-sintetico-de-vuelo-4.webp';
 
+// Versiones reducidas: miniaturas de la galería (640 px) y foto «¿Qué es?» (960 px)
+import sobrecargoQueEsSmall from '../assets/images/small/que-es-un-sobrecargo-de-aviacion-960.webp';
+import oficialQueEsSmall from '../assets/images/small/que-es-un-oficial-de-operaciones-960.webp';
+import cabin1Thumb from '../assets/images/small/mockup-cabina-de-pasajeros-1-640.webp';
+import cabin2Thumb from '../assets/images/small/mockup-cabina-de-pasajeros-2-640.webp';
+import cabin3Thumb from '../assets/images/small/mockup-cabina-de-pasajeros-3-640.webp';
+import cabin4Thumb from '../assets/images/small/mockup-cabina-de-pasajeros-4-640.webp';
+import trainer1Thumb from '../assets/images/small/entrenador-sintetico-de-vuelo-1-640.webp';
+import trainer2Thumb from '../assets/images/small/entrenador-sintetico-de-vuelo-2-640.webp';
+import trainer3Thumb from '../assets/images/small/entrenador-sintetico-de-vuelo-3-640.webp';
+import trainer4Thumb from '../assets/images/small/entrenador-sintetico-de-vuelo-4-640.webp';
+
 interface CareerLandingProps {
   careerKey: 'sobrecargo' | 'oficial';
 }
-
-const SECTIONS = [
-  { id: 'hero', label: 'Inicio', icon: Plane },
-  { id: 'que-es', label: '¿Qué es?', icon: CheckCircle2 },
-  { id: 'funciones-y-plan', label: 'Malla & Funciones', icon: Layers },
-  { id: 'duracion-y-modalidades', label: 'Duración & Modalidades', icon: Clock },
-  { id: 'perfil-y-requisitos', label: 'Perfil & Requisitos', icon: GraduationCap },
-  { id: 'cta-whatsapp', label: 'Inscripción', icon: MessageSquare },
-  { id: 'faq', label: 'Preguntas', icon: Globe }
-];
 
 const cinematicFadeIn = {
   initial: { opacity: 0.35, y: 15 },
@@ -50,8 +49,9 @@ const cinematicFadeIn = {
 
 export default function CareerLanding({ careerKey }: CareerLandingProps) {
   const [openFAQIndex, setOpenFAQIndex] = useState<number | null>(null);
-  const [activeSection, setActiveSection] = useState('hero');
-  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);  useEffect(() => {
+  const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+
+  useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' as any });
   }, [careerKey]);
 
@@ -99,59 +99,34 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
 
   useSEO(seoConfig);
 
-  // Track scroll position to update active section in sidebar
-  useEffect(() => {
-    const handleScroll = () => {
-      let currentSection = 'hero';
-      let minDistance = Infinity;
-
-      SECTIONS.forEach((sec) => {
-        const el = document.getElementById(sec.id);
-        if (el) {
-          const rect = el.getBoundingClientRect();
-          const dist = Math.abs(rect.top);
-          if (dist < minDistance && rect.top <= window.innerHeight / 2) {
-            minDistance = dist;
-            currentSection = sec.id;
-          }
-        }
-      });
-      setActiveSection(currentSection);
-    };
-
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    handleScroll();
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
-
   const careersData = {
     sobrecargo: {
       id: "sobrecargo",
       title: "Sobrecargo de Aviación",
       tagline: "El corazón de la seguridad y el servicio en el cielo",
-      image: sobrecargoImg,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Sobrecargo%20de%20Aviaci%C3%B3n.",
       queEs: {
         heading: "¿Qué es un Sobrecargo de Aviación?",
         text1: "El Sobrecargo de Aviación (oficialmente Tripulante de Cabina de Pasajeros o TCP) es el profesional aeronáutico encargado primordialmente de salvaguardar la seguridad de los pasajeros a bordo de una aeronave y, de manera complementaria, de asegurar su máximo confort y servicio a bordo.",
         text2: "Lejos de limitarse a la hospitalidad, el sobrecargo es un elemento técnico clave capacitado minuciosamente bajo regulaciones internacionales para gestionar la seguridad de los pasajeros a bordo de la aeronave.",
-        image: sobrecargoQueEsImg
+        image: sobrecargoQueEsImg,
+        imageSmall: sobrecargoQueEsSmall
       },
       imagesGrid: {
         title: "Mockup de Cabina de Pasajeros",
         subtitle: "Entrenamiento inmersivo en cabina real",
         description: "En ICAAS contamos con un mockup de cabina de pasajeros que cuenta con 12 asientos, half galley y cumple rigurosamente con todo lo necesario para las prácticas operacionales y de seguridad que deben realizar los sobrecargos.",
         images: [
-          { src: cabin1, alt: "Mockup de cabina de pasajeros de 12 asientos en ICAAS" },
-          { src: cabin2, alt: "Puerta de evacuación y galley de entrenamiento" },
-          { src: cabin3, alt: "Filas de asientos y compartimentos superiores de cabina" },
-          { src: cabin4, alt: "Práctica de seguridad y servicio a bordo" }
+          { src: cabin1, thumb: cabin1Thumb, alt: "Compartimentos superiores y fila de asientos del mockup de cabina de 12 asientos de ICAAS" },
+          { src: cabin2, thumb: cabin2Thumb, alt: "Asientos de pasajeros con cinturón de seguridad en el mockup de cabina" },
+          { src: cabin3, thumb: cabin3Thumb, alt: "Panel de servicio a pasajeros con luces de lectura y ventilación" },
+          { src: cabin4, thumb: cabin4Thumb, alt: "Chaleco salvavidas bajo el asiento para prácticas de emergencia" }
         ]
       },
       funciones: [
         {
           title: "Vigilancia de Seguridad a Bordo",
-          desc: "Inspección pre-vuelo de todo el equipo de emergencia en cabina (balsas, chalecos, oxígeno, extintores) and monitoreo de puertas y salidas."
+          desc: "Inspección pre-vuelo de todo el equipo de emergencia en cabina (balsas, chalecos, oxígeno, extintores) y monitoreo de puertas y salidas."
         },
         {
           title: "Evacuación y Manejo de crisis",
@@ -190,7 +165,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         {
           tipo: "Modalidad Sabatina",
           duracion: "10 Meses de adiestramiento",
-          horario: "Sábados de Inscripción: 8:00 AM a 4:30 PM",
+          horario: "Sábados: 8:00 AM a 4:30 PM",
           desc: "Flexible, adaptado para quienes trabajan o cursan otros estudios en Cancún de manera paralela."
         }
       ],
@@ -203,7 +178,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       ],
       perfil: {
         ingreso: "Jóvenes con profunda vocación de servicio, empatía innata, excelentes habilidades de comunicación oral, responsabilidad ética, facilidad para el trabajo en equipos asertivos y resiliencia ante entornos con horarios flexibles y dinámicos.",
-        egreso: "Dominarás las técnicas avanzadas de servicio vip y cabina clásica, sabrás resolver situaciones críticas operacionales con asertividad total (CRM), aplicarás normas internacionales vigentes de seguridad y estarás listo para obtener tu licencia federal AFAC."
+        egreso: "Dominarás las técnicas avanzadas de servicio VIP y cabina clásica, sabrás resolver situaciones críticas operacionales con asertividad total (CRM), aplicarás normas internacionales vigentes de seguridad y estarás listo para obtener tu licencia federal AFAC."
       },
       faqs: [
         {
@@ -223,8 +198,8 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
           answer: "El Aeropuerto Internacional de Cancún es la principal ventana internacional de México y centro operativo del Sureste. Esto genera una demanda continua de tripulantes de cabina para aerolíneas comerciales regulares, líneas de chárter vacacional y transporte ejecutivo VIP."
         },
         {
-          question: "¿Los títulos y licencias de ICAAS son válidos plenamente?",
-          answer: "Por supuesto. ICAAS está autorizado legalmente como centro de formación aeronáutica por la Agencia Federal de Aviación Civil (AFAC) bajo el Permiso Oficial F-213. Al finalizar con éxito todo el programa académico, acreditarás tu constancia para obtener tu Licencia Federal de forma directa."
+          question: "¿La licencia que obtengo es oficial?",
+          answer: "Sí. ICAAS es un centro de formación aeronáutica autorizado por la Agencia Federal de Aviación Civil (AFAC) con el Permiso F-213. Al terminar con éxito el programa, ICAAS realiza por ti el trámite ante la AFAC y te entrega tu Licencia Federal de Sobrecargo de Aviación."
         }
       ]
     },
@@ -232,23 +207,23 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       id: "oficial",
       title: "Oficial de Operaciones",
       tagline: "La precisión matemática y estrategia detrás de cada vuelo",
-      image: oficialImg,
       whatsapp: "https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n%20de%20la%20carrera%20de%20Oficial%20de%20Operaciones.",
       queEs: {
         heading: "¿Qué es un Oficial de Operaciones con Capacidad RTAR?",
-        text1: "El Oficial de Operaciones con Capacidad RTAR (internacionalmente conocido como Flight Dispatcher o Despachador de Vuelo) es la máxima autoridad terrestre responsable de la planificación y seguridad de los vuelos a cargo.",
+        text1: "El Oficial de Operaciones con Capacidad RTAR (internacionalmente conocido como Flight Dispatcher o Despachador de Vuelo) es el profesional en tierra responsable de la planificación y la seguridad de los vuelos a su cargo.",
         text2: "En conjunto obligatorio y coordinado con el Capitán al mando, un Oficial analiza las condiciones meteorológicas desde el punto de partida hasta el punto de llegada, traza las rutas de navegación aérea más seguras y eficientes, calcula el peso y balance preciso de la aeronave para su vuelo, determina el remanente adecuado de combustible y elabora el plan de vuelo para autorizar y liberar de forma segura cada despegue.",
-        image: oficialQueEsImg
+        image: oficialQueEsImg,
+        imageSmall: oficialQueEsSmall
       },
       imagesGrid: {
         title: "Entrenador Sintético de Vuelo",
         subtitle: "Precisión y simulación en tierra",
-        description: "Nuestro entrenador sintético de vuelo avanzado simula con total exactitud las condiciones de vuelo, meteorología compleja y fallos de sistemas. Esto permite a los futuros Oficiales de Operaciones planificar, despachar y dar seguimiento en tiempo real a operaciones bajo reglas de vuelo por instrumentos (IFR).",
+        description: "Nuestro entrenador sintético de vuelo reproduce condiciones de vuelo, meteorología y fallas de sistemas. Esto permite a los futuros Oficiales de Operaciones planificar, despachar y dar seguimiento en tiempo real a operaciones bajo reglas de vuelo por instrumentos (IFR).",
         images: [
-          { src: trainer1, alt: "Consola del entrenador sintético de vuelo" },
-          { src: trainer2, alt: "Cabina del simulador de vuelo con instrumental digital" },
-          { src: trainer3, alt: "Instrucción práctica y monitoreo de despacho" },
-          { src: trainer4, alt: "Simulación de aproximación instrumental y despegue" }
+          { src: trainer1, thumb: trainer1Thumb, alt: "Panel de instrumentos y mandos del entrenador sintético de vuelo" },
+          { src: trainer2, thumb: trainer2Thumb, alt: "Palancas de potencia y tren de aterrizaje del entrenador sintético" },
+          { src: trainer3, thumb: trainer3Thumb, alt: "Radios de navegación y comunicación del entrenador sintético" },
+          { src: trainer4, thumb: trainer4Thumb, alt: "Pantallas Garmin G1000 del entrenador sintético de vuelo" }
         ]
       },
       funciones: [
@@ -269,7 +244,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
           desc: "Firmar junto al comandante el manifiesto de liberación de la aeronave, certificando que el avión cumple con cada norma nacional legal y de seguridad vigente."
         }
       ],
-      importancia: "El Oficial de Operaciones es la garantía de seguridad operacional en tierra de cada aerolínea. Sin su previa planificación, cálculos matemáticos y firma de despacho, ninguna aeronave comercial del mundo podría emprender el vuelo.",
+      importancia: "El Oficial de Operaciones es pieza clave de la seguridad operacional de cada aerolínea: cada vuelo comercial sale con la planeación, los cálculos y el despacho que él prepara.",
       planEstudios: [
         "Introducción al centro de capacitación",
         "Síntesis histórica de la aviación",
@@ -302,7 +277,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         {
           tipo: "Modalidad Sabatina",
           duracion: "10 Meses de adiestramiento",
-          horario: "Sábados de Inscripción: 8:00 AM a 4:30 PM",
+          horario: "Sábados: 8:00 AM a 4:30 PM",
           desc: "Diseñada para estudiantes o trabajadores en activo que buscan capacitarse profesionalmente los fines de semana."
         }
       ],
@@ -324,15 +299,15 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         },
         {
           question: "¿Hay buenas alternativas de trabajo en Cancún para despachadores?",
-          answer: "Cancún es uno de los aeropuertos con mayor interconexión internacional del hemisferio. Operadoras aéreas mundiales, líneas aéreas regulares de pasajeros, charters vacacionales y vuelos de carga operan las 24 horas y demandan un abanico continuo de despachadores calificados de rampa e instalaciones."
+          answer: "Sí. El Aeropuerto Internacional de Cancún es uno de los de mayor tráfico internacional de México. Ahí operan aerolíneas regulares, vuelos chárter y de carga que necesitan despachadores calificados."
         },
         {
           question: "¿ICAAS cuenta con prácticas reales para Oficial de Operaciones?",
-          answer: "Sí. Completas 200 horas de prácticas reales con una empresa de servicios en rampa (handler), donde obtendrás experiencia de trabajo real directamente en el entorno operacional de un Oficial de Operaciones con Capacidad RTAR."
+          answer: "Sí. Realizas 240 horas de prácticas en una oficina de despacho en el Aeropuerto Internacional de Cancún, donde trabajas en el entorno real de un Oficial de Operaciones con Capacidad RTAR."
         },
         {
           question: "¿Qué licencia oficial obtengo al concluir?",
-          answer: "Una vez completado con éxito todo tu programa teórico, laboratorios y prácticas requeridas, ICAAS emite tu constancia formal oficial para tramitar tu 'Licencia Federal de Oficial de Operaciones con Capacidad RTAR' ante la AFAC."
+          answer: "La Licencia Federal de Oficial de Operaciones con Capacidad RTAR. Al terminar con éxito tu programa teórico y tus prácticas, ICAAS realiza por ti el trámite ante la AFAC y te entrega tu licencia."
         },
         {
           question: "¿Cuáles son las ventajas de los convenios de la escuela?",
@@ -348,14 +323,14 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
     <div className="pt-28 md:pt-36 pb-24 bg-gradient-to-b from-[#0F1115] via-[#161922] to-[#0A0B0D] min-h-screen text-white relative overflow-hidden">
       
       {/* Background Ambience */}
-      <div className="absolute top-0 right-0 w-[450px] h-[450px] bg-primary/10 rounded-full blur-[140px] pointer-events-none animate-pulse" />
+      <div className="absolute top-0 right-0 w-[450px] h-[450px] bg-primary/10 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute top-1/2 left-0 w-[350px] h-[350px] bg-[#1877F2]/8 rounded-full blur-[120px] pointer-events-none" />
 
       {/* HERO SECTION: Title and tagline only (Images removed) */}
       <section id="hero" className="relative mb-16 z-10 max-w-5xl mx-auto px-6 flex flex-col items-center text-center">
         <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/20 rounded-full px-4 py-1.5 w-fit">
-          <Plane size={14} className="animate-pulse" />
-          <span className="text-[9px] font-black uppercase tracking-[0.2em]">Carrera Profesional Oficial</span>
+          <Plane size={14} />
+          <span className="text-[10px] font-black uppercase tracking-[0.2em]">Carrera Profesional Oficial</span>
         </div>
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -404,10 +379,15 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
               <div className="relative rounded-[32px] overflow-hidden border border-white/10 shadow-xl group">
                 <div className="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none" />
                 <img
-                  src={activeCareer.queEs.image}
-                  alt={activeCareer.title}
+                  src={activeCareer.queEs.imageSmall}
+                  srcSet={`${activeCareer.queEs.imageSmall} 960w, ${activeCareer.queEs.image} 1200w`}
+                  sizes="(min-width: 1024px) 420px, 100vw"
+                  width={1200}
+                  height={896}
+                  alt={activeCareer.queEs.heading.replace(/[¿?]/g, '')}
                   className="w-full h-auto object-cover rounded-[32px] aspect-4/3 group-hover:scale-105 transition-transform duration-700"
-                  referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
             </div>
@@ -448,7 +428,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                   >
                     <div>
                       <h4 className="text-sm font-black text-white mb-2 italic">{func.title}</h4>
-                      <p className="text-gray-400 font-light text-[11px] leading-relaxed">{func.desc}</p>
+                      <p className="text-gray-400 font-light text-xs leading-relaxed">{func.desc}</p>
                     </div>
                   </motion.div>
                 ))}
@@ -463,7 +443,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                   Plan de Estudios
                 </h3>
                 <p className="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">
-                  Plan homologado y avalado bajo las normativas estrictas de la <strong className="font-extrabold text-primary">AFAC</strong>, estructurado para darte habilidades precisas listas para ejercer de inmediato:
+                  Plan de estudios de ICAAS, centro de capacitación autorizado por la <strong className="font-extrabold text-primary">AFAC</strong> (Permiso F-213), estructurado para que estés listo para ejercer:
                 </p>
               </div>
 
@@ -479,7 +459,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                       className="bg-[#12151d]/60 p-2.5 rounded-xl border border-white/5 flex gap-2.5 items-center hover:shadow-sm transition-shadow"
                     >
                       <span className="text-primary italic font-black text-xs shrink-0">/ {idx + 1 < 10 ? `0${idx + 1}` : idx + 1}</span>
-                      <span className="text-[11px] font-bold text-white tracking-tight leading-tight">{materia}</span>
+                      <span className="text-xs font-bold text-white tracking-tight leading-tight">{materia}</span>
                     </motion.li>
                   ))}
                 </ul>
@@ -526,8 +506,8 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                     <p className="text-gray-400 font-light text-xs leading-relaxed mb-4">{mod.desc}</p>
                   </div>
                   <div className="pt-4 border-t border-white/5 w-full flex justify-center">
-                    <span className="text-[9px] text-gray-400 uppercase tracking-widest font-extrabold flex items-center gap-2">
-                      <CheckCircle2 size={12} className="text-primary" /> Acreditación oficial AFAC
+                    <span className="text-[10px] text-gray-400 uppercase tracking-widest font-extrabold flex items-center gap-2">
+                      <CheckCircle2 size={12} className="text-primary" /> Centro autorizado AFAC F-213
                     </span>
                   </div>
                 </motion.div>
@@ -567,7 +547,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
               >
                 <div>
                   <div className="flex justify-between items-center mb-6">
-                    <span className="bg-primary/10 text-primary text-[9px] font-black px-2.5 py-1 rounded-full uppercase tracking-widest animate-pulse">PERFIL DE INGRESO</span>
+                    <span className="bg-primary/10 text-primary text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-widest">PERFIL DE INGRESO</span>
                     <div className="text-primary w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
                       <Users size={16} />
                     </div>
@@ -576,7 +556,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                   <p className="text-gray-300 font-light text-xs sm:text-sm leading-relaxed mb-4">{activeCareer.perfil.ingreso}</p>
                 </div>
                 <div className="pt-4 border-t border-white/5 text-left">
-                  <span className="text-[9px] uppercase tracking-wider text-gray-400 font-extrabold block">Ideal para jóvenes con vocación en Cancún</span>
+                  <span className="text-[10px] uppercase tracking-wider text-gray-400 font-extrabold block">Ideal para jóvenes con vocación en Cancún</span>
                 </div>
               </motion.div>
 
@@ -591,7 +571,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
               >
                 <div>
                   <div className="flex justify-between items-center mb-6">
-                    <span className="bg-primary/10 text-primary text-[9px] font-black px-2.5 py-1 rounded-full uppercase tracking-widest">PERFIL DE EGRESO</span>
+                    <span className="bg-primary/10 text-primary text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-widest">PERFIL DE EGRESO</span>
                     <div className="text-primary w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
                       <GraduationCap size={16} />
                     </div>
@@ -600,7 +580,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                   <p className="text-gray-300 font-light text-xs sm:text-sm leading-relaxed mb-4">{activeCareer.perfil.egreso}</p>
                 </div>
                 <div className="pt-4 border-t border-white/5 text-left">
-                  <span className="text-[9px] uppercase tracking-wider text-primary font-extrabold block">Listo para comenzar a ejercer con éxito en el ámbito laboral</span>
+                  <span className="text-[10px] uppercase tracking-wider text-primary font-extrabold block">Listo para comenzar a ejercer con éxito en el ámbito laboral</span>
                 </div>
               </motion.div>
 
@@ -618,7 +598,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
             >
               <div className="space-y-6">
                 <div className="flex justify-between items-center">
-                  <span className="bg-primary/20 text-primary text-[9px] font-black px-3.5 py-1.5 rounded-full uppercase tracking-widest border border-primary/25">REQUISITOS ADMISIÓN</span>
+                  <span className="bg-primary/20 text-primary text-[10px] font-black px-3.5 py-1.5 rounded-full uppercase tracking-widest border border-primary/25">REQUISITOS ADMISIÓN</span>
                   <div className="text-primary w-8 h-8 rounded-lg bg-primary/25 flex items-center justify-center">
                     <ShieldCheck size={18} />
                   </div>
@@ -637,15 +617,15 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                       <div className="w-5 h-5 bg-primary rounded-full flex items-center justify-center text-white shrink-0 mt-0.5">
                         <Check size={10} className="stroke-[3]" />
                       </div>
-                      <span className="text-[11px] font-bold text-gray-100 leading-snug">{req}</span>
+                      <span className="text-xs font-bold text-gray-100 leading-snug">{req}</span>
                     </div>
                   ))}
                 </div>
               </div>
 
               <div className="mt-6 pt-5 border-t border-white/10 bg-white/5 -mx-8 -mb-8 p-6 rounded-b-[32px] flex gap-3 text-gray-200 text-left">
-                <AlertTriangle className="size-5 shrink-0 text-primary animate-pulse" />
-                <p className="text-[10px] leading-relaxed font-semibold">
+                <AlertTriangle className="size-5 shrink-0 text-primary" />
+                <p className="text-xs leading-relaxed font-semibold">
                   <span className="text-primary font-black uppercase tracking-wider block mb-0.5">Beneficio ICAAS</span>
                   Recuerda tramitar tu Constancia Psicofísica clase 3. Obtén hasta un 15% de descuento directo en SkyMedik.
                 </p>
@@ -675,8 +655,9 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-            {activeCareer.imagesGrid.images.map((img: any, idx: number) => (
-              <motion.div
+            {activeCareer.imagesGrid.images.map((img, idx) => (
+              <motion.button
+                type="button"
                 key={idx}
                 initial={{ opacity: 0.35, y: 15 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -684,17 +665,20 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
                 transition={{ duration: 0.6, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
                 whileHover={{ y: -4 }}
                 onClick={() => setLightboxIndex(idx)}
-                className="aspect-square sm:aspect-4/3 rounded-2xl sm:rounded-3xl overflow-hidden relative group cursor-pointer border border-white/10 shadow-lg bg-[#12151d]/40 hover:border-white/25 transition-all duration-350"
+                aria-label={`Ampliar foto: ${img.alt}`}
+                className="aspect-square sm:aspect-4/3 rounded-2xl sm:rounded-3xl overflow-hidden relative group cursor-pointer border border-white/10 shadow-lg bg-[#12151d]/40 hover:border-white/25 transition-all duration-350 p-0"
               >
                 <img
-                  src={img.src}
+                  src={img.thumb}
                   alt={img.alt}
+                  width={640}
+                  height={640}
                   className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-                  referrerPolicy="no-referrer"
                   loading="lazy"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              </motion.div>
+              </motion.button>
             ))}
           </div>
         </motion.div>
@@ -805,11 +789,13 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
             <button
               className="absolute top-6 right-6 p-4 text-white hover:text-primary z-50"
               onClick={() => setLightboxIndex(null)}
+              aria-label="Cerrar foto"
             >
               <span className="text-2xl font-black">✕</span>
             </button>
             <button
               className="absolute left-6 p-4 text-white hover:text-primary z-50"
+              aria-label="Foto anterior"
               onClick={(e) => { 
                 e.stopPropagation(); 
                 setLightboxIndex((lightboxIndex - 1 + activeCareer.imagesGrid.images.length) % activeCareer.imagesGrid.images.length); 
@@ -819,6 +805,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
             </button>
             <button
               className="absolute right-6 p-4 text-white hover:text-primary z-50"
+              aria-label="Foto siguiente"
               onClick={(e) => { 
                 e.stopPropagation(); 
                 setLightboxIndex((lightboxIndex + 1) % activeCareer.imagesGrid.images.length); 
@@ -836,7 +823,6 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
               className="max-w-full max-h-[80vh] object-contain rounded-2xl"
               onClick={(e) => e.stopPropagation()}
               decoding="async"
-              referrerPolicy="no-referrer"
             />
           </motion.div>
         )}
@@ -859,7 +845,8 @@ const CareerFAQItem: React.FC<CareerFAQItemProps> = ({ question, answer, isOpen,
     <div className={`transition-all duration-300 rounded-2xl p-5 ${isOpen ? 'bg-[#161a25] text-white shadow-lg border border-white/10' : 'bg-[#12151d]/40 border border-white/5 hover:border-primary/20 hover:shadow-md'}`}>
       <button
         onClick={onToggle}
-        className="w-full flex justify-between items-start text-center gap-3 group"
+        aria-expanded={isOpen}
+        className="w-full flex justify-between items-start text-left gap-3 group"
       >
         <span className={`text-sm sm:text-base font-black leading-snug transition-colors ${isOpen ? 'text-white' : 'text-white/90 group-hover:text-primary'}`}>
           {question}
@@ -882,7 +869,7 @@ const CareerFAQItem: React.FC<CareerFAQItemProps> = ({ question, answer, isOpen,
             transition={{ duration: 0.25, ease: "easeInOut" }}
             className="overflow-hidden"
           >
-            <div className={`pt-4 text-xs sm:text-sm font-light leading-relaxed whitespace-pre-line ${isOpen ? 'text-gray-300' : 'text-gray-450'}`}>
+            <div className={`pt-4 text-sm font-light leading-relaxed whitespace-pre-line ${isOpen ? 'text-gray-300' : 'text-gray-450'}`}>
               {answer}
             </div>
           </motion.div>

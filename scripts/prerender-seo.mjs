@@ -183,7 +183,7 @@ const PAGES = [
     body: `<h1>Oficial de Operaciones</h1>
 <p>La precisión matemática y estrategia detrás de cada vuelo.</p>
 <h2>¿Qué es un Oficial de Operaciones con Capacidad RTAR?</h2>
-<p>El Oficial de Operaciones con Capacidad RTAR (internacionalmente conocido como Flight Dispatcher o Despachador de Vuelo) es la máxima autoridad terrestre responsable de la planificación y seguridad de los vuelos a cargo.</p>
+<p>El Oficial de Operaciones con Capacidad RTAR (internacionalmente conocido como Flight Dispatcher o Despachador de Vuelo) es el profesional en tierra responsable de la planificación y la seguridad de los vuelos a su cargo.</p>
 <h2>Entrenador sintético de vuelo</h2>
 <p>Planificación y rutas de navegación, cálculos de peso y balance, monitoreo del clima y meteorología, autorización y despacho operativo, practicados en nuestro entrenador sintético de vuelo en Cancún.</p>`,
   },

@@ -25,6 +25,7 @@ with sync_playwright() as p:
         print(f'--- {nombre}')
         revisar(page, '/', ['Cancún'], errores)
         revisar(page, '/sobrecargo', ['Sobrecargo'], errores)
+        revisar(page, '/oficial', ['Oficial de Operaciones', 'Centro autorizado AFAC F-213'], errores)
         revisar(page, '/cursos', ['Entrenador sintético de vuelo'], errores)
         revisar(page, '/cursos/simulador-de-vuelo-cancun', ['$1,200 MXN'], errores)
         revisar(page, '/cursos/simulador-realidad-virtual-cancun', ['$1,400 MXN'], errores)
