@@ -10,6 +10,10 @@ export default defineConfig(() => {
       react(), 
       tailwindcss()
     ],
+    build: {
+      // Lo usa scripts/prerender-seo.mjs para precargar el código de cada página
+      manifest: true,
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),

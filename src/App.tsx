@@ -5,6 +5,7 @@
 
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { useEffect, lazy, Suspense } from 'react';
+import { MotionConfig } from 'motion/react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import FloatingButtons from './components/FloatingButtons';
@@ -69,6 +70,8 @@ function LoadingFallback() {
 
 export default function App() {
   return (
+    // Si el celular tiene activado «reducir movimiento», las animaciones se omiten
+    <MotionConfig reducedMotion="user">
     <Router>
       <AnalyticsTracker />
       <div className="flex flex-col min-h-screen">
@@ -94,5 +97,6 @@ export default function App() {
         <Footer id="footer-main" />
       </div>
     </Router>
+    </MotionConfig>
   );
 }

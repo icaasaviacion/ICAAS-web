@@ -26,7 +26,7 @@ export default function Footer({ id }: { id: string }) {
             </div>
           </a>
           <p className="text-gray-400 text-sm leading-relaxed mb-6">
-            Forjando profesionales con estándares internacionales en México. Despega tu carrera hoy en la mejor escuela de aviación en Cancún.
+            Formamos sobrecargos y oficiales de operaciones en Cancún. Centro de capacitación aeronáutica con Permiso AFAC F-213.
           </p>
           <div className="flex gap-4 justify-start">
             <a href="https://www.facebook.com/share/1GbFY4fk4J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Facebook"><Facebook size={20} /></a>

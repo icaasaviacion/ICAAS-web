@@ -8,13 +8,13 @@ import { LazyMap } from '../components/LazyMap';
 
 // Import local assets for building layout correctly
 import fac1Img from '../assets/images/aula-escuela-de-aviacion-cancun.webp'; 
-import fac2Img from '../assets/images/entrenador-sintetico-panel-de-instrumentos-2.webp';
+import fac2Img from '../assets/images/entrenador-sintetico-de-vuelo-1.webp';
 import fac3Img from '../assets/images/recepcion-icaas-escuela-de-aviacion.webp';
 import fac4Img from '../assets/images/laboratorio-de-computo-icaas-cancun.webp';
 import fac5Img from '../assets/images/fachada-escuela-de-aviacion-icaas-cancun.webp';
 import fac6Img from '../assets/images/mockup-cabina-chaleco-salvavidas.webp';
 import fac1Thumb from '../assets/images/small/aula-escuela-de-aviacion-cancun-640.webp';
-import fac2Thumb from '../assets/images/small/entrenador-sintetico-panel-de-instrumentos-2-640.webp';
+import fac2Thumb from '../assets/images/small/entrenador-sintetico-de-vuelo-1-640.webp';
 import fac3Thumb from '../assets/images/small/recepcion-icaas-escuela-de-aviacion-640.webp';
 import fac4Thumb from '../assets/images/small/laboratorio-de-computo-icaas-cancun-640.webp';
 import fac5Thumb from '../assets/images/small/fachada-escuela-de-aviacion-icaas-cancun-640.webp';

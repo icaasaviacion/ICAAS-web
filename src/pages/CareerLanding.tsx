@@ -15,9 +15,9 @@ import oficialQueEsImg from '../assets/images/que-es-un-oficial-de-operaciones.w
 
 // Import newly generated images for the grids
 import cabin1 from '../assets/images/mockup-cabina-de-pasajeros-1.webp';
-import cabin2 from '../assets/images/mockup-cabina-de-pasajeros-2.webp';
-import cabin3 from '../assets/images/mockup-cabina-de-pasajeros-3.webp';
-import cabin4 from '../assets/images/mockup-cabina-de-pasajeros-4.webp';
+import cabin2 from '../assets/images/mockup-cabina-asientos-de-pasajeros.webp';
+import cabin3 from '../assets/images/mockup-cabina-panel-de-servicio-pasajeros.webp';
+import cabin4 from '../assets/images/mockup-cabina-chaleco-salvavidas.webp';
 
 import trainer1 from '../assets/images/entrenador-sintetico-de-vuelo-1.webp';
 import trainer2 from '../assets/images/entrenador-sintetico-de-vuelo-2.webp';
@@ -28,9 +28,9 @@ import trainer4 from '../assets/images/entrenador-sintetico-de-vuelo-4.webp';
 import sobrecargoQueEsSmall from '../assets/images/small/que-es-un-sobrecargo-de-aviacion-960.webp';
 import oficialQueEsSmall from '../assets/images/small/que-es-un-oficial-de-operaciones-960.webp';
 import cabin1Thumb from '../assets/images/small/mockup-cabina-de-pasajeros-1-640.webp';
-import cabin2Thumb from '../assets/images/small/mockup-cabina-de-pasajeros-2-640.webp';
-import cabin3Thumb from '../assets/images/small/mockup-cabina-de-pasajeros-3-640.webp';
-import cabin4Thumb from '../assets/images/small/mockup-cabina-de-pasajeros-4-640.webp';
+import cabin2Thumb from '../assets/images/small/mockup-cabina-asientos-de-pasajeros-640.webp';
+import cabin3Thumb from '../assets/images/small/mockup-cabina-panel-de-servicio-pasajeros-640.webp';
+import cabin4Thumb from '../assets/images/small/mockup-cabina-chaleco-salvavidas-640.webp';
 import trainer1Thumb from '../assets/images/small/entrenador-sintetico-de-vuelo-1-640.webp';
 import trainer2Thumb from '../assets/images/small/entrenador-sintetico-de-vuelo-2-640.webp';
 import trainer3Thumb from '../assets/images/small/entrenador-sintetico-de-vuelo-3-640.webp';

@@ -91,7 +91,67 @@ function setBody(html, inner) {
   return html.replace(/<div id="root">[\s\S]*?<\/div>\s*(?=<script|<\/body>)/, `<div id="root">${block}</div>\n    `);
 }
 
-function writeRoute(route, html) {
+// ---------------------------------------------------------------------------
+// Precarga: cada HTML pide desde el inicio el código de su página (y en Inicio,
+// la foto de portada) para no esperar a que el JS principal lo descubra.
+// ---------------------------------------------------------------------------
+const MANIFEST_PATH = path.join(DIST, '.vite', 'manifest.json');
+const manifest = fs.existsSync(MANIFEST_PATH) ? JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf-8')) : null;
+const entryFiles = new Set();
+if (manifest) {
+  const walk = (key, set) => {
+    const c = manifest[key];
+    if (!c || set.has(c.file)) return;
+    set.add(c.file);
+    (c.imports || []).forEach((k) => walk(k, set));
+  };
+  Object.keys(manifest).filter((k) => manifest[k].isEntry).forEach((k) => walk(k, entryFiles));
+}
+
+function chunkFilesFor(srcKey) {
+  if (!manifest || !manifest[srcKey]) return [];
+  const out = new Set();
+  const walk = (key) => {
+    const c = manifest[key];
+    if (!c || out.has(c.file) || entryFiles.has(c.file)) return;
+    out.add(c.file);
+    (c.imports || []).forEach(walk);
+  };
+  walk(srcKey);
+  return [...out].filter((f) => f.endsWith('.js'));
+}
+
+function pageSourcesFor(route) {
+  if (route === '/') return ['src/pages/Home.tsx'];
+  if (route === '/sobrecargo' || route === '/oficial') return ['src/pages/CareerLanding.tsx'];
+  if (route === '/cursos' || route.startsWith('/cursos/')) return ['src/pages/Cursos.tsx'];
+  if (route === '/nosotros') return ['src/pages/Nosotros.tsx'];
+  if (route === '/contacto') return ['src/pages/Contacto.tsx'];
+  if (route === '/blog') return ['src/pages/Blog.tsx'];
+  if (route.startsWith('/blog/')) return ['src/pages/Blog.tsx', 'src/data/blogs.ts'];
+  if (route === '/aviso-de-privacidad') return ['src/pages/AvisoPrivacidad.tsx'];
+  return [];
+}
+
+const assetFiles = fs.existsSync(path.join(DIST, 'assets')) ? fs.readdirSync(path.join(DIST, 'assets')) : [];
+const findAsset = (base) => assetFiles.find((f) => new RegExp(`^${base}-[A-Za-z0-9_-]{8}\\.webp$`).test(f));
+const heroSmall = findAsset('sobrecargos-de-aviacion-en-plataforma-960');
+const heroLarge = findAsset('sobrecargos-de-aviacion-en-plataforma');
+
+function addPreloads(route, html) {
+  const files = [...new Set(pageSourcesFor(route).flatMap(chunkFilesFor))];
+  const tags = files.map((f) => `<link rel="modulepreload" crossorigin href="/${f}" />`);
+  if (route === '/' && heroSmall && heroLarge) {
+    tags.unshift(
+      `<link rel="preload" as="image" href="/assets/${heroSmall}" imagesrcset="/assets/${heroSmall} 960w, /assets/${heroLarge} 1920w" imagesizes="100vw" fetchpriority="high" />`
+    );
+  }
+  if (!tags.length) return html;
+  return html.replace('</head>', `    ${tags.join('\n    ')}\n  </head>`);
+}
+
+function writeRoute(route, rawHtml) {
+  const html = addPreloads(route, rawHtml);
   if (route === '/') {
     fs.writeFileSync(path.join(DIST, 'index.html'), html);
     return;
@@ -510,5 +570,8 @@ ${sitemap
 </urlset>
 `;
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), xml);
+
+// El manifest solo sirve durante el build; no se publica
+fs.rmSync(path.join(DIST, '.vite'), { recursive: true, force: true });
 
 console.log(`[prerender-seo] ${PAGES.length} páginas + ${blogs.length} artículos + 404.html + sitemap.xml (${sitemap.length} URLs)`);
