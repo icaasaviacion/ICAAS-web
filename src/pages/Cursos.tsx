@@ -10,11 +10,11 @@ import {   Plane, ShieldCheck, Target, Users, Sparkles, Zap,
 import { LazyMap } from '../components/LazyMap';
 
 // Import image assets
-import a320Img from '../assets/images/regenerated_image_1777733588143_opt.jpg';
-import ejecutivoImg from '../assets/images/regenerated_image_1777628075067_opt.jpg';
-import genericImg from '../assets/images/regenerated_image_1777580804672_opt.png';
-import simuladorVRImg from '../assets/images/regenerated_image_1777904006862.jpg';
-import horaSimuladorImg from '../assets/images/regenerated_image_1777927339271.png';
+import a320Img from '../assets/images/regenerated_image_1777733588143_opt.webp';
+import ejecutivoImg from '../assets/images/regenerated_image_1777628075067_opt.webp';
+import genericImg from '../assets/images/regenerated_image_1777580804672_opt.webp';
+import simuladorVRImg from '../assets/images/regenerated_image_1777904006862.webp';
+import horaSimuladorImg from '../assets/images/regenerated_image_1777927339271.webp';
 
 interface CourseType {
   id: string;
@@ -44,8 +44,8 @@ export default function Cursos({ id }: { id: string }) {
   const [openFAQIndex, setOpenFAQIndex] = useState<number | null>(null);
 
   useSEO({
-    title: "Cursos de Adiestramiento y Especialización Aeronáutica | ICAAS Cancún",
-    description: "Explora nuestros cursos de adiestramiento y especialización en aviación en Cancún: Introducción al Airbus A320, Vuelo por Instrumentos, Inglés de Aviación ICAO, Alpa Jet y adiestramiento en simuladores de vuelo interactivos.",
+    title: "Cursos de Aviación, Entrenador Sintético y Simulador VR | ICAAS Cancún",
+    description: "Cursos de aviación en Cancún: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT, ALAR, horas de entrenador sintético de vuelo y simulador VR.",
     path: "/cursos",
     structuredData: {
       "@context": "https://schema.org",

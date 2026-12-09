@@ -15,23 +15,23 @@ import { trackEvent } from '../lib/analytics';
 import Blog from './Blog';
 
 // Import images from assets to allow Vite to bundle them correctly
-import heroImg from '../assets/images/regenerated_image_1777628071663_opt.jpg';
-import a320Img from '../assets/images/regenerated_image_1777733588143_opt.jpg';
-import ejecutivoImg from '../assets/images/regenerated_image_1777628075067_opt.jpg';
-import genericImg from '../assets/images/regenerated_image_1777580804672_opt.png';
-import sobrecargoImg from '../assets/images/regenerated_image_1777628071663_opt.jpg';
-import oficialImg from '../assets/images/regenerated_image_1777626580593_opt.jpg';
-import simuladorVRImg from '../assets/images/regenerated_image_1777904006862.jpg';
-import horaSimuladorImg from '../assets/images/regenerated_image_1777927339271.png';
-import fac1Img from '../assets/images/regenerated_image_1777904478940.jpg'; 
-import fac2Img from '../assets/images/regenerated_image_1784055045581.jpg';
-import fac3Img from '../assets/images/regenerated_image_1777925799329.jpg';
-import fac4Img from '../assets/images/regenerated_image_1777628082337_opt.jpg';
-import fac5Img from '../assets/images/regenerated_image_1777628083463_opt.jpg';
-import fac6Img from '../assets/images/regenerated_image_1777733645280_opt.jpg';
-import fac7Img from '../assets/images/regenerated_image_1784057664449.png';
-import fac8Img from '../assets/images/regenerated_image_1784057669315.png';
-import fac9Img from '../assets/images/regenerated_image_1784057672566.png';
+import heroImg from '../assets/images/regenerated_image_1777628071663_opt.webp';
+import a320Img from '../assets/images/regenerated_image_1777733588143_opt.webp';
+import ejecutivoImg from '../assets/images/regenerated_image_1777628075067_opt.webp';
+import genericImg from '../assets/images/regenerated_image_1777580804672_opt.webp';
+import sobrecargoImg from '../assets/images/regenerated_image_1777628071663_opt.webp';
+import oficialImg from '../assets/images/regenerated_image_1777626580593_opt.webp';
+import simuladorVRImg from '../assets/images/regenerated_image_1777904006862.webp';
+import horaSimuladorImg from '../assets/images/regenerated_image_1777927339271.webp';
+import fac1Img from '../assets/images/regenerated_image_1777904478940.webp'; 
+import fac2Img from '../assets/images/regenerated_image_1784055045581.webp';
+import fac3Img from '../assets/images/regenerated_image_1777925799329.webp';
+import fac4Img from '../assets/images/regenerated_image_1777628082337_opt.webp';
+import fac5Img from '../assets/images/regenerated_image_1777628083463_opt.webp';
+import fac6Img from '../assets/images/regenerated_image_1777733645280_opt.webp';
+import fac7Img from '../assets/images/regenerated_image_1784057664449.webp';
+import fac8Img from '../assets/images/regenerated_image_1784057669315.webp';
+import fac9Img from '../assets/images/regenerated_image_1784057672566.webp';
 
 export default function Home({ id }: { id: string }) {
   const navigate = useNavigate();
@@ -51,12 +51,12 @@ export default function Home({ id }: { id: string }) {
       "url": "https://vuela-icaas.com",
       "logo": "https://vuela-icaas.com/logo.png",
       "sameAs": [
-        "https://www.facebook.com/caas.cancun",
-        "https://www.instagram.com/caas.cancun"
+        "https://www.facebook.com/icaascancun",
+        "https://www.instagram.com/icaascancun"
       ],
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Av. Sayil, Smz 6, Central Sayil, Ofna 303",
+        "streetAddress": "Av. Sayil, Supermanzana 6, Manzana 5, Lote 2, Locales 205 y 206, Pabellón Bonampak",
         "addressLocality": "Cancún",
         "addressRegion": "Quintana Roo",
         "postalCode": "77503",
@@ -64,7 +64,7 @@ export default function Home({ id }: { id: string }) {
       },
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+52-998-321-4712",
+        "telephone": "+52-998-751-0172",
         "contactType": "admissions",
         "areaServed": "MX",
         "availableLanguage": "Spanish"
@@ -1032,7 +1032,7 @@ export default function Home({ id }: { id: string }) {
                   icon={<Phone className="text-primary size-5" />}
                   title="Llámanos / WhatsApp"
                   detail="998 751 0172"
-                  sub="Lun - Vie, 9am - 6pm"
+                  sub="Todos los días, 8am - 6pm"
                   href="https://wa.me/529987510172"
                 />
                 <ContactInfoCard 
