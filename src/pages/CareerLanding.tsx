@@ -11,21 +11,21 @@ import {
 import { LazyMap } from '../components/LazyMap';
 
 // Import images
-import sobrecargoImg from '../assets/images/regenerated_image_1777628071663_opt.webp';
-import oficialImg from '../assets/images/regenerated_image_1777626580593_opt.webp';
-import sobrecargoQueEsImg from '../assets/images/sobrecargo_que_es_1779821539661.webp';
-import oficialQueEsImg from '../assets/images/oficial_que_es_1779821556889.webp';
+import sobrecargoImg from '../assets/images/sobrecargos-de-aviacion-en-plataforma.webp';
+import oficialImg from '../assets/images/oficial-de-operaciones-plataforma-aeropuerto.webp';
+import sobrecargoQueEsImg from '../assets/images/que-es-un-sobrecargo-de-aviacion.webp';
+import oficialQueEsImg from '../assets/images/que-es-un-oficial-de-operaciones.webp';
 
 // Import newly generated images for the grids
-import cabin1 from '../assets/images/cabin_mockup_one_1784053169390.webp';
-import cabin2 from '../assets/images/cabin_mockup_two_1784053182602.webp';
-import cabin3 from '../assets/images/cabin_mockup_three_1784053192197.webp';
-import cabin4 from '../assets/images/cabin_mockup_four_1784053201238.webp';
+import cabin1 from '../assets/images/mockup-cabina-de-pasajeros-1.webp';
+import cabin2 from '../assets/images/mockup-cabina-de-pasajeros-2.webp';
+import cabin3 from '../assets/images/mockup-cabina-de-pasajeros-3.webp';
+import cabin4 from '../assets/images/mockup-cabina-de-pasajeros-4.webp';
 
-import trainer1 from '../assets/images/trainer_flight_one_1784053211958.webp';
-import trainer2 from '../assets/images/trainer_flight_two_1784053221393.webp';
-import trainer3 from '../assets/images/trainer_flight_three_1784053230504.webp';
-import trainer4 from '../assets/images/trainer_flight_four_1784053241013.webp';
+import trainer1 from '../assets/images/entrenador-sintetico-de-vuelo-1.webp';
+import trainer2 from '../assets/images/entrenador-sintetico-de-vuelo-2.webp';
+import trainer3 from '../assets/images/entrenador-sintetico-de-vuelo-3.webp';
+import trainer4 from '../assets/images/entrenador-sintetico-de-vuelo-4.webp';
 
 interface CareerLandingProps {
   careerKey: 'sobrecargo' | 'oficial';
@@ -56,8 +56,8 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
   }, [careerKey]);
 
   const seoConfig = careerKey === 'sobrecargo' ? {
-    title: "Sobrecargo de aviación en Cancún | ICAAS Aviación",
-    description: "Estudia para Sobrecargo en ICAAS Aviación. Aprende habilidades de seguridad y servicio a bordo para trabajar en la industria aérea.",
+    title: "Carrera de Sobrecargo de Aviación en Cancún | ICAAS",
+    description: "Estudia la carrera de Sobrecargo de Aviación en Cancún. Modalidad escolarizada o sabatina y prácticas en mockup de cabina. ¡Solicita informes!",
     path: "/sobrecargo",
     structuredData: {
       "@context": "https://schema.org",
@@ -76,8 +76,8 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       }
     }
   } : {
-    title: "Oficial de operaciones en Cancún | ICAAS Aviación",
-    description: "Fórmate como Oficial de Operaciones en ICAAS Aviación y aprende sobre seguridad operacional y coordinación en operaciones aéreas.",
+    title: "Oficial de Operaciones (Despachador) en Cancún | ICAAS",
+    description: "Estudia para Oficial de Operaciones (despachador de vuelo) con capacidad RTAR en Cancún. Práctica en entrenador sintético de vuelo. ¡Solicita informes!",
     path: "/oficial",
     structuredData: {
       "@context": "https://schema.org",
