@@ -196,7 +196,7 @@ const PAGES = [
     description:
       'Cursos de aviación en Cancún: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT, ALAR, horas de entrenador sintético de vuelo y simulador VR.',
     body: `<h1>Cursos y especialización.</h1>
-<p>Expande tus capacidades técnicas, prepárate para los exigentes filtros de reclutamiento de aerolínea comercial, o especialízate en el sector ejecutivo. Brindamos programas con entrenadores sintéticos de última generación en Cancún.</p>
+<p>Expande tus capacidades técnicas, prepárate para los exigentes filtros de reclutamiento de aerolínea comercial, o especialízate en el sector ejecutivo. En Cancún contamos con entrenador sintético de vuelo y simulador de realidad virtual.</p>
 <ul>
 <li>Introducción al Airbus A320</li>
 <li>Sobrecargo Ejecutivo VIP</li>

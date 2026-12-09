@@ -46,7 +46,7 @@ with sync_playwright() as p:
             print('OK inicio: 1 H1 y bloque del blog')
         # Abrir una ficha desde la lista cambia la URL
         page.goto(BASE + '/cursos', wait_until='networkidle')
-        page.get_by_text('Ficha Técnica').last.click()
+        page.get_by_text('Ver ficha').last.click()
         page.wait_for_timeout(1200)
         if '/cursos/' not in page.url:
             fallos.append(f'Al abrir una ficha la URL no cambió ({page.url})')
