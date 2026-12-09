@@ -1,19 +1,20 @@
-import img1 from '../assets/images/regenerated_image_1780955032601.webp';
-import imgAzafata from '../assets/images/sobrecargo_profesion_1783564307988.webp';
-import imgCopiloto from '../assets/images/primer_oficial_1783564318171.webp';
-import imgEntrenamiento from '../assets/images/sobrecargo_profesion_1783564307988.webp';
-import imgCancun from '../assets/images/cancun_city_view_1782322773336.webp';
-import imgTrainerSintetico from '../assets/images/blog_trainer_sintetico_1783713202397.webp';
-import imgSimuladorVuelo from '../assets/images/blog_simulador_vuelo_1783713214481.webp';
-import imgGarmin1000 from '../assets/images/blog_garmin_1000_1783713227314.webp';
-import imgMockupCabina from '../assets/images/blog_mockup_cabina_1783713238502.webp';
-import imgAirbusA320 from '../assets/images/blog_airbus_a320_1783713250122.webp';
+import img1 from '../assets/images/instalaciones-icaas-pabellon-bonampak.webp';
+import imgAzafata from '../assets/images/sobrecargo-profesion.webp';
+import imgCopiloto from '../assets/images/primer-oficial-cabina-de-vuelo.webp';
+import imgEntrenamiento from '../assets/images/sobrecargo-profesion.webp';
+import imgCancun from '../assets/images/vista-ciudad-de-cancun.webp';
+import imgTrainerSintetico from '../assets/images/blog-entrenador-sintetico.webp';
+import imgSimuladorVuelo from '../assets/images/blog-simulador-de-vuelo.webp';
+import imgGarmin1000 from '../assets/images/blog-garmin-g1000.webp';
+import imgMockupCabina from '../assets/images/blog-mockup-cabina.webp';
+import imgAirbusA320 from '../assets/images/blog-cabina-airbus-a320.webp';
 
 export interface BlogPost {
   id: string;
   slug: string;
   title: string;
   seoTitle?: string;
+  seoDescription?: string;
   keywords?: string;
   excerpt: string;
   content: string;
@@ -27,6 +28,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: 'blog-teoria-vs-practica',
     slug: 'teoria-vs-practica-en-aviacion',
+    seoTitle: 'Teoría vs práctica en aviación: entrena antes de volar | ICAAS',
+    seoDescription: 'Por qué la práctica en entrenador sintético y mockup de cabina es clave para sobrecargos y oficiales de operaciones antes de su primer vuelo real.',
     title: 'Teoría vs. Práctica en aviación: por qué tu primera experiencia en cabina no debería ser en un vuelo real',
     excerpt: 'La formación aeronáutica se fundamenta en un equilibrio técnico entre la adquisición de conocimientos teóricos y la ejecución de habilidades prácticas. Este artículo analiza por qué la formación práctica es un requisito indispensable para la seguridad y la empleabilidad.',
     content: `<h1>Teoría vs. Práctica en aviación: por qué tu primera experiencia en cabina no debería ser en un vuelo real</h1>
@@ -108,6 +111,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '0',
     slug: 'guia-definitiva-para-ser-sobrecargo-en-mexico',
+    seoTitle: 'Cómo ser sobrecargo en México: guía completa | ICAAS',
+    seoDescription: 'Requisitos, formación, examen médico y campo laboral para ser sobrecargo de aviación en México. Guía de ICAAS, escuela de aviación en Cancún.',
     title: 'Guía definitiva para ser sobrecargo en México: Todo lo que necesitas para tener éxito',
     excerpt: 'El sector aeronáutico en México exige perfiles técnicos altamente capacitados para garantizar la seguridad y eficiencia de las operaciones de vuelo. Conoce todo sobre la carrera de sobrecargo de aviación.',
     content: `<h1>Guía definitiva para ser sobrecargo en México: Todo lo que necesitas para tener éxito</h1>
@@ -217,6 +222,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '1',
     slug: 'oficial-de-operaciones-aeronauticas-la-mente-maestra',
+    seoTitle: 'Qué hace un oficial de operaciones (despachador) | ICAAS',
+    seoDescription: 'Qué hace un oficial de operaciones o despachador de vuelo: planeación, meteorología, peso y balance y despacho. Estudia la carrera en Cancún.',
     title: 'Oficial de Operaciones Aeronáuticas: La mente maestra detrás de cada vuelo',
     excerpt: 'La seguridad y eficiencia de un vuelo no dependen exclusivamente de la tripulación en cabina. Conoce el papel del Oficial de Operaciones Aeronáuticas (despachador de vuelo).',
     content: `<h1>Oficial de Operaciones Aeronáuticas: La mente maestra detrás de cada vuelo</h1>
@@ -291,6 +298,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '2',
     slug: 'guia-definitiva-del-examen-medico-aeronautico',
+    seoTitle: 'Examen médico aeronáutico: guía para aprobarlo | ICAAS',
+    seoDescription: 'Qué evalúa el examen médico aeronáutico (aptitud psicofísica), qué estudios incluye y cómo prepararte si quieres ser sobrecargo u oficial de operaciones.',
     title: 'Guía definitiva del examen médico aeronáutico: Todo lo que necesitas para aprobar',
     excerpt: 'El examen médico aeronáutico, oficialmente denominado Evaluación de Aptitud Psicofísica Integral, constituye el primer y más estricto filtro para cualquier aspirante que desee ingresar a la industria aérea.',
     content: `<h1>Guía definitiva del examen médico aeronáutico: Todo lo que necesitas para aprobar</h1>
@@ -366,6 +375,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '3',
     slug: 'por-que-estudiar-en-una-escuela-de-aviacion-en-cancun',
+    seoTitle: 'Por qué estudiar en una escuela de aviación en Cancún | ICAAS',
+    seoDescription: 'Cancún tiene uno de los principales aeropuertos internacionales del país. Descubre cómo estudiar aviación aquí impulsa tu carrera profesional.',
     title: 'Por qué estudiar en una escuela de aviación en Cancún cambiará tu futuro profesional',
     excerpt: 'La industria aeronáutica en México demanda perfiles técnicos con una formación alineada a los estándares internacionales de seguridad y servicio. Seleccionar una escuela de aviación en Cancún es una decisión estratégica.',
     content: `<h1>Por qué estudiar en una escuela de aviación en Cancún cambiará tu futuro profesional</h1>
@@ -421,6 +432,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '4',
     slug: 'por-que-el-ingles-es-tu-pasaporte-al-exito',
+    seoTitle: 'Inglés de aviación para sobrecargos y oficiales | ICAAS',
+    seoDescription: 'Por qué el inglés es un estándar operativo en la aviación y cómo impacta tu carrera como sobrecargo u oficial de operaciones.',
     title: 'Por qué el inglés es tu pasaporte al éxito como sobrecargo u oficial de operaciones',
     excerpt: 'En la industria aeronáutica moderna, el dominio del idioma inglés ha dejado de ser un valor agregado para convertirse en un estándar operativo obligatorio. Descubre el impacto de la competencia lingüística.',
     content: `<h1>Por qué el inglés es tu pasaporte al éxito como sobrecargo u oficial de operaciones</h1>
@@ -488,6 +501,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '5',
     slug: 'primeros-auxilios-ditching-y-servicio',
+    seoTitle: 'Prácticas de sobrecargo: primeros auxilios y ditching | ICAAS',
+    seoDescription: 'Las 3 prácticas clave en la formación de un sobrecargo de aviación: primeros auxilios, ditching (amarizaje) y servicio a bordo, explicadas por ICAAS.',
     title: 'Primeros Auxilios, Ditching y Servicio: Las 3 Prácticas de Sobrecargo que Cambiarán tu Carrera',
     excerpt: 'La formación de un Sobrecargo de Aviación se fundamenta en la adquisición de competencias técnicas diseñadas para garantizar la seguridad del vuelo y la integridad de los pasajeros. Conoce las tres prácticas clave.',
     content: `<h1>Primeros Auxilios, Ditching y Servicio: Las 3 Prácticas de Sobrecargo que Cambiarán tu Carrera</h1>
@@ -555,6 +570,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '6',
     slug: '48-nuevas-rutas-aereas-en-mexico-oportunidades-laborales',
+    seoTitle: '48 nuevas rutas aéreas en México: empleos en aviación | ICAAS',
+    seoDescription: 'La aviación en México crece con 48 nuevas rutas aéreas en 2026. Qué significa para quienes buscan trabajo como sobrecargo u oficial de operaciones.',
     title: '48 Nuevas Rutas Aéreas en México: Oportunidades Laborales para tu Carrera en Aviación',
     excerpt: 'La industria aeronáutica en México registra una expansión sin precedentes al cierre del primer semestre de 2026, abriendo oportunidades laborales.',
     content: `<h1>48 Nuevas Rutas Aéreas en México: Oportunidades Laborales para tu Carrera en Aviación</h1>
@@ -634,6 +651,8 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '7',
     slug: 'azafata-aeromoza-sobrecargo-evolucion-terminos-aviacion',
+    seoTitle: '¿Azafata, aeromoza o sobrecargo? El término correcto | ICAAS',
+    seoDescription: 'Por qué hoy se dice sobrecargo de aviación y no azafata o aeromoza: la evolución de los términos profesionales en la aviación, explicada por ICAAS.',
     title: '¿Azafata, aeromoza o sobrecargo? La evolución de los términos en la aviación',
     excerpt: 'El lenguaje de la aviación ha cambiado con los años. Conoce por qué los términos profesionales como sobrecargo de aviación y primer oficial representan mejor la realidad actual de la industria.',
     content: `<h1>¿Azafata, aeromoza o sobrecargo? La evolución de los términos en la aviación</h1>
@@ -700,8 +719,9 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '8',
     slug: 'entrenador-sintetico-aviacion-cancun',
+    seoTitle: 'Entrenador sintético de vuelo en Cancún: qué es | ICAAS',
+    seoDescription: 'Qué es un entrenador sintético de vuelo, cómo ayuda en la formación aeronáutica y qué equipos de entrenamiento ofrece ICAAS en Cancún.',
     title: 'Entrenador sintético en aviación: práctica, seguridad y preparación profesional',
-    seoTitle: 'Entrenador sintético en aviación: práctica y seguridad | ICAAS Cancún',
     keywords: 'entrenador sintético, entrenador sintético de vuelo, simulador de vuelo, escuela de aviación en Cancún, ICAAS, oficial de operaciones, sobrecargo de aviación, Garmin 1000, mockup de cabina de pasajeros, Airbus A320',
     excerpt: 'Conoce qué es un entrenador sintético en aviación, cómo ayuda en la formación aeronáutica y qué equipos de entrenamiento ofrece ICAAS Escuela de Aviación en Cancún.',
     content: `<h1>Entrenador sintético en aviación: práctica, seguridad y preparación profesional</h1>
@@ -894,8 +914,9 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '10',
     slug: 'practicas-de-oficial-de-operaciones-experiencia-real-handler',
+    seoTitle: 'Prácticas de oficial de operaciones con handlers | ICAAS',
+    seoDescription: 'Así son las prácticas de los oficiales de operaciones de ICAAS en aeropuerto con empresas handler: despacho de vuelos, peso y balance y operación real.',
     title: 'Prácticas de Oficial de Operaciones: Tu experiencia real en el Aeropuerto con una empresa Handler',
-    seoTitle: 'Prácticas de Oficial de Operaciones en Aeropuerto con Handlers | ICAAS',
     keywords: 'practicas oficial de operaciones, despacho de vuelos, empresas handler cancun, peso y balance aviacion, icaas aviacion',
     excerpt: 'El programa de formación para el Oficial de Operaciones de Aeronaves en ICAAS Aviación integra una fase crítica de instrucción en entorno real mediante convenios estratégicos con empresas Handler.',
     content: `<h1>Prácticas de Oficial de Operaciones: Tu experiencia real en el Aeropuerto con una empresa Handler</h1>
@@ -970,8 +991,9 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '11',
     slug: 'sobrecargo-vs-oficial-de-operaciones-que-carrera-es-para-ti',
+    seoTitle: 'Sobrecargo vs oficial de operaciones: ¿cuál elegir? | ICAAS',
+    seoDescription: 'Compara las carreras de sobrecargo de aviación y oficial de operaciones: funciones, entorno de trabajo y perfil ideal para decidir cuál es para ti.',
     title: 'Sobrecargo vs Oficial de Operaciones: ¿Qué carrera es para ti?',
-    seoTitle: 'Sobrecargo vs Oficial de Operaciones: ¿Qué carrera es para ti? | ICAAS',
     keywords: 'sobrecargo vs oficial de operaciones, carreras aviacion, tripulante de cabina, despachador de vuelos, estudiar aviacion cancun, icaas',
     excerpt: 'La elección entre las carreras de Sobrecargo de Aviación y Oficial de Operaciones de Aeronaves depende de tus aptitudes técnicas, entorno laboral preferido y objetivos a largo plazo.',
     content: `<h1>Sobrecargo vs Oficial de Operaciones: ¿Qué carrera es para ti?</h1>
@@ -1090,8 +1112,9 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '12',
     slug: 'que-carreras-de-aviacion-puedes-estudiar-sin-ser-piloto',
+    seoTitle: 'Carreras de aviación sin ser piloto | ICAAS Cancún',
+    seoDescription: 'Conoce las carreras de aviación que puedes estudiar sin ser piloto, como sobrecargo y oficial de operaciones, y dónde estudiarlas en Cancún.',
     title: '¿Qué carreras de aviación puedes estudiar sin ser piloto?',
-    seoTitle: '¿Qué carreras de aviación puedes estudiar sin ser piloto? | ICAAS',
     keywords: 'carreras de aviacion sin ser piloto, sobrecargo de aviacion, oficial de operaciones, estudiar aviacion cancun, cursos de aviacion',
     excerpt: 'La industria aeronáutica requiere un ecosistema de profesionales técnicos especializados. Conoce las carreras de aviación que puedes estudiar sin necesidad de contar con una licencia de piloto.',
     content: `<h1>¿Qué carreras de aviación puedes estudiar sin ser piloto?</h1>
@@ -1159,8 +1182,9 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '13',
     slug: 'aviacion-explicada-para-principiantes-preguntas-aviones',
+    seoTitle: 'Aviación para principiantes: 6 preguntas sobre aviones | ICAAS',
+    seoDescription: 'Caja negra, luces de navegación, jumpseat y más: respondemos 6 preguntas frecuentes sobre los aviones y la seguridad en la aviación civil.',
     title: 'Aviación Explicada para Principiantes: 6 preguntas que siempre te hiciste sobre los aviones',
-    seoTitle: 'Aviación Explicada para Principiantes: 6 preguntas sobre aviones | ICAAS',
     keywords: 'aviacion para principiantes, caja negra avion, luces de navegacion avion, galley sobrecargo, jumpseat avion, ventanillas avion',
     excerpt: 'El sector de la aviación civil opera bajo normativas internacionales estrictas diseñadas para maximizar la seguridad operacional. Respondemos a seis preguntas críticas sobre los aviones.',
     content: `<h1>Aviación Explicada para Principiantes: 6 preguntas que siempre te hiciste sobre los aviones</h1>
@@ -1224,10 +1248,11 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '15',
     slug: 'diversidad-de-genero-en-la-aviacion-carreras-sin-etiquetas-icaas',
+    seoTitle: 'Diversidad de género en la aviación: carreras unisex | ICAAS',
+    seoDescription: 'En la aviación cuentan la competencia técnica y el mérito. Las carreras de sobrecargo y oficial de operaciones en ICAAS son para todas las personas.',
     title: 'Diversidad de género en la aviación: carreras sin etiquetas en ICAAS',
-    seoTitle: 'Diversidad de género en la aviación: carreras sin etiquetas en ICAAS | ICAAS',
     keywords: 'diversidad de genero aviacion, carreras unisex aviacion, sobrecargo unisex, oficial de operaciones equidad, icaas aviacion',
-    excerpt: 'La industria aeronáutica contemporánea opera bajo normativas strictly de competencia técnica y meritocracia. Las carreras en ICAAS Aviación son unisex y libres de sesgos.',
+    excerpt: 'La industria aeronáutica contemporánea opera bajo normativas estrictas de competencia técnica y meritocracia. Las carreras en ICAAS Aviación son unisex y libres de sesgos.',
     content: `<h1>Diversidad de género en la aviación: carreras sin etiquetas en ICAAS</h1>
 <p><img class="w-full h-auto rounded-xl shadow-md my-8" src="https://cdn.marblism.com/b86j3DAPhll.webp" alt="Estudiantes de aviación mixtos en clase moderna" referrerpolicy="no-referrer"></p>
 <p>La industria aeronáutica contemporánea opera bajo normativas estrictas de competencia técnica y meritocracia. En este contexto, los programas de formación en <a href="https://vuela-icaas.com">ICAAS Aviación</a> están diseñados bajo un esquema estricto de <strong>igualdad de acceso</strong>, eliminando cualquier sesgo histórico o distinción basada en género. Tanto la <strong>Carrera de Sobrecargo de Aviación</strong> como la <strong>Carrera de Oficial de Operaciones</strong> son disciplinas <strong>unisex</strong>, estructuradas exclusivamente sobre competencias operativas, normativas internacionales y protocolos de seguridad aérea.</p>
@@ -1288,8 +1313,9 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '16',
     slug: 'detras-del-carrito-de-servicio-como-se-entrena-a-un-sobrecargo-en-cabina',
+    seoTitle: 'Cómo se entrena un sobrecargo en cabina | ICAAS Cancún',
+    seoDescription: 'Detrás del carrito de servicio: así entrena un sobrecargo de aviación en mockup de cabina, con protocolos de seguridad, galley, trolley y CRM.',
     title: 'Detrás del carrito de servicio: cómo se entrena a un sobrecargo en cabina',
-    seoTitle: 'Detrás del carrito de servicio: entrenamiento de sobrecargo en cabina | ICAAS',
     keywords: 'entrenamiento sobrecargo cabina, trolley servicio avion, galley sobrecargo, crm tripulacion, seguridad a bordo sobrecargo, icaas aviacion',
     excerpt: 'El entrenamiento de un Sobrecargo de Aviación trasciende la cortesía básica; se fundamenta en la ejecución precisa de protocolos técnicos y operativos.',
     content: `<h1>Detrás del carrito de servicio: cómo se entrena a un sobrecargo en cabina</h1>

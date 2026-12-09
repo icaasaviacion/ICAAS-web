@@ -135,7 +135,7 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
       ? (selectedBlog.seoTitle ? selectedBlog.seoTitle : `${selectedBlog.title} | Blog ICAAS Aviación`) 
       : "Blog de Aviación y Consejos del Sector Aéreo | ICAAS",
     description: selectedBlog 
-      ? selectedBlog.excerpt 
+      ? (selectedBlog.seoDescription || selectedBlog.excerpt) 
       : "Lee artículos, noticias y guías de aviación con temática para Sobrecargos (Asistentes de Vuelo), Oficiales de Operación de Aeronaves y aspirantes de aviación en Cancún.",
     keywords: selectedBlog?.keywords,
     ogImage: selectedBlog?.imageUrl,
@@ -147,7 +147,7 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
           "@context": "https://schema.org",
           "@type": "BlogPosting",
           "headline": selectedBlog.title,
-          "description": selectedBlog.excerpt,
+          "description": selectedBlog.seoDescription || selectedBlog.excerpt,
           "image": selectedBlog.imageUrl,
           "datePublished": toIsoDate(selectedBlog.date),
           "author": {
