@@ -9,14 +9,14 @@ function toIsoDate(d: string): string {
   const t = Date.parse(d);
   return isNaN(t) ? d : new Date(t).toISOString().slice(0, 10);
 }
-import { BlogPost, DEFAULT_BLOGS } from '../data/blogs';
+import { BLOGS_RESUMEN, BlogResumen } from '../data/blogs-resumen';
 
 interface BlogProps {
   id?: string;
   isStandalone?: boolean;
 }
 
-const ShareButtons = ({ blog, isSmall = false, onlyIcons = false }: { blog: BlogPost, isSmall?: boolean, onlyIcons?: boolean }) => {
+const ShareButtons = ({ blog, isSmall = false, onlyIcons = false }: { blog: BlogResumen, isSmall?: boolean, onlyIcons?: boolean }) => {
   const [copied, setCopied] = useState(false);
 
   const handleCopyLink = (e: React.MouseEvent) => {
@@ -88,7 +88,9 @@ const ShareButtons = ({ blog, isSmall = false, onlyIcons = false }: { blog: Blog
 };
 
 export default function Blog({ id = "page-blog", isStandalone = true }: BlogProps) {
-  const [selectedBlog, setSelectedBlog] = useState<BlogPost | null>(null);
+  const [selectedBlog, setSelectedBlog] = useState<BlogResumen | null>(null);
+  // El texto completo se descarga solo al abrir un artículo
+  const [content, setContent] = useState<string | null>(null);
   const [mounted, setMounted] = useState(false);
   const [searchParams, setSearchParams] = useSearchParams();
   const { slug } = useParams();
@@ -103,12 +105,12 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
     if (isStandalone) {
       const blogId = searchParams.get('id');
       
-      let blog: BlogPost | undefined;
+      let blog: BlogResumen | undefined;
       
       if (slug) {
-        blog = DEFAULT_BLOGS.find(b => b.slug === slug);
+        blog = BLOGS_RESUMEN.find(b => b.slug === slug);
       } else if (blogId) {
-        blog = DEFAULT_BLOGS.find(b => b.id === blogId);
+        blog = BLOGS_RESUMEN.find(b => b.id === blogId);
       }
 
       if (blog) {
@@ -118,6 +120,17 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
       }
     }
   }, [isStandalone, searchParams, slug]);
+
+  useEffect(() => {
+    setContent(null);
+    if (!selectedBlog) return;
+    let cancelled = false;
+    import('../data/blogs').then(({ DEFAULT_BLOGS }) => {
+      if (cancelled) return;
+      setContent(DEFAULT_BLOGS.find((b) => b.id === selectedBlog.id)?.content ?? '');
+    });
+    return () => { cancelled = true; };
+  }, [selectedBlog]);
 
   useEffect(() => {
     if (selectedBlog) {
@@ -200,7 +213,7 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
         {/* Header Section */}
         <div className={`flex flex-col items-center text-center justify-center gap-4 mb-20 pb-8 border-b ${isStandalone ? 'border-white/10' : 'border-gray-200'}`}>
           <div className="flex items-center justify-center gap-2 mb-2 bg-primary/10 text-primary border border-primary/15 rounded-full px-4 py-1.5 w-fit mx-auto">
-            <span className="text-[9px] font-black uppercase tracking-[0.2em]">Artículos y Actualizaciones</span>
+            <span className="text-[10px] font-black uppercase tracking-[0.2em]">Artículos y Actualizaciones</span>
           </div>
           <h1 className={`text-4xl md:text-[48px] font-black tracking-tighter leading-none mb-2 ${isStandalone ? 'text-white' : 'text-black'}`}>
             <span className="text-primary italic">Blog</span> de la Escuela.
@@ -240,7 +253,16 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
                        <span className="flex items-center gap-1.5 text-gray-400 text-[10px] font-bold uppercase tracking-wider"><Calendar size={12} /> {selectedBlog.date}</span>
                     </div>
                     <div className="prose prose-sm sm:prose-base max-w-none text-gray-600 leading-relaxed space-y-4">
-                       <div dangerouslySetInnerHTML={{ __html: selectedBlog.content }} />
+                       {content === null ? (
+                         <div className="space-y-4 animate-pulse" aria-label="Cargando artículo">
+                           <div className="h-8 bg-gray-100 rounded w-3/4" />
+                           <div className="h-4 bg-gray-100 rounded" />
+                           <div className="h-4 bg-gray-100 rounded w-5/6" />
+                           <div className="h-4 bg-gray-100 rounded w-2/3" />
+                         </div>
+                       ) : (
+                         <div dangerouslySetInnerHTML={{ __html: content }} />
+                       )}
                     </div>
 
                     {/* Share Section */}
@@ -259,14 +281,14 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
         )}
 
         {/* Blog Grid */}
-        {DEFAULT_BLOGS.length === 0 ? (
+        {BLOGS_RESUMEN.length === 0 ? (
           <div className="bg-white border border-gray-200 rounded-[32px] py-24 text-center text-gray-500 px-6">
             <Calendar className="mx-auto text-gray-300 size-16 mb-6" />
             <p className="text-xl font-bold mb-2">No hay artículos publicados</p>
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {DEFAULT_BLOGS.map((blog) => (
+            {BLOGS_RESUMEN.map((blog, index) => (
               <motion.div 
                 key={blog.id}
                 whileHover={{ y: -5 }}
@@ -280,10 +302,18 @@ export default function Blog({ id = "page-blog", isStandalone = true }: BlogProp
                 }}
               >
                 <div className="h-56 relative overflow-hidden">
-                  <img src={blog.imageUrl} alt={blog.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" />
+                  <img
+                    src={blog.thumbUrl}
+                    alt={blog.title}
+                    width={640}
+                    height={480}
+                    loading={index < 3 ? 'eager' : 'lazy'}
+                    decoding="async"
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
                   <div className="absolute top-4 left-4 flex flex-wrap gap-1.5">
                     {(blog.categories || [blog.category]).map((cat) => (
-                      <span key={cat} className="bg-white/90 backdrop-blur-sm text-secondary px-3 py-1.5 rounded-xl text-[9px] font-black uppercase tracking-widest shadow-lg flex items-center gap-1">
+                      <span key={cat} className="bg-white/90 backdrop-blur-sm text-secondary px-3 py-1.5 rounded-xl text-[10px] font-black uppercase tracking-widest shadow-lg flex items-center gap-1">
                         <Tag size={10} className="text-primary"/> {cat}
                       </span>
                     ))}

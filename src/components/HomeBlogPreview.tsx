@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Calendar, Tag } from 'lucide-react';
-import { DEFAULT_BLOGS } from '../data/blogs';
+import { BLOGS_RESUMEN } from '../data/blogs-resumen';
 
 /** Últimos artículos del blog para la página de inicio (la lista completa vive en /blog). */
 export default function HomeBlogPreview({ count = 3 }: { count?: number }) {
-  const latest = DEFAULT_BLOGS.slice(0, count);
+  const latest = BLOGS_RESUMEN.slice(0, count);
   if (latest.length === 0) return null;
 
   return (
@@ -31,10 +31,10 @@ export default function HomeBlogPreview({ count = 3 }: { count?: number }) {
             >
               <div className="h-56 relative overflow-hidden bg-gray-100">
                 <img
-                  src={blog.imageUrl}
+                  src={blog.thumbUrl}
                   alt={blog.title}
-                  width={800}
-                  height={450}
+                  width={640}
+                  height={480}
                   loading="lazy"
                   decoding="async"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"

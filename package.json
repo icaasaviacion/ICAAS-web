@@ -4,7 +4,9 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/generar-resumen-blogs.mjs",
     "dev": "vite",
+    "prebuild": "node scripts/generar-resumen-blogs.mjs",
     "build": "vite build && node scripts/prerender-seo.mjs",
     "preview": "vite preview",
     "clean": "rm -rf dist",
