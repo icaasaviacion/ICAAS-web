@@ -8,7 +8,6 @@ import {
   HelpCircle, GraduationCap, Award, CheckCircle, Activity, BookOpen, ShieldAlert,
   BadgeInfo, Layers, ClipboardList, MapPin, ChevronDown, Check
 } from 'lucide-react';
-import { LazyMap } from '../components/LazyMap';
 
 // Import image assets
 import ejecutivoImg from '../assets/images/sobrecargo-ejecutivo-aviacion-privada.webp';
@@ -18,6 +17,7 @@ import horaSimuladorImg from '../assets/images/entrenador-sintetico-de-vuelo-ica
 // Versiones reducidas para las tarjetas (las completas se usan en la ficha)
 import ejecutivoThumb from '../assets/images/small/sobrecargo-ejecutivo-aviacion-privada-800.webp';
 import simuladorVRThumb from '../assets/images/small/simulador-de-realidad-virtual-vuelo-icaas-800.webp';
+import MapaSede from '../components/MapaSede';
 import horaSimuladorThumb from '../assets/images/small/entrenador-sintetico-de-vuelo-icaas-cancun-800.webp';
 
 interface CourseType {
@@ -365,51 +365,7 @@ export default function Cursos({ id }: { id: string }) {
       {/* Mapa */}
       <section className="pb-16 md:pb-24 relative">
         <div className="max-w-5xl mx-auto px-5 md:px-6">
-          <div className="h-[260px] md:h-[350px] w-full relative overflow-hidden bg-[#12151d]/40 rounded-t-3xl md:rounded-[28px] md:shadow-xl">
-            <LazyMap
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.189569766952!2d-86.82772592534596!3d21.144863384260935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f4c2c0628287399%3A0x6339d1b6cf0728c3!2sPabell%C3%B3n%20Bonampak!5e0!3m2!1ses-419!2smx!4v1716934523910!5m2!1ses-419!2smx"
-              className="w-full h-full grayscale-[0.8] contrast-[1.2] opacity-80 border-0"
-            />
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 hidden md:block w-full max-w-sm">
-              <div className="bg-[#12151d]/95 backdrop-blur-xl p-8 rounded-[28px] border border-white/10 shadow-2xl text-white text-left">
-                <span className="text-[13px] uppercase tracking-[0.1em] text-[#FF6B67] mb-2 block font-bold">Nuestra sede</span>
-                <h3 className="text-2xl font-extrabold tracking-tight text-white mb-4">ICAAS</h3>
-                <p className="text-sm text-gray-300 leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
-                <div className="flex flex-col gap-3">
-                  <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-bold text-[13px] tracking-wide hover:text-primary transition-colors">
-                    <Phone size={16} className="text-primary" />
-                    998 751 0172
-                  </a>
-                  <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-bold text-[13px] tracking-wide hover:text-primary transition-colors">
-                    <MapPin size={16} className="text-primary" />
-                    Pabellón Bonampak, Cancún
-                  </a>
-                  <a
-                    href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mt-2 flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white text-sm font-bold min-h-11 px-5 rounded-xl transition-colors text-center"
-                  >
-                    <MapPin size={14} className="text-white" />
-                    Abrir en Google Maps
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div className="md:hidden bg-[#161A25] text-white rounded-b-3xl p-[22px]">
-            <p className="text-[13px] font-bold uppercase tracking-[0.1em] text-[#FF6B67]">Nuestra sede</p>
-            <p className="mt-1.5 mb-4 text-[15px] leading-[1.55] text-gray-200">Pabellón Bonampak, Av. Sayil, Locales 205 y 206, Cancún, Q. Roo, CP 77500.</p>
-            <a
-              href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 min-h-12 bg-primary text-white rounded-xl font-bold text-[15px]"
-            >
-              <MapPin size={16} />
-              Abrir en Google Maps
-            </a>
-          </div>
+          <MapaSede oscuro />
         </div>
       </section>
 
