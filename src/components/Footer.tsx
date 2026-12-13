@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Phone, MapPin, Facebook, Instagram, Plane, X } from 'lucide-react';
+import { Mail, Phone, MapPin, Facebook, Instagram, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import logoImg from '../assets/images/small/logo-icaas-aviacion-cancun-112.webp';
@@ -9,83 +9,93 @@ export default function Footer({ id }: { id: string }) {
   const [isPrivacyModalOpen, setIsPrivacyModalOpen] = useState(false);
 
   return (
-    <footer id={id} className="bg-secondary text-white pt-10 pb-6">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-4 gap-12 text-left items-start">
-        <div className="col-span-1 sm:col-span-1">
-          <a href="/#inicio" className="flex items-center justify-start gap-3 mb-6">
-            <img 
-              src={logoImg} 
-              alt="ICAAS Logo" 
-              className="w-12 h-12 object-contain"
+    <footer id={id} className="bg-secondary text-white pt-12 md:pt-16 pb-7">
+      <div className="max-w-7xl mx-auto px-5 md:px-6 grid grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.6fr] gap-x-5 gap-y-8 lg:gap-12 items-start">
+        <div className="col-span-2 lg:col-span-1">
+          <a href="/#inicio" className="flex items-center gap-3 mb-4">
+            <img
+              src={logoImg}
+              alt="ICAAS Logo"
+              className="w-12 h-12 lg:w-[52px] lg:h-[52px] object-contain"
               decoding="async"
               referrerPolicy="no-referrer"
             />
-            <div className="leading-none text-left">
-              <span className="text-xl font-display font-bold tracking-tight block">ICAAS</span>
-              <span className="text-[8px] text-primary uppercase tracking-widest font-black">Escuela de aviación</span>
+            <div className="leading-tight">
+              <span className="text-xl font-extrabold tracking-tight block">ICAAS</span>
+              <span className="text-xs text-[#FF6B67] uppercase tracking-[0.08em] font-bold">Escuela de aviación</span>
             </div>
           </a>
-          <p className="text-gray-400 text-sm leading-relaxed mb-6">
+          <p className="text-gray-300 text-[15px] leading-[1.55] mb-5">
             Formamos sobrecargos y oficiales de operaciones en Cancún. Centro de capacitación aeronáutica con Permiso AFAC F-213.
           </p>
-          <div className="flex gap-4 justify-start">
-            <a href="https://www.facebook.com/share/1GbFY4fk4J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Facebook"><Facebook size={20} /></a>
-            <a href="https://www.instagram.com/icaascancun" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Instagram"><Instagram size={20} /></a>
-            <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="Google Maps"><MapPin size={20} /></a>
+          <div className="flex gap-2.5">
+            <a href="https://www.facebook.com/share/1GbFY4fk4J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="size-11 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" aria-label="Facebook"><Facebook size={20} /></a>
+            <a href="https://www.instagram.com/icaascancun" target="_blank" rel="noopener noreferrer" className="size-11 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" aria-label="Instagram"><Instagram size={20} /></a>
+            <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="size-11 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" aria-label="Google Maps"><MapPin size={20} /></a>
           </div>
         </div>
 
-        <div>
-          <h4 className="text-lg font-bold mb-6 text-white text-left">Aviso de Privacidad</h4>
-          <p className="text-gray-400 text-xs leading-relaxed mb-4 text-left">
-            Comprometidos con la protección de tus datos. Nuestra política garantiza el manejo ético y seguro de tu información personal.
-          </p>
-          <div className="text-left font-sans">
-            <button 
-              onClick={() => setIsPrivacyModalOpen(true)}
-              className="text-primary hover:text-white transition-colors text-sm font-bold uppercase tracking-wider cursor-pointer"
-            >
-              Leer aviso completo
-            </button>
-            <Link to="/aviso-de-privacidad" className="block mt-2 text-gray-500 hover:text-white transition-colors text-[10px] uppercase tracking-wider">vuela-icaas.com/aviso-de-privacidad</Link>
-          </div>
-        </div>
+        <nav aria-label="Carreras">
+          <h4 className="text-[13px] font-bold uppercase tracking-[0.1em] text-white mb-2.5 md:mb-3">Carreras</h4>
+          <ul>
+            <li><Link to="/sobrecargo" className="block py-1.5 text-[15px] text-gray-300 hover:text-white transition-colors">Sobrecargo de Aviación</Link></li>
+            <li><Link to="/oficial" className="block py-1.5 text-[15px] text-gray-300 hover:text-white transition-colors">Oficial de Operaciones</Link></li>
+            <li><Link to="/cursos" className="block py-1.5 text-[15px] text-gray-300 hover:text-white transition-colors">Cursos</Link></li>
+          </ul>
+        </nav>
 
-        <div className="sm:justify-self-start text-left">
-          <ul className="flex flex-col gap-2 text-gray-400 text-sm">
-            <li className="text-white font-extrabold text-[10px] uppercase tracking-wider mb-1 text-left">Carreras</li>
-            <li><Link to="/sobrecargo" className="hover:text-primary transition-colors text-xs flex items-center justify-start gap-1">Sobrecargo de Aviación</Link></li>
-            <li><Link to="/oficial" className="hover:text-primary transition-colors text-xs flex items-center justify-start gap-1">Oficial de Operaciones</Link></li>
-            <li className="text-white font-extrabold text-[10px] uppercase tracking-wider mt-4 mb-1 text-left">Secciones</li>
-            <li><Link to="/" className="hover:text-white transition-colors">Inicio</Link></li>
-            <li><a href="/#carreras" className="hover:text-white transition-colors">Oferta académica</a></li>
-            <li><Link to="/nosotros" className="hover:text-white transition-colors">Nosotros</Link></li>
-            <li><Link to="/contacto" className="hover:text-white transition-colors">Contacto</Link></li>
-            <li><Link to="/blog" className="hover:text-white transition-colors">Blog</Link></li>
+        <nav aria-label="Secciones">
+          <h4 className="text-[13px] font-bold uppercase tracking-[0.1em] text-white mb-2.5 md:mb-3">Secciones</h4>
+          <ul>
+            <li><Link to="/" className="block py-1.5 text-[15px] text-gray-300 hover:text-white transition-colors">Inicio</Link></li>
+            <li><Link to="/nosotros" className="block py-1.5 text-[15px] text-gray-300 hover:text-white transition-colors">Nosotros</Link></li>
+            <li><Link to="/contacto" className="block py-1.5 text-[15px] text-gray-300 hover:text-white transition-colors">Contacto</Link></li>
+            <li><Link to="/blog" className="block py-1.5 text-[15px] text-gray-300 hover:text-white transition-colors">Blog</Link></li>
+          </ul>
+        </nav>
+
+        <div className="col-span-2 lg:col-span-1">
+          <h4 className="text-[13px] font-bold uppercase tracking-[0.1em] text-white mb-2.5 md:mb-3">Contacto</h4>
+          <ul className="flex flex-col text-[15px] leading-normal text-gray-300">
+            <li>
+              <a href="tel:+529987510172" className="flex gap-3 py-2 hover:text-white transition-colors">
+                <Phone size={20} className="text-primary shrink-0 mt-0.5" />
+                <span>998 751 0172<span className="block text-[13px] text-gray-400">WhatsApp y teléfono · todos los días, 8:00 a 18:00</span></span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:hola@vuela-caas.com" className="flex gap-3 py-2 hover:text-white transition-colors">
+                <Mail size={20} className="text-primary shrink-0 mt-0.5" />
+                <span>hola@vuela-caas.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex gap-3 py-2 hover:text-white transition-colors">
+                <MapPin size={20} className="text-primary shrink-0 mt-0.5" />
+                <span>Av. Sayil SM 6, Mz 5, Lt 2, Locales 205 y 206, Pabellón Bonampak, Cancún, Q. Roo 77500<span className="block text-[13px] text-gray-400">Lunes a viernes, 8:00 a 15:00</span></span>
+              </a>
+            </li>
           </ul>
         </div>
 
-        <div>
-          <ul className="flex flex-col gap-4 text-gray-400 text-sm items-start text-left">
-            <li className="flex items-start gap-3">
-              <MapPin size={20} className="text-primary shrink-0" />
-              <span>Av. Sayil SM 6, Mz 5, Lt 2, Locales 205 y 206, Pabellón Bonampak, Cancún, Q. Roo 77500</span>
-            </li>
-            <li className="flex items-center gap-3">
-              <Phone size={20} className="text-primary shrink-0" />
-              <span>+52 998 751 0172</span>
-            </li>
-            <li className="flex items-center gap-3">
-              <Mail size={20} className="text-primary shrink-0" />
-              <span>hola@vuela-caas.com</span>
-            </li>
-          </ul>
+        <div className="col-span-2 lg:hidden">
+          <h4 className="text-[13px] font-bold uppercase tracking-[0.1em] text-white mb-2.5">Aviso de privacidad</h4>
+          <p className="text-gray-400 text-sm leading-[1.55] mb-1">Comprometidos con la protección de tus datos personales.</p>
+          <button
+            onClick={() => setIsPrivacyModalOpen(true)}
+            className="inline-flex items-center min-h-11 text-[15px] font-semibold text-[#FF6B67] hover:text-white transition-colors cursor-pointer"
+          >
+            Leer aviso de privacidad →
+          </button>
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 mt-12 pt-6 border-t border-gray-800 text-left text-gray-500 text-xs tracking-widest uppercase flex flex-col sm:flex-row justify-between items-center gap-4">
-        <span>© {new Date().getFullYear()} ICAAS AVIACIÓN S.A.S. de C.V. TODOS LOS DERECHOS RESERVADOS.</span>
-        <span className="text-primary font-bold">PERMISO AFAC F-213</span>
+      <div className="max-w-7xl mx-auto px-5 md:px-6 mt-8 lg:mt-12 pt-5 border-t border-gray-800 text-[13px] leading-normal text-gray-400 flex flex-col lg:flex-row lg:justify-between lg:items-center gap-1.5 lg:gap-6">
+        <span>© {new Date().getFullYear()} ICAAS Aviación S.A.S. de C.V. Todos los derechos reservados.</span>
+        <span className="flex flex-col lg:flex-row lg:items-center gap-1.5 lg:gap-6">
+          <Link to="/aviso-de-privacidad" className="hidden lg:inline text-gray-300 font-semibold underline underline-offset-[3px] hover:text-white">Aviso de privacidad</Link>
+          <span className="text-[#FF6B67] font-bold">Permiso AFAC F-213</span>
+        </span>
       </div>
 
       <AnimatePresence>

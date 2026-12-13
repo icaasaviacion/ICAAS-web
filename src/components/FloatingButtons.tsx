@@ -81,11 +81,11 @@ export default function FloatingButtons() {
             target="_blank" 
             rel="noopener noreferrer"
             onClick={() => handleSocialClick('facebook')}
-            className="bg-[#1877F2]/90 hover:bg-[#1877F2] text-white w-10 h-10 rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center group relative border border-white/5 active:scale-95"
+            className="bg-[#1877F2] hover:bg-[#166FE0] text-white size-11 rounded-full shadow-lg transition-colors flex items-center justify-center group relative border border-white/5 active:scale-95"
             aria-label="Facebook"
           >
             <Facebook className="size-5" fill="currentColor" />
-            <span className="absolute right-full mr-3 bg-[#161a25] text-white text-[9px] font-black px-3 py-1.5 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl border border-white/10 pointer-events-none uppercase tracking-widest hidden md:block">
+            <span className="absolute right-full mr-3 bg-secondary text-white text-[13px] font-semibold px-3 py-1.5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl pointer-events-none hidden md:block">
               Síguenos en Facebook
             </span>
           </a>
@@ -96,11 +96,11 @@ export default function FloatingButtons() {
             target="_blank" 
             rel="noopener noreferrer"
             onClick={() => handleSocialClick('instagram')}
-            className="bg-gradient-to-tr from-[#f09433]/90 via-[#dc2743]/90 to-[#bc1888]/90 hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] text-white w-10 h-10 rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center group relative border border-white/5 active:scale-95"
+            className="bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] hover:brightness-110 text-white size-11 rounded-full shadow-lg transition flex items-center justify-center group relative border border-white/5 active:scale-95"
             aria-label="Instagram"
           >
             <Instagram className="size-5" />
-            <span className="absolute right-full mr-3 bg-[#161a25] text-white text-[9px] font-black px-3 py-1.5 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl border border-white/10 pointer-events-none uppercase tracking-widest hidden md:block">
+            <span className="absolute right-full mr-3 bg-secondary text-white text-[13px] font-semibold px-3 py-1.5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl pointer-events-none hidden md:block">
               Síguenos en Instagram
             </span>
           </a>
@@ -111,11 +111,11 @@ export default function FloatingButtons() {
             target="_blank" 
             rel="noopener noreferrer"
             onClick={() => handleSocialClick('whatsapp')}
-            className="bg-[#25D366]/90 hover:bg-[#25D366] text-white w-10 h-10 rounded-full shadow-lg hover:scale-110 transition-transform flex items-center justify-center group relative border border-white/5 active:scale-95"
+            className="bg-[#25D366] hover:bg-[#20BD5A] text-white size-[52px] rounded-full shadow-[0_6px_16px_rgba(0,0,0,0.3)] transition-colors flex items-center justify-center group relative border border-white/5 active:scale-95"
             aria-label="WhatsApp"
           >
-            <MessageCircle className="size-5" fill="currentColor" />
-            <span className="absolute right-full mr-3 bg-[#161a25] text-white text-[9px] font-black px-3 py-1.5 rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl border border-white/10 pointer-events-none uppercase tracking-widest hidden md:block">
+            <MessageCircle className="size-[26px]" fill="currentColor" />
+            <span className="absolute right-full mr-3 bg-secondary text-white text-[13px] font-semibold px-3 py-1.5 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl pointer-events-none hidden md:block">
               Chatea con nosotros
             </span>
           </a>
