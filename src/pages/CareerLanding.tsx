@@ -3,9 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useSEO } from '../hooks/useSEO';
 import {
-  Plane, CheckCircle2, Clock, ShieldCheck, Users, Check,
-  GraduationCap, AlertTriangle, MessageSquare, ChevronDown, ChevronRight,
-  Phone, MapPin
+  Check, MessageSquare, ChevronDown, ChevronRight, Phone, MapPin
 } from 'lucide-react';
 import { LazyMap } from '../components/LazyMap';
 
@@ -113,27 +111,27 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         imageSmall: sobrecargoQueEsSmall
       },
       imagesGrid: {
-        title: "Mockup de Cabina de Pasajeros",
+        title: "Mockup de cabina de pasajeros",
         subtitle: "Entrenamiento inmersivo en cabina real",
         description: "En ICAAS contamos con un mockup de cabina de pasajeros que cuenta con 12 asientos, half galley y cumple rigurosamente con todo lo necesario para las prácticas operacionales y de seguridad que deben realizar los sobrecargos.",
         images: [
-          { src: cabin1, thumb: cabin1Thumb, alt: "Compartimentos superiores y fila de asientos del mockup de cabina de 12 asientos de ICAAS" },
-          { src: cabin2, thumb: cabin2Thumb, alt: "Asientos de pasajeros con cinturón de seguridad en el mockup de cabina" },
-          { src: cabin3, thumb: cabin3Thumb, alt: "Panel de servicio a pasajeros con luces de lectura y ventilación" },
-          { src: cabin4, thumb: cabin4Thumb, alt: "Chaleco salvavidas bajo el asiento para prácticas de emergencia" }
+          { src: cabin1, thumb: cabin1Thumb, name: "Fila de asientos", alt: "Compartimentos superiores y fila de asientos del mockup de cabina de 12 asientos de ICAAS" },
+          { src: cabin2, thumb: cabin2Thumb, name: "Asientos con cinturón", alt: "Asientos de pasajeros con cinturón de seguridad en el mockup de cabina" },
+          { src: cabin3, thumb: cabin3Thumb, name: "Panel de servicio", alt: "Panel de servicio a pasajeros con luces de lectura y ventilación" },
+          { src: cabin4, thumb: cabin4Thumb, name: "Chaleco salvavidas", alt: "Chaleco salvavidas bajo el asiento para prácticas de emergencia" }
         ]
       },
       funciones: [
         {
-          title: "Vigilancia de Seguridad a Bordo",
+          title: "Vigilancia de seguridad a bordo",
           desc: "Inspección pre-vuelo de todo el equipo de emergencia en cabina (balsas, chalecos, oxígeno, extintores) y monitoreo de puertas y salidas."
         },
         {
-          title: "Evacuación y Manejo de crisis",
+          title: "Evacuación y manejo de crisis",
           desc: "Liderar la evacuación de cabina en tierra o agua en un plazo máximo de 90 segundos siguiendo estrictos procedimientos internacionales."
         },
         {
-          title: "Primeros Auxilios",
+          title: "Primeros auxilios",
           desc: "Atención inmediata para pasajeros ante emergencias físicas repentinas, incluyendo reanimación cardiopulmonar (RCP), asfixias o traumatismos."
         },
         {
@@ -157,15 +155,15 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       ],
       modalidades: [
         {
-          tipo: "Modalidad Escolarizada",
-          duracion: "6 Meses de adiestramiento",
-          horario: "Lunes a Viernes: 9:00 AM a 1:00 PM",
+          tipo: "Escolarizada",
+          duracion: "6 meses",
+          horario: "Lunes a viernes, 9:00 a 13:00",
           desc: "Capacitación intensiva diaria. Ideal para una rápida inserción laboral y máximo aprovechamiento práctico en laboratorios."
         },
         {
-          tipo: "Modalidad Sabatina",
-          duracion: "10 Meses de adiestramiento",
-          horario: "Sábados: 8:00 AM a 4:30 PM",
+          tipo: "Sabatina",
+          duracion: "10 meses",
+          horario: "Sábados, 8:00 a 16:30",
           desc: "Flexible, adaptado para quienes trabajan o cursan otros estudios en Cancún de manera paralela."
         }
       ],
@@ -173,7 +171,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         "Acta de nacimiento mexicana",
         "Tener 18 años cumplidos o estar por cumplirlos",
         "Certificado total de Bachillerato (Preparatoria) terminado",
-        "Constancia de aptitud psicofísica clase 3 vigente (Examen médico aeronáutico de la AFAC)",
+        "Constancia de aptitud psicofísica clase 3 vigente (examen médico aeronáutico de la AFAC)",
         "4 fotografías tamaño pasaporte a color con fondo blanco"
       ],
       perfil: {
@@ -216,31 +214,31 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         imageSmall: oficialQueEsSmall
       },
       imagesGrid: {
-        title: "Entrenador Sintético de Vuelo",
+        title: "Entrenador sintético de vuelo",
         subtitle: "Precisión y simulación en tierra",
         description: "Nuestro entrenador sintético de vuelo reproduce condiciones de vuelo, meteorología y fallas de sistemas. Esto permite a los futuros Oficiales de Operaciones planificar, despachar y dar seguimiento en tiempo real a operaciones bajo reglas de vuelo por instrumentos (IFR).",
         images: [
-          { src: trainer1, thumb: trainer1Thumb, alt: "Panel de instrumentos y mandos del entrenador sintético de vuelo" },
-          { src: trainer2, thumb: trainer2Thumb, alt: "Palancas de potencia y tren de aterrizaje del entrenador sintético" },
-          { src: trainer3, thumb: trainer3Thumb, alt: "Radios de navegación y comunicación del entrenador sintético" },
-          { src: trainer4, thumb: trainer4Thumb, alt: "Pantallas Garmin G1000 del entrenador sintético de vuelo" }
+          { src: trainer1, thumb: trainer1Thumb, name: "Panel de instrumentos", alt: "Panel de instrumentos y mandos del entrenador sintético de vuelo" },
+          { src: trainer2, thumb: trainer2Thumb, name: "Palancas de potencia", alt: "Palancas de potencia y tren de aterrizaje del entrenador sintético" },
+          { src: trainer3, thumb: trainer3Thumb, name: "Radios de navegación", alt: "Radios de navegación y comunicación del entrenador sintético" },
+          { src: trainer4, thumb: trainer4Thumb, name: "Pantallas Garmin G1000", alt: "Pantallas Garmin G1000 del entrenador sintético de vuelo" }
         ]
       },
       funciones: [
         {
-          title: "Planificación y Rutas de Navegación",
+          title: "Planificación y rutas de navegación",
           desc: "Determinar la ruta más óptima, altitudes adecuadas de crucero y aeropuertos alternos de emergencia idóneos para cada trayecto."
         },
         {
-          title: "Cálculos Críticos de Peso y Balance",
+          title: "Cálculos críticos de peso y balance",
           desc: "Calcular con exactitud matemática el centro de gravedad del avión, balanceando el peso combinado de equipajes, combustible y pasajeros."
         },
         {
-          title: "Monitoreo del Clima y Meteorología",
+          title: "Monitoreo del clima y meteorología",
           desc: "Analizar e interpretar de inmediato radares climáticos, reportes del viento y pronósticos especiales (METAR/TAF) para prever riesgos de ruta."
         },
         {
-          title: "Autorización y Despacho Operativo",
+          title: "Autorización y despacho operativo",
           desc: "Firmar junto al comandante el manifiesto de liberación de la aeronave, certificando que el avión cumple con cada norma nacional legal y de seguridad vigente."
         }
       ],
@@ -269,15 +267,15 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
       ],
       modalidades: [
         {
-          tipo: "Modalidad Escolarizada",
-          duracion: "7 Meses de adiestramiento",
-          horario: "Lunes a Viernes: 9:00 AM a 1:00 PM",
+          tipo: "Escolarizada",
+          duracion: "7 meses",
+          horario: "Lunes a viernes, 9:00 a 13:00",
           desc: "Inmersión intensiva diaria para dominar rápidamente manuales de peso y balance aeronáuticos e interpretación de sistemas globales de meteorología."
         },
         {
-          tipo: "Modalidad Sabatina",
-          duracion: "10 Meses de adiestramiento",
-          horario: "Sábados: 8:00 AM a 4:30 PM",
+          tipo: "Sabatina",
+          duracion: "10 meses",
+          horario: "Sábados, 8:00 a 16:30",
           desc: "Diseñada para estudiantes o trabajadores en activo que buscan capacitarse profesionalmente los fines de semana."
         }
       ],
@@ -285,7 +283,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         "Acta de nacimiento oficial",
         "Tener 18 años cumplidos o estar por cumplirlos",
         "Certificado total de educación media superior (Preparatoria) acreditado",
-        "Constancia de aptitud psicofísica clase 3 vigente (Cita gestionada ante AFAC)",
+        "Constancia de aptitud psicofísica clase 3 vigente (cita gestionada ante la AFAC)",
         "4 fotografías tamaño pasaporte a color con fondo blanco"
       ],
       perfil: {
@@ -319,415 +317,230 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
 
   const activeCareer = careersData[careerKey];
 
+  // Clases que se repiten en la página
+  const eyebrow = 'block mb-2.5 text-[13px] font-bold uppercase tracking-[0.1em] text-[#FF6B67]';
+  const titulo = 'text-[30px] leading-[1.15] font-extrabold tracking-tight text-white';
+  const intro = 'text-base md:text-lg leading-[1.55] text-gray-300 mb-6 md:mb-8';
+  const introCorta = 'text-base md:text-[17px] leading-[1.55] text-gray-300 mb-6 md:mb-8';
+  const tarjeta = 'bg-white/[0.04] border border-white/10 rounded-[20px] md:rounded-3xl';
+  const seccion = 'py-16 md:py-24 border-t border-white/[0.06] scroll-mt-20 relative';
+
   return (
-    <div className="pt-28 md:pt-36 pb-24 bg-gradient-to-b from-[#0F1115] via-[#161922] to-[#0A0B0D] min-h-screen text-white relative overflow-hidden">
-      
-      {/* Background Ambience */}
-      <div className="absolute top-0 right-0 w-[450px] h-[450px] bg-primary/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute top-1/2 left-0 w-[350px] h-[350px] bg-[#1877F2]/8 rounded-full blur-[120px] pointer-events-none" />
+    <div className="pt-28 md:pt-[152px] bg-[#0F1115] min-h-screen text-white relative overflow-hidden">
 
-      {/* HERO SECTION: Title and tagline only (Images removed) */}
-      <section id="hero" className="relative mb-16 z-10 max-w-5xl mx-auto px-6 flex flex-col items-center text-center">
-        <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/20 rounded-full px-4 py-1.5 w-fit">
-          <Plane size={14} />
-          <span className="text-[10px] font-black uppercase tracking-[0.2em]">Carrera Profesional Oficial</span>
+      {/* Portada */}
+      <section id="hero" className="relative pb-14 md:pb-20 max-w-5xl mx-auto px-5 md:px-6 flex flex-col items-center text-center">
+        <span className="mb-4 md:mb-[18px] px-3.5 py-1.5 rounded-full border border-primary/35 bg-primary/[0.12] text-[#FF6B67] text-xs font-bold uppercase tracking-[0.12em]">
+          Carrera profesional
+        </span>
+        <h1 className="text-[40px] sm:text-5xl md:text-[64px] leading-[1.05] md:leading-[1.02] font-extrabold tracking-tight uppercase text-white mb-3.5 md:mb-4">
+          {activeCareer.title}
+        </h1>
+        <p className="text-[17px] md:text-xl leading-[1.55] md:leading-normal text-gray-300 max-w-2xl mb-7 md:mb-8">
+          {activeCareer.tagline}
+        </p>
+        <div className="flex flex-col sm:flex-row gap-3 sm:gap-3.5 w-full sm:w-auto">
+          <a
+            href={activeCareer.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center min-h-[52px] md:min-h-14 px-[30px] bg-primary hover:bg-primary/90 text-white rounded-xl text-base font-bold transition-colors"
+          >
+            Pedir informes por WhatsApp
+          </a>
+          <a
+            href="#requisitos"
+            className="flex items-center justify-center min-h-[52px] md:min-h-14 px-[30px] bg-white/[0.08] hover:bg-white/[0.14] border border-white/25 text-white rounded-xl text-base font-bold transition-colors"
+          >
+            Ver requisitos
+          </a>
         </div>
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="max-w-4xl flex flex-col items-center"
-        >
-          <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black italic tracking-tighter leading-none mb-4 uppercase text-white">
-            {activeCareer.title}
-          </h1>
-          <p className="text-gray-400 max-w-2xl text-base sm:text-lg leading-relaxed">
-            {activeCareer.tagline}
-          </p>
-        </motion.div>
       </section>
 
-      {/* SECTION 2: Qué es un Sobrecargo / Oficial de Operaciones */}
-      <section id="que-es" className="py-16 bg-transparent border-b border-white/5 scroll-mt-20 relative z-10 text-left">
-        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-6">
-          
-          {/* Top Part: Concepto with text left, image right */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
-            {/* Left Column: Text Content (cuadrada a la izquierda) */}
-            <div className="lg:col-span-7 space-y-6 flex flex-col items-start justify-center text-left">
-              <span className="text-[10px] uppercase tracking-widest text-primary font-black flex justify-start items-center gap-2">
-                <span className="w-6 h-[2px] bg-primary block"></span> CONCEPTO PROFESIONAL
-              </span>
-              <h2 className="text-3xl sm:text-5xl font-black italic text-white tracking-tighter leading-tight text-left">
-                {activeCareer.queEs.heading}
-              </h2>
-              <div className="space-y-4 text-gray-300 font-light text-base leading-relaxed text-left">
-                <p>{activeCareer.queEs.text1}</p>
-                <p>{activeCareer.queEs.text2}</p>
-              </div>
-              
-              <div className="pt-6 border-t border-white/5 w-full text-left">
-                <p className="text-xs font-medium text-gray-400 italic leading-relaxed">
-                  {activeCareer.importancia}
-                </p>
-              </div>
+      {/* ¿Qué es? */}
+      <section id="que-es" className={seccion}>
+        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-5 md:px-6 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-14 items-center">
+          <div className="lg:col-span-7">
+            <span className={eyebrow}>La profesión</span>
+            <h2 className={`${titulo} md:text-[44px] md:leading-[1.08] mb-3 md:mb-3.5`}>{activeCareer.queEs.heading}</h2>
+            <div className="space-y-3.5 text-base leading-[1.55] text-gray-300 mb-5 lg:mb-[22px]">
+              <p>{activeCareer.queEs.text1}</p>
+              <p>{activeCareer.queEs.text2}</p>
             </div>
-
-            {/* Right Column: Custom Aspect-Filtered Image */}
-            <div className="lg:col-span-5 w-full relative">
-              <div className="relative rounded-[32px] overflow-hidden border border-white/10 shadow-xl group">
-                <div className="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none" />
-                <img
-                  src={activeCareer.queEs.imageSmall}
-                  srcSet={`${activeCareer.queEs.imageSmall} 960w, ${activeCareer.queEs.image} 1200w`}
-                  sizes="(min-width: 1024px) 420px, 100vw"
-                  width={1200}
-                  height={896}
-                  alt={activeCareer.queEs.heading.replace(/[¿?]/g, '')}
-                  className="w-full h-auto object-cover rounded-[32px] aspect-4/3 group-hover:scale-105 transition-transform duration-700"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-            </div>
-
+            <p className="bg-primary/10 rounded-2xl p-[18px] md:px-5 text-[15px] leading-[1.55] text-gray-100">
+              {activeCareer.importancia}
+            </p>
+          </div>
+          <div className="lg:col-span-5">
+            <img
+              src={activeCareer.queEs.imageSmall}
+              srcSet={`${activeCareer.queEs.imageSmall} 960w, ${activeCareer.queEs.image} 1200w`}
+              sizes="(min-width: 1024px) 420px, 100vw"
+              width={1200}
+              height={896}
+              alt={activeCareer.queEs.heading.replace(/[¿?]/g, '')}
+              className="w-full h-auto object-cover rounded-3xl aspect-4/3"
+              loading="lazy"
+              decoding="async"
+            />
           </div>
         </motion.div>
       </section>
 
-
-
-      {/* SECTION 3: Funciones Clave (Izquierda) & Plan de Estudios (Derecha) */}
-      <section id="funciones-y-plan" className="py-16 bg-transparent border-b border-white/5 scroll-mt-20 relative z-10 text-left">
-        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
-            
-            {/* Left Column: Funciones Clave */}
-            <div className="lg:col-span-6 space-y-6 flex flex-col justify-between">
-              <div className="space-y-3">
-                <span className="text-[10px] uppercase tracking-[0.25em] text-primary font-black block">ACTIVIDADES TÉCNICAS</span>
-                <h3 className="text-2xl sm:text-4xl font-black italic text-white tracking-tighter">
-                  Funciones Clave de la Profesión
-                </h3>
-                <p className="text-gray-400 text-xs sm:text-sm font-light leading-relaxed">
-                  Durante el adiestramiento académico en ICAAS, dominarás paso a paso las competencias esenciales requeridas por las aerolíneas internacionales:
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
-                {activeCareer.funciones.map((func, idx) => (
-                  <motion.div 
-                    key={idx}
-                    initial={{ opacity: 0.35, y: 10 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.1 }}
-                    transition={{ duration: 0.6, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                    whileHover={{ y: -4 }}
-                    className="bg-[#12151d]/40 rounded-2xl border-2 border-white/15 p-5 flex flex-col justify-between hover:border-white/30 transition-all duration-300 shadow-md min-h-[140px]"
-                  >
-                    <div>
-                      <h4 className="text-sm font-black text-white mb-2 italic">{func.title}</h4>
-                      <p className="text-gray-400 font-light text-xs leading-relaxed">{func.desc}</p>
-                    </div>
-                  </motion.div>
-                ))}
-              </div>
-            </div>
-
-            {/* Right Column: Plan de Estudios */}
-            <div id="plan-estudios" className="lg:col-span-6 bg-[#12151d]/40 rounded-[32px] border-2 border-white/15 p-6 sm:p-8 space-y-6 shadow-xl scroll-mt-20 flex flex-col justify-between">
-              <div className="space-y-3">
-                <span className="text-[10px] uppercase tracking-[0.2em] text-primary font-black block">MALLA FORMATIVA VIGENTE</span>
-                <h3 className="text-2xl sm:text-4xl font-black italic text-white tracking-tighter">
-                  Plan de Estudios
-                </h3>
-                <p className="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">
-                  Plan de estudios de ICAAS, centro de capacitación autorizado por la <strong className="font-extrabold text-primary">AFAC</strong> (Permiso F-213), estructurado para que estés listo para ejercer:
-                </p>
-              </div>
-
-              <div className="bg-[#161a25]/50 p-4 sm:p-6 rounded-2xl border border-white/10 shadow-md">
-                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-[280px] overflow-y-auto custom-scrollbar pr-1.5">
-                  {activeCareer.planEstudios.map((materia, idx) => (
-                    <motion.li 
-                      key={idx} 
-                      initial={{ opacity: 0.35, y: 5 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true, amount: 0.05 }}
-                      transition={{ duration: 0.5, delay: Math.min(idx * 0.03, 0.4), ease: "easeOut" }}
-                      className="bg-[#12151d]/60 p-2.5 rounded-xl border border-white/5 flex gap-2.5 items-center hover:shadow-sm transition-shadow"
-                    >
-                      <span className="text-primary italic font-black text-xs shrink-0">/ {idx + 1 < 10 ? `0${idx + 1}` : idx + 1}</span>
-                      <span className="text-xs font-bold text-white tracking-tight leading-tight">{materia}</span>
-                    </motion.li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-
-          </div>
-        </motion.div>
-      </section>
-
-      {/* SECTION 4: Duración & Modalidades */}
-      <section id="duracion-y-modalidades" className="py-16 bg-transparent border-b border-white/5 scroll-mt-20 relative z-10 text-center">
-        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-6">
-          <div className="bg-[#12151d]/40 rounded-[32px] border-2 border-white/15 p-8 sm:p-12 space-y-8 flex flex-col items-center shadow-xl">
-            <div className="max-w-3xl flex flex-col items-center">
-              <span className="text-[10px] uppercase tracking-[0.25em] text-primary font-black block mb-2">LOGÍSTICA ACADÉMICA</span>
-              <h2 className="text-3xl sm:text-5xl font-black italic text-white tracking-tighter mb-4">
-                Duración & Modalidades
-              </h2>
-              <p className="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">
-                Elige el esquema de capacitación académica que se amolde de forma armoniosa a tu ritmo de trabajo o actividades cotidianas personales:
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
-              {activeCareer.modalidades.map((mod, idx) => (
-                <motion.div 
-                  key={idx} 
-                  initial={{ opacity: 0.35, y: 10 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.15 }}
-                  transition={{ duration: 0.6, delay: idx * 0.15, ease: [0.16, 1, 0.3, 1] }}
-                  whileHover={{ y: -4 }}
-                  className="bg-[#161a25]/55 rounded-2xl border-2 border-white/15 p-6 flex flex-col items-center text-center justify-between hover:border-white/30 transition-all duration-300 shadow-md"
-                >
-                  <div className="flex flex-col items-center">
-                    <div className="flex flex-col sm:flex-row justify-center items-center gap-3 mb-4">
-                      <span className="bg-primary/10 text-primary text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-widest">{mod.tipo}</span>
-                      <div className="flex items-center gap-1.5 text-white text-xs font-black">
-                        <Clock size={14} className="text-primary" />
-                        {mod.duracion}
-                      </div>
-                    </div>
-                    <p className="text-gray-400 font-light text-xs leading-relaxed mb-4">{mod.desc}</p>
-                  </div>
-                  <div className="pt-4 border-t border-white/5 w-full flex justify-center">
-                    <span className="text-[10px] text-gray-400 uppercase tracking-widest font-extrabold flex items-center gap-2">
-                      <CheckCircle2 size={12} className="text-primary" /> Centro autorizado AFAC F-213
-                    </span>
-                  </div>
-                </motion.div>
+      {/* Funciones y plan de estudios */}
+      <section id="funciones-y-plan" className={seccion}>
+        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-5 md:px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-14 items-start">
+          <div>
+            <span className={eyebrow}>Funciones</span>
+            <h2 className={`${titulo} md:text-4xl md:leading-[1.1] mb-3 md:mb-3.5`}>Funciones clave de la profesión</h2>
+            <p className={introCorta}>Las competencias que dominarás durante tu formación en ICAAS.</p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 md:gap-3.5">
+              {activeCareer.funciones.map((func) => (
+                <div key={func.title} className="bg-white/[0.04] border border-white/10 rounded-[20px] p-5">
+                  <h3 className="text-[17px] font-bold tracking-normal text-white mb-1.5">{func.title}</h3>
+                  <p className="text-[15px] leading-[1.55] text-gray-300">{func.desc}</p>
+                </div>
               ))}
             </div>
           </div>
-        </motion.div>
-      </section>
 
-      {/* SECTION 5: Perfil del Alumno & Requisitos */}
-      <section id="perfil-y-requisitos" className="py-16 bg-transparent border-b border-white/5 scroll-mt-20 relative z-10 text-left">
-        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-6 space-y-10">
-          
-          <div className="text-left flex flex-col items-start">
-            <span className="text-[10px] uppercase tracking-[0.25em] text-primary font-black block mb-2">IDENTIDAD ACADÉMICA & INGRESO</span>
-            <h3 className="text-2xl sm:text-4xl font-black italic text-white tracking-tighter text-left">
-              Perfil de Alumno & Requisitos
-            </h3>
-            <p className="text-gray-400 text-xs sm:text-sm font-light mt-2 leading-relaxed max-w-3xl text-left">
-              Analiza las cualidades formativas idóneas de ingreso, las destrezas de egreso y los requisitos de ingreso necesarios para ser admitido oficialmente en ICAAS:
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch pt-4 w-full">
-            
-            {/* Column 1: Perfiles de Ingreso & Egreso stacked */}
-            <div className="lg:col-span-7 flex flex-col gap-6">
-              
-              {/* Perfil de Ingreso Card */}
-              <motion.div 
-                initial={{ opacity: 0.35, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.1 }}
-                transition={{ duration: 0.7, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-                whileHover={{ y: -4 }}
-                className="bg-[#12151d]/40 rounded-[24px] border-2 border-white/15 p-8 flex-1 flex flex-col justify-between hover:border-white/30 transition-all duration-300 shadow-md text-left"
-              >
-                <div>
-                  <div className="flex justify-between items-center mb-6">
-                    <span className="bg-primary/10 text-primary text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-widest">PERFIL DE INGRESO</span>
-                    <div className="text-primary w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
-                      <Users size={16} />
-                    </div>
-                  </div>
-                  <h4 className="text-lg font-black text-white italic mb-3">¿Cuáles son las cualidades idóneas para ingresar?</h4>
-                  <p className="text-gray-300 font-light text-xs sm:text-sm leading-relaxed mb-4">{activeCareer.perfil.ingreso}</p>
-                </div>
-                <div className="pt-4 border-t border-white/5 text-left">
-                  <span className="text-[10px] uppercase tracking-wider text-gray-400 font-extrabold block">Ideal para jóvenes con vocación en Cancún</span>
-                </div>
-              </motion.div>
-
-              {/* Perfil de Egreso Card */}
-              <motion.div 
-                initial={{ opacity: 0.35, y: 10 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.1 }}
-                transition={{ duration: 0.7, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
-                whileHover={{ y: -4 }}
-                className="bg-[#12151d]/40 rounded-[24px] border-2 border-white/15 p-8 flex-1 flex flex-col justify-between hover:border-white/30 transition-all duration-300 shadow-md text-left"
-              >
-                <div>
-                  <div className="flex justify-between items-center mb-6">
-                    <span className="bg-primary/10 text-primary text-[10px] font-black px-2.5 py-1 rounded-full uppercase tracking-widest">PERFIL DE EGRESO</span>
-                    <div className="text-primary w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center">
-                      <GraduationCap size={16} />
-                    </div>
-                  </div>
-                  <h4 className="text-lg font-black text-white italic mb-3">¿Qué competencias profesionales dominarás al egresar?</h4>
-                  <p className="text-gray-300 font-light text-xs sm:text-sm leading-relaxed mb-4">{activeCareer.perfil.egreso}</p>
-                </div>
-                <div className="pt-4 border-t border-white/5 text-left">
-                  <span className="text-[10px] uppercase tracking-wider text-primary font-extrabold block">Listo para comenzar a ejercer con éxito en el ámbito laboral</span>
-                </div>
-              </motion.div>
-
-            </div>
-
-            {/* Column 2: Requisitos de Inscripción inside a gorgeous dark card / box (recuadro) */}
-            <motion.div 
-              id="requisitos" 
-              initial={{ opacity: 0.35, y: 10 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.8, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
-              whileHover={{ y: -4 }}
-              className="lg:col-span-5 bg-[#12151d]/85 text-white rounded-[32px] p-8 flex flex-col justify-between hover:shadow-xl border border-white/10 transition-all duration-350 shadow-md scroll-mt-20 text-left"
-            >
-              <div className="space-y-6">
-                <div className="flex justify-between items-center">
-                  <span className="bg-primary/20 text-primary text-[10px] font-black px-3.5 py-1.5 rounded-full uppercase tracking-widest border border-primary/25">REQUISITOS ADMISIÓN</span>
-                  <div className="text-primary w-8 h-8 rounded-lg bg-primary/25 flex items-center justify-center">
-                    <ShieldCheck size={18} />
-                  </div>
-                </div>
-                
-                <div>
-                  <h4 className="text-xl font-black italic tracking-tight mb-2 text-[#ee3e3a]">Expediente Escolar Requerido</h4>
-                  <p className="text-gray-300 text-xs font-light leading-relaxed">
-                    Para iniciar tu proceso de alta formal de matrícula regulada por el gobierno federal en ICAAS, es obligatorio conformar el siguiente expediente:
-                  </p>
-                </div>
-
-                <div className="space-y-2.5 pt-2">
-                  {activeCareer.requisitos.map((req, idx) => (
-                    <div key={idx} className="flex items-start gap-3 bg-white/5 p-3 rounded-xl border border-white/5 hover:bg-white/10 transition-colors text-left">
-                      <div className="w-5 h-5 bg-primary rounded-full flex items-center justify-center text-white shrink-0 mt-0.5">
-                        <Check size={10} className="stroke-[3]" />
-                      </div>
-                      <span className="text-xs font-bold text-gray-100 leading-snug">{req}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="mt-6 pt-5 border-t border-white/10 bg-white/5 -mx-8 -mb-8 p-6 rounded-b-[32px] flex gap-3 text-gray-200 text-left">
-                <AlertTriangle className="size-5 shrink-0 text-primary" />
-                <p className="text-xs leading-relaxed font-semibold">
-                  <span className="text-primary font-black uppercase tracking-wider block mb-0.5">Beneficio ICAAS</span>
-                  Recuerda tramitar tu Constancia Psicofísica clase 3. Obtén hasta un 15% de descuento directo en SkyMedik.
-                </p>
-              </div>
-            </motion.div>
-
+          <div id="plan-estudios" className="scroll-mt-24">
+            <span className={eyebrow}>Plan de estudios</span>
+            <h2 className={`${titulo} md:text-4xl md:leading-[1.1] mb-3 md:mb-3.5`}>Plan de estudios</h2>
+            <p className={introCorta}>Plan de ICAAS, centro de capacitación autorizado por la AFAC (Permiso F-213).</p>
+            <ol className="border-t border-white/10">
+              {activeCareer.planEstudios.map((materia, idx) => (
+                <li key={materia} className="flex gap-3.5 py-3 md:py-[13px] border-b border-white/10 text-[15px] md:text-base font-medium text-white">
+                  <span className="w-6 shrink-0 text-[13px] font-bold text-[#FF6B67] pt-0.5">{String(idx + 1).padStart(2, '0')}</span>
+                  {materia}
+                </li>
+              ))}
+            </ol>
           </div>
         </motion.div>
       </section>
 
-      {/* 4-Image Grid: Mockup de Cabina / Entrenador Sintético */}
-      <section id="infraestructura" className="py-16 bg-[#12151d]/10 border-b border-white/5 scroll-mt-20 relative z-10 text-left">
-        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-6">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-            <div className="space-y-3 max-w-2xl">
-              <span className="text-[10px] uppercase tracking-[0.25em] text-primary font-black block">INFRAESTRUCTURA DE ADIESTRAMIENTO</span>
-              <h2 className="text-2xl sm:text-4xl font-black italic text-white tracking-tighter">
-                {activeCareer.imagesGrid.title}
-              </h2>
-              <p className="text-gray-400 font-light text-xs sm:text-sm leading-relaxed">
-                {activeCareer.imagesGrid.description}
-              </p>
-            </div>
-            <div className="text-xs font-bold text-primary italic border border-primary/20 rounded-full px-4 py-1.5 bg-primary/10 w-fit shrink-0">
-              {activeCareer.imagesGrid.subtitle}
-            </div>
+      {/* Duración y modalidades */}
+      <section id="duracion-y-modalidades" className={seccion}>
+        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-5 md:px-6">
+          <div className="md:text-center">
+            <span className={eyebrow}>Duración y modalidades</span>
+            <h2 className={`${titulo} md:text-[44px] md:leading-[1.08] mb-3 md:mb-3.5`}>Elige tu horario</h2>
+            <p className={intro}>Dos modalidades para adaptarse a tus actividades.</p>
           </div>
-
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6">
-            {activeCareer.imagesGrid.images.map((img, idx) => (
-              <motion.button
-                type="button"
-                key={idx}
-                initial={{ opacity: 0.35, y: 15 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.1 }}
-                transition={{ duration: 0.6, delay: idx * 0.1, ease: [0.16, 1, 0.3, 1] }}
-                whileHover={{ y: -4 }}
-                onClick={() => setLightboxIndex(idx)}
-                aria-label={`Ampliar foto: ${img.alt}`}
-                className="aspect-square sm:aspect-4/3 rounded-2xl sm:rounded-3xl overflow-hidden relative group cursor-pointer border border-white/10 shadow-lg bg-[#12151d]/40 hover:border-white/25 transition-all duration-350 p-0"
-              >
-                <img
-                  src={img.thumb}
-                  alt={img.alt}
-                  width={640}
-                  height={640}
-                  className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              </motion.button>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-5">
+            {activeCareer.modalidades.map((mod) => (
+              <div key={mod.tipo} className={`${tarjeta} p-[22px] md:p-7`}>
+                <p className="text-[13px] font-bold uppercase tracking-[0.1em] text-[#FF6B67]">{mod.tipo}</p>
+                <p className="text-[28px] md:text-4xl font-extrabold tracking-tight text-white mt-1 mb-0.5">{mod.duracion}</p>
+                <p className="text-[15px] md:text-base font-semibold text-white mb-2.5 md:mb-3">{mod.horario}</p>
+                <p className="text-[15px] md:text-base leading-[1.55] text-gray-300">{mod.desc}</p>
+              </div>
             ))}
           </div>
         </motion.div>
       </section>
 
-      {/* SECTION 8: CTA a Whatsapp (Inscripciones directas) */}
-      <section id="cta-whatsapp" className="py-16 bg-[#12151d]/25 border-b border-white/5 text-center relative overflow-hidden relative z-10">
-        <div className="absolute inset-0 bg-transparent z-0 pointer-events-none" />
-        <motion.div {...cinematicFadeIn} className="relative z-10 max-w-4xl mx-auto px-6">
-          <span className="text-[10px] text-primary tracking-[0.3em] font-black uppercase mb-4 block">
-            ¡DESPEGA YA EN TU ADIESTRAMIENTO!
-          </span>
-          <h2 className="text-4xl sm:text-6xl font-black text-white italic tracking-tighter mb-6">
-            Inicia tu Inscripción de Forma Rápida
-          </h2>
-          <p className="text-gray-300 font-light text-sm sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
-            ¿Quieres solicitar información personalizada o agendar tu cita directa en nuestras instalaciones de Cancún? Chatea hoy mismo en WhatsApp y un asesor aeronáutico de ICAAS resolverá tus dudas e iniciará tu matrícula.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a
-              href={activeCareer.whatsapp}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-[#25D366] text-white px-10 py-5 rounded-2xl font-bold uppercase tracking-widest text-xs flex items-center justify-center gap-3 hover:bg-[#20ba59] transition-all shadow-xl hover:scale-105 duration-300"
-            >
-              <MessageSquare size={18} fill="currentColor" />
-              Quiero más información
-            </a>
+      {/* Perfil y requisitos */}
+      <section id="perfil-y-requisitos" className={seccion}>
+        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-5 md:px-6">
+          <span className={eyebrow}>Admisión</span>
+          <h2 className={`${titulo} md:text-[44px] md:leading-[1.08] mb-3 md:mb-3.5`}>Perfil y requisitos</h2>
+          <p className={intro}>Quién puede ingresar, qué sabrás hacer al terminar y qué documentos necesitas.</p>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 lg:gap-6 items-stretch">
+            <div className="lg:col-span-7 flex flex-col gap-3 lg:gap-5">
+              <div className={`${tarjeta} p-[22px] md:p-7 flex-1`}>
+                <h3 className="text-[19px] md:text-[21px] font-bold tracking-normal text-white mb-2 md:mb-2.5">Perfil de ingreso</h3>
+                <p className="text-[15px] md:text-base leading-[1.55] text-gray-300">{activeCareer.perfil.ingreso}</p>
+              </div>
+              <div className={`${tarjeta} p-[22px] md:p-7 flex-1`}>
+                <h3 className="text-[19px] md:text-[21px] font-bold tracking-normal text-white mb-2 md:mb-2.5">Perfil de egreso</h3>
+                <p className="text-[15px] md:text-base leading-[1.55] text-gray-300">{activeCareer.perfil.egreso}</p>
+              </div>
+            </div>
+
+            <div id="requisitos" className="lg:col-span-5 bg-[#161A25] border border-white/15 rounded-[20px] md:rounded-3xl p-[22px] md:p-7 scroll-mt-24">
+              <h3 className="text-[19px] md:text-[21px] font-bold tracking-normal text-white mb-1.5">Requisitos de inscripción</h3>
+              <p className="text-[15px] md:text-base text-gray-300 mb-3.5 md:mb-[18px]">Para inscribirte necesitas entregar:</p>
+              <ul className="flex flex-col gap-3 md:gap-3.5">
+                {activeCareer.requisitos.map((req) => (
+                  <li key={req} className="flex gap-3 text-[15px] md:text-base font-semibold leading-[1.45] text-white">
+                    <span className="size-[22px] shrink-0 rounded-full bg-primary flex items-center justify-center">
+                      <Check size={12} strokeWidth={4} />
+                    </span>
+                    {req}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-[18px] md:mt-5 px-4 py-3.5 rounded-[14px] bg-primary/[0.12] text-sm md:text-[15px] leading-normal text-gray-100">
+                <strong className="text-[#FF6B67]">Beneficio ICAAS:</strong> 15% de descuento en tu examen médico con SkyMedik.
+              </p>
+            </div>
           </div>
         </motion.div>
       </section>
 
-      {/* SECTION 9: FAQ específica */}
-      <section id="faq" className="py-16 bg-transparent scroll-mt-20 relative z-10">
-        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-6">
-          <div className="text-center mb-10">
-            <span className="text-[10px] uppercase tracking-[0.25em] text-primary font-black block mb-2">RESOLVIENDO TUS PREGUNTAS</span>
-            <h2 className="text-3xl sm:text-5xl font-black italic text-white tracking-tighter">
-              Preguntas Frecuentes
-            </h2>
-            <p className="text-gray-400 text-xs sm:text-sm font-light mt-3 leading-relaxed">
-              Encuentra respuestas inmediatas a las dudas recurrentes sobre la formación oficial de {activeCareer.title}:
-            </p>
+      {/* Instalaciones */}
+      <section id="infraestructura" className={seccion}>
+        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-5 md:px-6">
+          <span className={eyebrow}>Instalaciones</span>
+          <h2 className={`${titulo} md:text-[44px] md:leading-[1.08] mb-3 md:mb-3.5`}>{activeCareer.imagesGrid.title}</h2>
+          <p className={`${intro} max-w-[720px]`}>{activeCareer.imagesGrid.description}</p>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-x-3 gap-y-4 md:gap-5">
+            {activeCareer.imagesGrid.images.map((img, idx) => (
+              <button
+                type="button"
+                key={idx}
+                onClick={() => setLightboxIndex(idx)}
+                aria-label={`Ampliar foto: ${img.alt}`}
+                className="group text-left cursor-pointer p-0"
+              >
+                <span className="block aspect-[4/3] rounded-2xl md:rounded-[20px] overflow-hidden relative">
+                  <img
+                    src={img.thumb}
+                    alt={img.alt}
+                    width={640}
+                    height={480}
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                </span>
+                <span className="block mt-1.5 md:mt-2.5 text-[13px] md:text-[15px] font-semibold text-gray-300 leading-snug">{img.name}</span>
+              </button>
+            ))}
           </div>
-          
-          <div className="max-w-3xl mx-auto space-y-4">
+        </motion.div>
+      </section>
+
+      {/* Llamado a inscribirse */}
+      <section id="cta-whatsapp" className="py-16 md:py-24 bg-[#161A25] text-center relative">
+        <motion.div {...cinematicFadeIn} className="max-w-[680px] mx-auto px-5 md:px-6">
+          <h2 className={`${titulo} md:text-[44px] md:leading-[1.08] mb-3 md:mb-3.5`}>Inicia tu inscripción</h2>
+          <p className={intro}>
+            Pide informes o agenda una visita a nuestras instalaciones en Cancún. Un asesor de ICAAS resuelve tus dudas por WhatsApp.
+          </p>
+          <a
+            href={activeCareer.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 min-h-[52px] md:min-h-14 px-8 bg-[#25D366] hover:bg-[#20BD5A] text-white rounded-xl text-base font-bold transition-colors"
+          >
+            <MessageSquare size={20} fill="currentColor" />
+            Quiero más información
+          </a>
+        </motion.div>
+      </section>
+
+      {/* Preguntas frecuentes */}
+      <section id="faq" className={seccion}>
+        <motion.div {...cinematicFadeIn} className="max-w-3xl mx-auto px-5 md:px-6">
+          <h2 className={`${titulo} md:text-[44px] md:leading-[1.08] text-center mb-6 md:mb-8`}>Preguntas frecuentes</h2>
+          <div className="flex flex-col gap-2.5 md:gap-3">
             {activeCareer.faqs.map((faq, index) => (
-              <CareerFAQItem 
-                key={index} 
+              <CareerFAQItem
+                key={index}
                 question={faq.question}
                 answer={faq.answer}
                 isOpen={openFAQIndex === index}
@@ -738,42 +551,55 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         </motion.div>
       </section>
 
-      {/* Map Section */}
-      <section className="py-12 bg-transparent relative z-10">
-        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-6">
-          <div className="h-[350px] w-full relative overflow-hidden bg-[#12151d]/40 rounded-[28px] border border-white/5 shadow-xl">
-            <LazyMap 
+      {/* Mapa */}
+      <section className="pb-16 md:pb-24 relative">
+        <div className="max-w-5xl mx-auto px-5 md:px-6">
+          <div className="h-[260px] md:h-[350px] w-full relative overflow-hidden bg-[#12151d]/40 rounded-t-3xl md:rounded-[28px] md:shadow-xl">
+            <LazyMap
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.189569766952!2d-86.82772592534596!3d21.144863384260935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f4c2c0628287399%3A0x6339d1b6cf0728c3!2sPabell%C3%B3n%20Bonampak!5e0!3m2!1ses-419!2smx!4v1716934523910!5m2!1ses-419!2smx"
               className="w-full h-full grayscale-[0.8] contrast-[1.2] opacity-80 border-0"
             />
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 hidden md:block w-full max-w-sm">
-               <div className="bg-[#12151d]/95 backdrop-blur-xl p-8 rounded-[32px] border border-white/10 shadow-2xl text-white text-left">
-                  <span className="text-[10px] uppercase tracking-widest text-primary mb-2 block font-black">Nuestra Sede</span>
-                  <h3 className="text-2xl font-black text-white mb-4 italic">ICAAS</h3>
-                  <p className="text-[10px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
-                  <div className="flex flex-col gap-3">
-                    <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
-                      <Phone size={16} className="text-primary" />
-                      998 751 0172
-                    </a>
-                    <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
-                       <MapPin size={16} className="text-primary" />
-                       Pabellón Bonampak, Cancún
-                    </a>
-                    <a 
-                      href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="mt-2 flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white text-[10px] font-black uppercase tracking-wider py-3 px-5 rounded-full shadow-lg hover:scale-105 active:scale-[0.98] transition-all duration-300 border border-white/10 text-center"
-                    >
-                      <MapPin size={12} className="text-white" />
-                      Abrir en Google Maps
-                    </a>
-                  </div>
-               </div>
+              <div className="bg-[#12151d]/95 backdrop-blur-xl p-8 rounded-[28px] border border-white/10 shadow-2xl text-white text-left">
+                <span className="text-[13px] uppercase tracking-[0.1em] text-[#FF6B67] mb-2 block font-bold">Nuestra sede</span>
+                <h3 className="text-2xl font-extrabold tracking-tight text-white mb-4">ICAAS</h3>
+                <p className="text-sm text-gray-300 leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
+                <div className="flex flex-col gap-3">
+                  <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-bold text-[13px] tracking-wide hover:text-primary transition-colors">
+                    <Phone size={16} className="text-primary" />
+                    998 751 0172
+                  </a>
+                  <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-bold text-[13px] tracking-wide hover:text-primary transition-colors">
+                    <MapPin size={16} className="text-primary" />
+                    Pabellón Bonampak, Cancún
+                  </a>
+                  <a
+                    href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white text-sm font-bold min-h-11 px-5 rounded-xl transition-colors text-center"
+                  >
+                    <MapPin size={14} className="text-white" />
+                    Abrir en Google Maps
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
-        </motion.div>
+          <div className="md:hidden bg-[#161A25] text-white rounded-b-3xl p-[22px]">
+            <p className="text-[13px] font-bold uppercase tracking-[0.1em] text-[#FF6B67]">Nuestra sede</p>
+            <p className="mt-1.5 mb-4 text-[15px] leading-[1.55] text-gray-200">Pabellón Bonampak, Av. Sayil, Locales 205 y 206, Cancún, Q. Roo, CP 77500.</p>
+            <a
+              href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 min-h-12 bg-primary text-white rounded-xl font-bold text-[15px]"
+            >
+              <MapPin size={16} />
+              Abrir en Google Maps
+            </a>
+          </div>
+        </div>
       </section>
 
       {/* Lightbox Modal */}
@@ -842,19 +668,19 @@ interface CareerFAQItemProps {
 
 const CareerFAQItem: React.FC<CareerFAQItemProps> = ({ question, answer, isOpen, onToggle }) => {
   return (
-    <div className={`transition-all duration-300 rounded-2xl p-5 ${isOpen ? 'bg-[#161a25] text-white shadow-lg border border-white/10' : 'bg-[#12151d]/40 border border-white/5 hover:border-primary/20 hover:shadow-md'}`}>
+    <div className={`transition-colors duration-300 rounded-2xl p-[18px] md:px-[22px] md:py-5 ${isOpen ? 'bg-[#161A25] text-white border border-white/15' : 'bg-white/[0.04] border border-white/10 hover:border-primary/40'}`}>
       <button
         onClick={onToggle}
         aria-expanded={isOpen}
         className="w-full flex justify-between items-start text-left gap-3 group"
       >
-        <span className={`text-sm sm:text-base font-black leading-snug transition-colors ${isOpen ? 'text-white' : 'text-white/90 group-hover:text-primary'}`}>
+        <span className={`text-base md:text-[17px] font-semibold leading-[1.35] transition-colors ${isOpen ? 'text-white' : 'text-white group-hover:text-[#FF6B67]'}`}>
           {question}
         </span>
         <motion.span
           animate={{ rotate: isOpen ? 180 : 0 }}
           className={`flex-shrink-0 size-6 rounded-full border flex items-center justify-center transition-colors mt-0.5 ${
-            isOpen ? 'bg-primary border-primary text-white' : 'border-white/10 text-gray-400 group-hover:border-primary group-hover:text-primary'
+            isOpen ? 'bg-primary border-primary text-white' : 'border-white/20 text-gray-300 group-hover:border-primary group-hover:text-[#FF6B67]'
           }`}
         >
           <ChevronDown size={14} />
@@ -869,7 +695,7 @@ const CareerFAQItem: React.FC<CareerFAQItemProps> = ({ question, answer, isOpen,
             transition={{ duration: 0.25, ease: "easeInOut" }}
             className="overflow-hidden"
           >
-            <div className={`pt-4 text-sm font-light leading-relaxed whitespace-pre-line ${isOpen ? 'text-gray-300' : 'text-gray-450'}`}>
+            <div className="pt-2.5 text-[15px] md:text-base leading-[1.55] whitespace-pre-line text-gray-300">
               {answer}
             </div>
           </motion.div>
