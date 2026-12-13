@@ -359,7 +359,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
 
       {/* ¿Qué es? */}
       <section id="que-es" className={seccion}>
-        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-5 md:px-6 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-14 items-center">
+        <motion.div {...cinematicFadeIn} className="max-w-5xl mx-auto px-5 md:px-6 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-14 items-stretch">
           <div className="lg:col-span-7">
             <span className={eyebrow}>La profesión</span>
             <h2 className={`${titulo} md:text-[44px] md:leading-[1.08] mb-3 md:mb-3.5`}>{activeCareer.queEs.heading}</h2>
@@ -371,7 +371,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
               {activeCareer.importancia}
             </p>
           </div>
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 lg:h-full">
             <img
               src={activeCareer.queEs.imageSmall}
               srcSet={`${activeCareer.queEs.imageSmall} 960w, ${activeCareer.queEs.image} 1200w`}
@@ -379,7 +379,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
               width={1200}
               height={896}
               alt={activeCareer.queEs.heading.replace(/[¿?]/g, '')}
-              className="w-full h-auto object-cover rounded-3xl aspect-4/3"
+              className="w-full h-auto aspect-4/3 lg:aspect-auto lg:h-full object-cover rounded-3xl"
               loading="lazy"
               decoding="async"
             />
