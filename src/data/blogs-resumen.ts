@@ -24,6 +24,20 @@ export interface BlogResumen {
 
 export const BLOGS_RESUMEN: BlogResumen[] = [
   {
+    id: "1",
+    slug: "oficial-de-operaciones-aeronauticas-la-mente-maestra",
+    title: "Oficial de operaciones (despachador de vuelo): qué hace y cómo se estudia",
+    seoTitle: "Oficial de operaciones: qué hace y cómo se estudia | ICAAS",
+    seoDescription: "Qué hace un oficial de operaciones (despachador de vuelo), qué se estudia y qué pide la licencia AFAC. ¿Tienes dudas? Escríbenos por WhatsApp.",
+    keywords: "oficial de operaciones, despachador de vuelo, oficial de operaciones de aeronaves, licencia oficial de operaciones AFAC, estudiar oficial de operaciones Cancún, escuela de aviación Cancún",
+    excerpt: "Qué hace un oficial de operaciones o despachador de vuelo, qué materias se estudian, cómo son las 240 horas de práctica y qué pide la licencia AFAC. Explicado por el coordinador académico de ICAAS, escuela de aviación en Cancún.",
+    imageUrl: "/images/blog/oficial-de-operaciones-en-centro-de-despacho-analizando.webp",
+    thumbUrl: "/images/blog/oficial-de-operaciones-en-centro-de-despacho-analizando.webp",
+    date: "16 Dec 2026",
+    category: "Oficial de operaciones",
+    categories: ["Oficial de operaciones","Aviación","Requisitos","Licencia"],
+  },
+  {
     id: "0",
     slug: "guia-definitiva-para-ser-sobrecargo-en-mexico",
     title: "Cómo ser sobrecargo de aviación en México: requisitos y pasos",
@@ -231,20 +245,6 @@ export const BLOGS_RESUMEN: BlogResumen[] = [
     thumbUrl: "/images/blog/small/consultorio-medico-aeronautico-moderno-y-minimalista-con-vista.webp",
     date: "15 Jun 2026",
     category: "Examen Médico",
-    categories: undefined,
-  },
-  {
-    id: "1",
-    slug: "oficial-de-operaciones-aeronauticas-la-mente-maestra",
-    title: "Oficial de Operaciones Aeronáuticas: La mente maestra detrás de cada vuelo",
-    seoTitle: "Qué hace un oficial de operaciones (despachador) | ICAAS",
-    seoDescription: "Qué hace un oficial de operaciones o despachador de vuelo: planeación, meteorología, peso y balance y despacho. Estudia la carrera en Cancún.",
-    keywords: undefined,
-    excerpt: "La seguridad y eficiencia de un vuelo no dependen exclusivamente de la tripulación en cabina. Conoce el papel del Oficial de Operaciones Aeronáuticas (despachador de vuelo).",
-    imageUrl: "/images/blog/profesional-en-centro-de-control-de-operaciones-aereas.webp",
-    thumbUrl: "/images/blog/small/profesional-en-centro-de-control-de-operaciones-aereas.webp",
-    date: "09 Jun 2026",
-    category: "Oficial de operaciones",
     categories: undefined,
   }
 ];
