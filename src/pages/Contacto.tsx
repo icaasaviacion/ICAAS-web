@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { Mail, Phone, Send, CheckCircle2, MapPin, MessageSquare } from 'lucide-react';
+import { Mail, Phone, Send, CheckCircle2, MapPin, ChevronDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { OPCIONES_FORMULARIO } from '../data/opciones-formulario';
 import { LazyMap } from '../components/LazyMap';
@@ -94,140 +94,153 @@ export default function Contacto({ id }: { id: string }) {
     }
   };
 
-  return (
-    <div id={id} className="pt-28 md:pt-36 pb-20 bg-gradient-to-b from-[#0F1115] via-[#161922] to-[#0A0B0D] min-h-screen text-white relative overflow-hidden flex flex-col justify-center">
-      
-      {/* Background visual elements */}
-      <div className="absolute top-0 right-0 w-[450px] h-[450px] bg-primary/10 rounded-full blur-[140px] pointer-events-none" />
-      <div className="absolute bottom-20 left-0 w-[350px] h-[350px] bg-[#1877F2]/5 rounded-full blur-[110px] pointer-events-none" />
+  const etiqueta = 'text-sm font-semibold text-gray-200';
+  const campo = 'w-full min-h-[52px] bg-[#161A25] border border-white/20 rounded-xl px-3.5 text-base text-white placeholder-gray-400 focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/25 transition-colors';
 
-      <div className="max-w-7xl mx-auto px-6 w-full relative z-10">
-        <div className="text-center mb-12 sm:mb-16 flex flex-col items-center">
-          <div className="flex items-center justify-center gap-2 mb-4 bg-primary/10 text-primary border border-primary/15 rounded-full px-4 py-1.5 w-fit mx-auto">
-            <MessageSquare size={14} className="text-primary" />
-            <span className="text-[11px] font-black uppercase tracking-[0.2em]">Centro de Atención y Matrícula</span>
-          </div>
-          <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tighter leading-none mb-6">
-            Escríbenos <span className="text-primary italic">& Despega.</span>
+  return (
+    <div id={id} className="pt-28 md:pt-[152px] pb-16 md:pb-24 bg-[#0F1115] min-h-screen text-white relative overflow-hidden">
+      <div className="max-w-5xl mx-auto px-5 md:px-6 w-full relative">
+        <div className="text-center mb-8 md:mb-12 flex flex-col items-center">
+          <span className="mb-4 px-3.5 py-1.5 rounded-full border border-primary/35 bg-primary/[0.12] text-[#FF6B67] text-xs font-bold uppercase tracking-[0.12em]">
+            Informes e inscripciones
+          </span>
+          <h1 className="text-[38px] sm:text-5xl md:text-6xl leading-[1.05] font-extrabold tracking-tight uppercase text-white mb-3.5">
+            Escríbenos y <span className="text-primary">despega</span>
           </h1>
-          <p className="text-gray-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+          <p className="text-[17px] md:text-[19px] leading-[1.55] text-gray-300 max-w-2xl">
             ¿Tienes dudas sobre los costos, inscripciones o fechas de inicio? Llena el formulario o agenda una visita a nuestras instalaciones en Cancún.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 md:gap-8">
-           <div className="lg:col-span-1 flex flex-col gap-4 md:gap-5">
-              <ContactInfoCard 
-                icon={<Phone className="text-primary size-5" />}
-                title="Llámanos / WhatsApp"
-                detail="998 751 0172"
-                sub="Todos los días, 8:00 a 18:00"
-                href="https://wa.me/529987510172"
-              />
-              <ContactInfoCard 
-                icon={<Mail className="text-primary size-5" />}
-                title="Escríbenos"
-                detail="hola@vuela-caas.com"
-                sub="Te respondemos en horario de atención"
-                href="mailto:hola@vuela-caas.com"
-              />
-              <ContactInfoCard 
-                icon={<MapPin className="text-primary size-5" />}
-                title="Visítanos"
-                detail="Pabellón Bonampak"
-                sub="Lunes a viernes, 8:00 a 15:00"
-                href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
-              />
-           </div>
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 md:gap-6 items-start">
+          <div className="lg:col-span-1 flex flex-col gap-2.5 md:gap-3.5">
+            <ContactInfoCard
+              icon={<Phone className="text-[#FF6B67] size-5" />}
+              title="Llámanos / WhatsApp"
+              detail="998 751 0172"
+              sub="Todos los días, 8:00 a 18:00"
+              href="https://wa.me/529987510172"
+            />
+            <ContactInfoCard
+              icon={<Mail className="text-[#FF6B67] size-5" />}
+              title="Escríbenos"
+              detail="hola@vuela-caas.com"
+              sub="Te respondemos en horario de atención"
+              href="mailto:hola@vuela-caas.com"
+            />
+            <ContactInfoCard
+              icon={<MapPin className="text-[#FF6B67] size-5" />}
+              title="Visítanos"
+              detail="Pabellón Bonampak"
+              sub="Lunes a viernes, 8:00 a 15:00"
+              href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
+            />
+          </div>
 
-           <div className="lg:col-span-2 bg-[#12151d]/40 p-6 md:p-10 rounded-[30px] md:rounded-[40px] shadow-md border-2 border-white/15">
-              <h3 className="text-2xl font-black mb-8 italic text-center text-white">Inicia tu Solicitud</h3>
-              {submitSuccess ? (
-                <div className="bg-primary/10 border border-primary/20 text-primary p-8 rounded-3xl text-center">
-                  <CheckCircle2 size={48} className="mx-auto mb-4 text-primary" />
-                  <h4 className="text-2xl font-black mb-2 tracking-tight">¡Solicitud Enviada!</h4>
-                  <p className="font-light text-sm">Te contactaremos en nuestro horario de atención (WhatsApp todos los días de 8:00 a 18:00).</p>
+          <div className="lg:col-span-2 bg-white/[0.04] border border-white/[0.12] rounded-3xl px-5 py-6 md:p-9">
+            <h2 className="text-[22px] md:text-2xl font-extrabold tracking-tight text-white mb-5 md:mb-6">Inicia tu solicitud</h2>
+            {submitSuccess ? (
+              <div className="bg-primary/10 border border-primary/25 p-8 rounded-2xl text-center">
+                <CheckCircle2 size={48} className="mx-auto mb-4 text-[#FF6B67]" />
+                <p className="text-2xl font-extrabold tracking-tight text-white mb-2">¡Solicitud enviada!</p>
+                <p className="text-[15px] text-gray-200">Te contactaremos en nuestro horario de atención (WhatsApp todos los días de 8:00 a 18:00).</p>
+              </div>
+            ) : (
+              <form className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-[18px]" onSubmit={handleFormSubmit}>
+                <div className="flex flex-col gap-1.5">
+                  <label htmlFor="contacto-nombre" className={etiqueta}>Nombre completo *</label>
+                  <input type="text" id="contacto-nombre" name="nombre" autoComplete="name" placeholder="Ej. Juan Pérez" className={campo} required />
                 </div>
-              ) : (
-                <form className="grid grid-cols-1 md:grid-cols-2 gap-5" onSubmit={handleFormSubmit}>
-                    <div className="flex flex-col gap-1.5 md:col-span-1">
-                       <label htmlFor="contacto-nombre" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Nombre Completo *</label>
-                       <input type="text" id="contacto-nombre" name="nombre" autoComplete="name" placeholder="Ej. Juan Pérez" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
-                    </div>
-                    <div className="flex flex-col gap-1.5 md:col-span-1">
-                       <label htmlFor="contacto-correo" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Correo Electrónico *</label>
-                       <input type="email" id="contacto-correo" name="correo" autoComplete="email" placeholder="juan@ejemplo.com" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
-                    </div>
-                    <div className="flex flex-col gap-1.5 md:col-span-1">
-                       <label htmlFor="contacto-celular" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Celular / WhatsApp *</label>
-                       <input type="tel" id="contacto-celular" name="celular" autoComplete="tel" placeholder="998 000 0000" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" required />
-                    </div>
-                    <div className="flex flex-col gap-1.5 md:col-span-1">
-                       <label htmlFor="contacto-curso" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Carrera o Curso *</label>
-                       <select id="contacto-curso" name="curso" className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base appearance-none text-white focus:outline-none focus:border-primary transition-colors cursor-pointer" required defaultValue="">
-                          <option value="" disabled className="text-gray-500">Selecciona una opción</option>
-                          {OPCIONES_FORMULARIO.map((g) => (
-                            <optgroup key={g.grupo} label={g.grupo} className="bg-[#161a25] text-white font-bold">
-                              {g.opciones.map((o) => (
-                                <option key={o} value={o} className="font-normal">{o}</option>
-                              ))}
-                            </optgroup>
+                <div className="flex flex-col gap-1.5">
+                  <label htmlFor="contacto-correo" className={etiqueta}>Correo electrónico *</label>
+                  <input type="email" id="contacto-correo" name="correo" autoComplete="email" placeholder="juan@ejemplo.com" className={campo} required />
+                </div>
+                <div className="flex flex-col gap-1.5">
+                  <label htmlFor="contacto-celular" className={etiqueta}>Celular / WhatsApp *</label>
+                  <input type="tel" id="contacto-celular" name="celular" autoComplete="tel" placeholder="998 000 0000" className={campo} required />
+                </div>
+                <div className="flex flex-col gap-1.5">
+                  <label htmlFor="contacto-curso" className={etiqueta}>Carrera o curso *</label>
+                  <div className="relative">
+                    <select id="contacto-curso" name="curso" className={`${campo} appearance-none pr-10 cursor-pointer`} required defaultValue="">
+                      <option value="" disabled>Selecciona una opción</option>
+                      {OPCIONES_FORMULARIO.map((g) => (
+                        <optgroup key={g.grupo} label={g.grupo} className="bg-[#161A25] text-white">
+                          {g.opciones.map((o) => (
+                            <option key={o} value={o}>{o}</option>
                           ))}
-                       </select>
-                    </div>
-                    <div className="flex flex-col gap-1.5 md:col-span-2">
-                       <label htmlFor="contacto-mensaje" className="text-[11px] font-black text-gray-400 tracking-widest uppercase px-1">Mensaje Adicional</label>
-                       <textarea id="contacto-mensaje" name="mensaje" rows={3} placeholder="Cuéntanos tus dudas..." className="bg-[#161a25]/65 border border-white/10 rounded-xl px-4 py-3.5 text-base text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors resize-none" />
-                    </div>
-                    <div className="md:col-span-2">
-                       <p className="text-xs text-gray-400 font-light text-center mb-2">
-                         Al enviar tus datos aceptas nuestro <Link to="/aviso-de-privacidad" className="text-primary font-bold hover:underline">aviso de privacidad</Link>.
-                       </p>
-                       <button type="submit" disabled={isSubmitting} className="w-full bg-primary text-white py-4 rounded-xl font-black text-xs uppercase tracking-[0.2em] shadow-lg shadow-primary/20 hover:scale-[1.01] transition-transform disabled:opacity-70 disabled:hover:scale-100 flex items-center justify-center gap-2 mt-2">
-                          {isSubmitting ? 'Procesando...' : (
-                            <>Enviar Solicitud <Send size={14} /></>
-                          )}
-                       </button>
-                    </div>
-                 </form>
-              )}
-           </div>
+                        </optgroup>
+                      ))}
+                    </select>
+                    <ChevronDown size={18} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-300 pointer-events-none" />
+                  </div>
+                </div>
+                <div className="flex flex-col gap-1.5 md:col-span-2">
+                  <label htmlFor="contacto-mensaje" className={etiqueta}>Mensaje (opcional)</label>
+                  <textarea id="contacto-mensaje" name="mensaje" rows={3} placeholder="Cuéntanos tus dudas..." className={`${campo} py-3 resize-none`} />
+                </div>
+                <div className="md:col-span-2">
+                  <p className="text-sm leading-normal text-gray-300 mb-3.5">
+                    Al enviar tus datos aceptas nuestro <Link to="/aviso-de-privacidad" className="text-[#FF6B67] font-semibold hover:underline">aviso de privacidad</Link>.
+                  </p>
+                  <button type="submit" disabled={isSubmitting} className="w-full min-h-[54px] bg-primary hover:bg-primary/90 text-white rounded-xl font-bold text-base transition-colors disabled:opacity-70 flex items-center justify-center gap-2">
+                    {isSubmitting ? 'Enviando...' : (
+                      <>Enviar solicitud <Send size={16} /></>
+                    )}
+                  </button>
+                </div>
+              </form>
+            )}
+          </div>
         </div>
 
-        {/* Map Section */}
-        <div className="mt-16 w-full relative z-10">
-           <div className="h-[350px] w-full relative overflow-hidden bg-[#12151d]/40 rounded-[28px] border border-white/5 shadow-xl">
-             <LazyMap 
-               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.189569766952!2d-86.82772592534596!3d21.144863384260935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f4c2c0628287399%3A0x6339d1b6cf0728c3!2sPabell%C3%B3n%20Bonampak!5e0!3m2!1ses-419!2smx!4v1716934523910!5m2!1ses-419!2smx"
-               className="w-full h-full grayscale-[0.8] contrast-[1.2] opacity-80 border-0"
-             />
-             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 hidden md:block w-full max-w-sm">
-                <div className="bg-[#12151d]/95 backdrop-blur-xl p-8 rounded-[32px] border border-white/10 shadow-2xl text-white text-left">
-                   <span className="text-[10px] uppercase tracking-widest text-primary mb-2 block font-black">Nuestra Sede</span>
-                   <h3 className="text-2xl font-black text-white mb-4 italic">ICAAS</h3>
-                   <p className="text-[10px] text-gray-400 font-light leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
-                   <div className="flex flex-col gap-3">
-                     <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
-                       <Phone size={16} className="text-primary" />
-                       998 751 0172
-                     </a>
-                     <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-black text-[10px] tracking-widest uppercase hover:text-primary transition-colors">
-                        <MapPin size={16} className="text-primary" />
-                        Pabellón Bonampak, Cancún
-                     </a>
-                     <a 
-                       href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" 
-                       target="_blank" 
-                       rel="noopener noreferrer"
-                       className="mt-2 flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white text-[10px] font-black uppercase tracking-wider py-3 px-5 rounded-full shadow-lg hover:scale-105 active:scale-[0.98] transition-all duration-300 border border-white/10 text-center"
-                     >
-                       <MapPin size={12} className="text-white" />
-                       Abrir en Google Maps
-                     </a>
-                   </div>
+        {/* Mapa */}
+        <div className="mt-12 md:mt-16 w-full relative">
+          <div className="h-[260px] md:h-[350px] w-full relative overflow-hidden bg-[#12151d]/40 rounded-t-3xl md:rounded-[28px] md:shadow-xl">
+            <LazyMap
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.189569766952!2d-86.82772592534596!3d21.144863384260935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f4c2c0628287399%3A0x6339d1b6cf0728c3!2sPabell%C3%B3n%20Bonampak!5e0!3m2!1ses-419!2smx!4v1716934523910!5m2!1ses-419!2smx"
+              className="w-full h-full grayscale-[0.8] contrast-[1.2] opacity-80 border-0"
+            />
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-10 hidden md:block w-full max-w-sm">
+              <div className="bg-[#12151d]/95 backdrop-blur-xl p-8 rounded-[28px] border border-white/10 shadow-2xl text-white text-left">
+                <span className="text-[13px] uppercase tracking-[0.1em] text-[#FF6B67] mb-2 block font-bold">Nuestra sede</span>
+                <h3 className="text-2xl font-extrabold tracking-tight text-white mb-4">ICAAS</h3>
+                <p className="text-sm text-gray-300 leading-relaxed mb-6">Ubicados en Pabellón Bonampak, Av. Sayil, Manzana 5, Lote 2, Locales 205 y 206, Supermanzana 6, Cancún, Quintana Roo.</p>
+                <div className="flex flex-col gap-3">
+                  <a href="https://wa.me/529987510172" className="flex items-center gap-3 text-white font-bold text-[13px] tracking-wide hover:text-primary transition-colors">
+                    <Phone size={16} className="text-primary" />
+                    998 751 0172
+                  </a>
+                  <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white font-bold text-[13px] tracking-wide hover:text-primary transition-colors">
+                    <MapPin size={16} className="text-primary" />
+                    Pabellón Bonampak, Cancún
+                  </a>
+                  <a
+                    href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 flex items-center justify-center gap-2 bg-primary hover:bg-primary/90 text-white text-sm font-bold min-h-11 px-5 rounded-xl transition-colors text-center"
+                  >
+                    <MapPin size={14} className="text-white" />
+                    Abrir en Google Maps
+                  </a>
                 </div>
-             </div>
-           </div>
+              </div>
+            </div>
+          </div>
+          <div className="md:hidden bg-[#161A25] text-white rounded-b-3xl p-[22px]">
+            <p className="text-[13px] font-bold uppercase tracking-[0.1em] text-[#FF6B67]">Nuestra sede</p>
+            <p className="mt-1.5 mb-4 text-[15px] leading-[1.55] text-gray-200">Pabellón Bonampak, Av. Sayil, Locales 205 y 206, Cancún, Q. Roo, CP 77500.</p>
+            <a
+              href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 min-h-12 bg-primary text-white rounded-xl font-bold text-[15px]"
+            >
+              <MapPin size={16} />
+              Abrir en Google Maps
+            </a>
+          </div>
         </div>
 
       </div>
@@ -237,15 +250,15 @@ export default function Contacto({ id }: { id: string }) {
 
 function ContactInfoCard({ icon, title, detail, sub, href }: { icon: React.ReactNode, title: string, detail: string, sub: string, href?: string }) {
   const content = (
-    <div className="bg-[#12151d]/60 p-4 lg:p-5 rounded-2xl md:rounded-3xl flex gap-3 lg:gap-4 items-center shadow-lg border-2 border-white/15 hover:border-primary/50 transition-all group h-full">
-       <div className="size-10 lg:size-11 bg-white/5 rounded-xl flex items-center justify-center shrink-0 group-hover:bg-primary/10 transition-colors">
-          {icon}
-       </div>
-       <div className="text-left">
-          <h4 className="text-[10px] uppercase tracking-widest font-black text-gray-400 mb-0.5">{title}</h4>
-          <p className="text-xs lg:text-sm font-bold text-white leading-tight mb-0.5 group-hover:text-primary transition-colors">{detail}</p>
-          <p className="text-[11px] text-gray-400 leading-tight">{sub}</p>
-       </div>
+    <div className="bg-white/[0.04] px-[18px] py-4 md:px-[22px] md:py-5 rounded-[20px] flex gap-3.5 items-center border border-white/[0.12] hover:border-primary/50 transition-colors group h-full">
+      <div className="size-11 bg-primary/[0.12] rounded-xl flex items-center justify-center shrink-0">
+        {icon}
+      </div>
+      <div className="text-left">
+        <h3 className="text-[13px] md:text-sm font-semibold tracking-normal text-gray-300">{title}</h3>
+        <p className="text-[17px] md:text-lg font-extrabold tracking-tight text-white leading-snug my-0.5 group-hover:text-[#FF6B67] transition-colors">{detail}</p>
+        <p className="text-sm text-gray-300 leading-snug">{sub}</p>
+      </div>
     </div>
   );
 

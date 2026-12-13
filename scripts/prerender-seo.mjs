@@ -283,7 +283,7 @@ const PAGES = [
     title: 'Contacto e Inscripciones | Escuela de Aviación ICAAS Cancún',
     description:
       'Ponte en contacto con ICAAS Aviación. Inicia tu proceso de inscripción para Sobrecargo u Oficial de Operaciones en Cancún. Llámanos o envíanos un mensaje.',
-    body: `<h1>Escríbenos &amp; Despega.</h1>
+    body: `<h1>Escríbenos y despega</h1>
 <p>¿Tienes dudas sobre los costos, inscripciones o fechas de inicio? Escríbenos o agenda una cita en nuestras instalaciones de Cancún.</p>`,
   },
   {
