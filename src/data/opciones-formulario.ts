@@ -11,8 +11,4 @@ export const OPCIONES_FORMULARIO: { grupo: string; opciones: string[] }[] = [
     grupo: 'Cursos y experiencias',
     opciones: ['Sobrecargo Ejecutivo VIP', 'Entrenador sintético de vuelo', 'Simulador de realidad virtual'],
   },
-  {
-    grupo: 'Próximamente (lista de espera)',
-    opciones: ['Introducción al A320', 'CRM', 'CFIT', 'ALAR'],
-  },
 ];

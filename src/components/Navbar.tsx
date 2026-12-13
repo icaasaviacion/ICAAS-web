@@ -93,7 +93,7 @@ export default function Navbar({ id }: { id: string }) {
   const navLinks = [
     { name: 'Inicio', id: 'inicio', path: '/' },
     { 
-      name: 'Oferta Académica', 
+      name: 'Oferta académica', 
       id: 'oferta', 
       path: '#carreras',
       subItems: [
@@ -110,6 +110,9 @@ export default function Navbar({ id }: { id: string }) {
     { name: 'Contacto', id: 'contacto', path: '/contacto' },
     { name: 'Blog', id: 'blog', path: '/blog' },
   ];
+
+  // Con el menú de celular abierto, la barra se ve blanca como al bajar por la página
+  const solid = isScrolled || isOpen;
 
   const isBlogOpen = currentPath.startsWith('/blog/') && currentPath.length > 6 || currentPath.startsWith('/blog') && new URLSearchParams(location.search).has('id');
 
@@ -135,10 +138,10 @@ export default function Navbar({ id }: { id: string }) {
         }`}
       >
       <div 
-        className={`w-full flex justify-between items-center px-5 py-1.5 rounded-2xl transition-all duration-500 border ${
-          isScrolled 
-            ? 'bg-white/80 backdrop-blur-xl border-gray-200 shadow-2xl scale-100' 
-            : 'bg-white/10 backdrop-blur-md border-white/10 shadow-lg scale-[1.02]'
+        className={`w-full flex justify-between items-center pl-4 pr-2.5 py-2 rounded-2xl transition-all duration-500 border ${
+          solid 
+            ? 'bg-white/90 backdrop-blur-xl border-gray-200 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.2)]' 
+            : 'bg-black/35 backdrop-blur-md border-white/15 shadow-lg'
         }`}
       >
         <a 
@@ -149,18 +152,18 @@ export default function Navbar({ id }: { id: string }) {
           <img 
             src={logoImg} 
             alt="ICAAS Logo" 
-            className="w-10 h-10 lg:w-14 lg:h-14 object-contain group-hover:scale-110 transition-transform"
+            className="w-10 h-10 lg:w-[52px] lg:h-[52px] object-contain"
             fetchPriority="high"
             decoding="async"
           />
-          <div className="leading-none">
-            <p className={`font-black tracking-tighter text-sm lg:text-base uppercase transition-colors ${isScrolled ? 'text-secondary' : 'text-white'}`}>ICAAS</p>
-            <p className="text-[7px] lg:text-[8px] text-gray-400 tracking-[0.2em] lg:tracking-[0.3em] font-bold uppercase">Escuela de aviación</p>
+          <div className="leading-tight md:hidden lg:block">
+            <p className={`font-black tracking-tight text-base lg:text-lg uppercase transition-colors ${solid ? 'text-secondary' : 'text-white'}`}>ICAAS</p>
+            <p className={`text-[11px] tracking-[0.06em] font-semibold uppercase ${solid ? 'text-gray-600' : 'text-white/80'}`}>Escuela de aviación</p>
           </div>
         </a>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-4 lg:gap-8">
+        <div className="hidden md:flex items-center gap-4 lg:gap-7">
           {navLinks.map((link) => {
             const isActive = activeSection === link.id;
             const hasSubItems = link.subItems && link.subItems.length > 0;
@@ -175,16 +178,16 @@ export default function Navbar({ id }: { id: string }) {
                 <a
                   href={link.path}
                    onClick={(e) => handleLinkClick(e, link.path)}
-                  className={`text-[8px] lg:text-[9px] uppercase tracking-[0.2em] font-black transition-all hover:text-primary flex items-center gap-1 py-2 ${
-                    isActive 
-                      ? 'text-primary' 
-                      : isScrolled 
-                        ? 'text-secondary/60' 
-                        : 'text-white/70 hover:text-white'
+                  className={`text-sm lg:text-[15px] font-semibold transition-colors flex items-center gap-1 min-h-11 ${
+                    isActive
+                      ? `shadow-[inset_0_-2px_0_#EE3E3A] ${solid ? 'text-primary-dark' : 'text-white'}`
+                      : solid
+                        ? 'text-gray-700 hover:text-primary-dark'
+                        : 'text-white/85 hover:text-white'
                   }`}
                 >
                   {link.name}
-                  {hasSubItems && <ChevronDown size={10} className="group-hover/item:rotate-180 transition-transform" />}
+                  {hasSubItems && <ChevronDown size={16} className="group-hover/item:rotate-180 transition-transform" />}
                 </a>
 
                 {hasSubItems && (
@@ -194,14 +197,14 @@ export default function Navbar({ id }: { id: string }) {
                         initial={{ opacity: 0, y: 10, scale: 0.95 }}
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: 10, scale: 0.95 }}
-                        className="absolute top-full left-1/2 -translate-x-1/2 bg-white rounded-2xl shadow-2xl border border-gray-100 min-w-[180px] p-2"
+                        className="absolute top-full left-1/2 -translate-x-1/2 bg-white rounded-2xl shadow-2xl border border-gray-100 min-w-[260px] p-2"
                       >
                          {link.subItems.map((subItem) => (
                            <a
                              key={subItem.path}
                              href={subItem.path}
                              onClick={(e) => handleLinkClick(e, subItem.path)}
-                             className="block px-4 py-3 text-[9px] lg:text-[10px] font-black uppercase tracking-widest text-secondary hover:bg-neutral hover:text-primary rounded-xl transition-all"
+                             className="flex items-center min-h-11 px-3.5 text-[15px] font-semibold text-secondary hover:bg-neutral hover:text-primary-dark rounded-[10px] transition-colors whitespace-nowrap"
                            >
                               {subItem.name}
                            </a>
@@ -217,7 +220,7 @@ export default function Navbar({ id }: { id: string }) {
             href="https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n."
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-primary text-white px-3 py-2 lg:px-5 lg:py-2 rounded text-[8px] lg:text-[9px] font-black uppercase tracking-[0.2em] hover:bg-secondary transition-all shadow-lg shadow-primary/20"
+            className="bg-primary text-white inline-flex items-center min-h-11 px-4 lg:px-5 rounded-xl text-sm lg:text-[15px] font-bold hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20"
           >
             Inscríbete
           </a>
@@ -225,9 +228,10 @@ export default function Navbar({ id }: { id: string }) {
 
         {/* Mobile Toggle */}
         <button
-          className={`md:hidden ${isScrolled ? 'text-secondary' : 'text-white'}`}
+          className={`md:hidden size-11 flex items-center justify-center rounded-xl ${solid ? 'text-secondary bg-neutral' : 'text-white bg-white/10'}`}
           onClick={() => setIsOpen(!isOpen)}
-          aria-label="Toggle menu"
+          aria-label={isOpen ? 'Cerrar menú' : 'Abrir menú'}
+          aria-expanded={isOpen}
         >
           {isOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -240,7 +244,7 @@ export default function Navbar({ id }: { id: string }) {
             initial={{ opacity: 0, y: 10, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.95 }}
-            className="absolute top-full mt-4 right-0 w-[80%] max-w-[280px] bg-white rounded-3xl shadow-2xl p-6 flex flex-col gap-2 md:hidden border border-gray-100 max-h-[80vh] overflow-y-auto"
+            className="absolute top-full mt-3 inset-x-0 bg-white rounded-[20px] shadow-2xl px-5 pt-2 pb-5 flex flex-col md:hidden border border-gray-100 max-h-[80vh] overflow-y-auto"
           >
             {navLinks.map((link) => {
               const isActive = activeSection === link.id;
@@ -250,14 +254,14 @@ export default function Navbar({ id }: { id: string }) {
                 <div key={link.path} className="flex flex-col">
                   {hasSubItems ? (
                     <button
-                      className={`text-sm font-black uppercase tracking-widest transition-colors py-3 border-b border-gray-50 flex justify-between items-center w-full text-left ${
-                        isActive ? 'text-primary' : 'text-secondary hover:text-primary'
+                      className={`text-[17px] font-semibold transition-colors min-h-[52px] border-b border-gray-100 flex justify-between items-center w-full text-left ${
+                        isActive ? 'text-primary-dark font-bold' : 'text-secondary hover:text-primary-dark'
                       }`}
                       onClick={() => setMobileExpanded(mobileExpanded === link.id ? null : link.id)}
                     >
                       {link.name}
                       <ChevronDown 
-                        size={16} 
+                        size={20}
                         className={`transition-transform duration-300 ${mobileExpanded === link.id ? 'rotate-180' : ''}`} 
                       />
                     </button>
@@ -265,8 +269,8 @@ export default function Navbar({ id }: { id: string }) {
                     <a
                       href={link.path}
                       onClick={(e) => handleLinkClick(e, link.path)}
-                      className={`text-sm font-black uppercase tracking-widest transition-colors py-3 border-b border-gray-50 flex justify-between items-center ${
-                        isActive ? 'text-primary' : 'text-secondary hover:text-primary'
+                      className={`text-[17px] font-semibold transition-colors min-h-[52px] border-b border-gray-100 flex justify-between items-center ${
+                        isActive ? 'text-primary-dark font-bold' : 'text-secondary hover:text-primary-dark'
                       }`}
                     >
                       {link.name}
@@ -279,15 +283,15 @@ export default function Navbar({ id }: { id: string }) {
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: 'auto', opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
-                        className="overflow-hidden bg-neutral/30 rounded-xl px-4 mt-1"
+                        className="overflow-hidden pl-3.5 border-b border-gray-100"
                       >
-                        <div className="flex flex-col gap-1 py-3">
+                        <div className="flex flex-col py-1">
                            {link.subItems.map((subItem) => (
                              <a
                                key={subItem.path}
                                href={subItem.path}
                                onClick={(e) => handleLinkClick(e, subItem.path)}
-                               className="text-xs font-bold uppercase tracking-widest text-gray-500 py-2.5 hover:text-primary transition-colors border-b border-gray-100 last:border-0"
+                               className="flex items-center min-h-11 text-[15px] font-medium text-gray-700 hover:text-primary-dark transition-colors"
                              >
                                 {subItem.name}
                              </a>
@@ -303,10 +307,10 @@ export default function Navbar({ id }: { id: string }) {
               href="https://wa.me/529987510172?text=Hola,%20quisiera%20solicitar%20informaci%C3%B3n."
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-primary text-white px-6 py-4 rounded-2xl text-center font-black uppercase tracking-widest text-[10px] shadow-primary-glow mt-2"
+              className="bg-primary text-white min-h-[52px] flex items-center justify-center rounded-xl font-bold text-base mt-3"
               onClick={() => setIsOpen(false)}
             >
-              Inscríbete hoy
+              Inscríbete por WhatsApp
             </a>
           </motion.div>
         )}
