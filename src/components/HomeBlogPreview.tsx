@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, Calendar, Tag } from 'lucide-react';
+import { fechaCorta } from '../lib/fecha';
 import { BLOGS_RESUMEN } from '../data/blogs-resumen';
 
 /** Últimos artículos del blog para la página de inicio (la lista completa vive en /blog). */
@@ -49,7 +50,7 @@ export default function HomeBlogPreview({ count = 3 }: { count?: number }) {
               </div>
               <div className="p-8 flex flex-col flex-grow">
                 <div className="text-[11px] font-bold text-gray-500 uppercase tracking-widest mb-3 flex items-center gap-1.5">
-                  <Calendar size={12} className="text-primary" /> {blog.date}
+                  <Calendar size={12} className="text-primary" /> {fechaCorta(blog.date)}
                 </div>
                 <h3 className="text-xl font-black leading-snug mb-4 text-secondary group-hover:text-primary transition-colors">
                   {blog.title}
