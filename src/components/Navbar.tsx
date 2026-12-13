@@ -112,7 +112,7 @@ export default function Navbar({ id }: { id: string }) {
   ];
 
   // Con el menú de celular abierto, la barra se ve blanca como al bajar por la página
-  const solid = solid || isOpen;
+  const solid = isScrolled || isOpen;
 
   const isBlogOpen = currentPath.startsWith('/blog/') && currentPath.length > 6 || currentPath.startsWith('/blog') && new URLSearchParams(location.search).has('id');
 
