@@ -3,6 +3,7 @@
 
 @theme {
   --color-primary: #EE3E3A;
+  --color-primary-dark: #D42F2B; /* rojo para texto pequeño sobre fondo claro (contraste AA) */
   --color-secondary: #0A0A0A;
   --color-tertiary: #007AFF;
   --color-neutral: #F5F7F9;
@@ -24,6 +25,10 @@
   }
   .tag-label {
     @apply text-[10px] uppercase tracking-[0.3em] font-bold text-gray-400;
+  }
+  /* Etiqueta pequeña sobre los títulos de sección */
+  .pill-label {
+    @apply flex w-fit mx-auto mb-4 items-center gap-2 rounded-full border border-primary/20 bg-primary/[0.08] px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.12em] text-primary-dark;
   }
   .prose img {
     @apply w-full h-auto rounded-xl shadow-md my-8;
