@@ -604,7 +604,7 @@ export default function Home({ id }: { id: string }) {
             {[
               {
                 question: "¿Qué carreras y cursos de aviación ofrecen en Cancún?",
-                answer: "En ICAAS somos especialistas en la formación de Sobrecargos de Aviación y Oficiales de Operaciones Aeronáuticas. También contamos con cursos de especialización como Sobrecargo Ejecutivo (aviación VIP), Introducción al A320 y entrenamiento en simuladores con tecnología de vanguardia."
+                answer: "En ICAAS somos especialistas en la formación de Sobrecargos de Aviación y Oficiales de Operaciones Aeronáuticas. También contamos con el curso de Sobrecargo Ejecutivo (aviación VIP) y entrenamiento en simuladores."
               },
               {
                 question: "¿Cuáles son los requisitos para estudiar la carrera de sobrecargo en ICAAS?",

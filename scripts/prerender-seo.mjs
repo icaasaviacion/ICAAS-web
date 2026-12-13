@@ -211,7 +211,7 @@ const PAGES = [
 <li><a href="/oficial">Oficial de Operaciones con capacidad RTAR</a> (despachador de vuelo): la precisión y estrategia detrás de cada vuelo.</li>
 </ul>
 <h2>Entrenamiento práctico</h2>
-<p>Horas de <a href="/cursos">entrenador sintético de vuelo</a>, simulador de realidad virtual inmersivo, mockup de cabina de pasajeros y cursos de especialización: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT y ALAR.</p>`,
+<p>Horas de <a href="/cursos">entrenador sintético de vuelo</a>, simulador de realidad virtual inmersivo, mockup de cabina de pasajeros y el curso de especialización Sobrecargo Ejecutivo VIP.</p>`,
   },
   {
     route: '/sobrecargo',
@@ -254,15 +254,11 @@ const PAGES = [
     changefreq: 'monthly',
     title: 'Cursos de Aviación y Simulador de Vuelo en Cancún | ICAAS',
     description:
-      'Cursos de aviación en Cancún: Introducción al Airbus A320, Sobrecargo Ejecutivo VIP, CRM, CFIT, ALAR, horas de entrenador sintético de vuelo y simulador VR.',
-    body: `<h1>Cursos y especialización.</h1>
-<p>Expande tus capacidades técnicas, prepárate para los exigentes filtros de reclutamiento de aerolínea comercial, o especialízate en el sector ejecutivo. En Cancún contamos con entrenador sintético de vuelo y simulador de realidad virtual.</p>
+      'Cursos de aviación en Cancún: Sobrecargo Ejecutivo VIP, horas de entrenador sintético de vuelo y simulador de realidad virtual. Pide informes por WhatsApp.',
+    body: `<h1>Cursos y especialización</h1>
+<p>Prepárate para los filtros de reclutamiento de aerolínea o especialízate en aviación ejecutiva. En Cancún contamos con entrenador sintético de vuelo y simulador de realidad virtual.</p>
 <ul>
-<li>Introducción al Airbus A320</li>
 <li>Sobrecargo Ejecutivo VIP</li>
-<li>CRM (Crew Resource Management)</li>
-<li>CFIT (Vuelo Controlado contra el Terreno)</li>
-<li>ALAR (Reducción de Accidentes en Aproximación y Aterrizaje)</li>
 <li>Horas de entrenador sintético de vuelo</li>
 <li>Simulador VR inmersivo</li>
 </ul>`,
@@ -560,6 +556,22 @@ const notFound = setBody(
   `<h1>Página no encontrada</h1>${navHtml()}`
 );
 fs.writeFileSync(path.join(DIST, '404.html'), notFound);
+
+// Cursos retirados: su dirección lleva a /cursos y le pide a Google quitarla del índice
+const cursosRetirados = JSON.parse(fs.readFileSync(path.resolve('src/data/cursos-retirados.json'), 'utf-8'));
+for (const slug of cursosRetirados) {
+  const redirect = `<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Cursos | ICAAS Aviación</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="${SITE}/cursos">
+<meta http-equiv="refresh" content="0; url=/cursos"></head>
+<body><p>Este curso ya no está disponible. <a href="/cursos">Ver los cursos de ICAAS</a>.</p>
+<script>location.replace('/cursos')</script></body></html>
+`;
+  fs.mkdirSync(path.join(DIST, 'cursos', slug), { recursive: true });
+  fs.writeFileSync(path.join(DIST, 'cursos', `${slug}.html`), redirect);
+  fs.writeFileSync(path.join(DIST, 'cursos', slug, 'index.html'), redirect);
+  console.log(`[prerender-seo] curso retirado: /cursos/${slug} → /cursos`);
+}
 
 // sitemap.xml
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
