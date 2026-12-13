@@ -108,6 +108,8 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         text1: "El Sobrecargo de Aviación (oficialmente Tripulante de Cabina de Pasajeros o TCP) es el profesional aeronáutico encargado primordialmente de salvaguardar la seguridad de los pasajeros a bordo de una aeronave y, de manera complementaria, de asegurar su máximo confort y servicio a bordo.",
         text2: "Lejos de limitarse a la hospitalidad, el sobrecargo es un elemento técnico clave capacitado minuciosamente bajo regulaciones internacionales para gestionar la seguridad de los pasajeros a bordo de la aeronave.",
         image: sobrecargoQueEsImg,
+        imageWidth: 1200,
+        imageHeight: 896,
         imageSmall: sobrecargoQueEsSmall
       },
       imagesGrid: {
@@ -211,6 +213,8 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
         text1: "El Oficial de Operaciones con Capacidad RTAR (internacionalmente conocido como Flight Dispatcher o Despachador de Vuelo) es el profesional en tierra responsable de la planificación y la seguridad de los vuelos a su cargo.",
         text2: "En conjunto obligatorio y coordinado con el Capitán al mando, un Oficial analiza las condiciones meteorológicas desde el punto de partida hasta el punto de llegada, traza las rutas de navegación aérea más seguras y eficientes, calcula el peso y balance preciso de la aeronave para su vuelo, determina el remanente adecuado de combustible y elabora el plan de vuelo para autorizar y liberar de forma segura cada despegue.",
         image: oficialQueEsImg,
+        imageWidth: 1086,
+        imageHeight: 1448,
         imageSmall: oficialQueEsSmall
       },
       imagesGrid: {
@@ -374,12 +378,12 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
           <div className="lg:col-span-5 lg:h-full">
             <img
               src={activeCareer.queEs.imageSmall}
-              srcSet={`${activeCareer.queEs.imageSmall} 960w, ${activeCareer.queEs.image} 1200w`}
+              srcSet={`${activeCareer.queEs.imageSmall} 960w, ${activeCareer.queEs.image} ${activeCareer.queEs.imageWidth}w`}
               sizes="(min-width: 1024px) 420px, 100vw"
-              width={1200}
-              height={896}
+              width={activeCareer.queEs.imageWidth}
+              height={activeCareer.queEs.imageHeight}
               alt={activeCareer.queEs.heading.replace(/[¿?]/g, '')}
-              className="w-full h-auto aspect-4/3 lg:aspect-auto lg:h-full object-cover rounded-3xl"
+              className="w-full h-auto aspect-4/3 lg:aspect-auto lg:h-full object-cover object-[center_30%] rounded-3xl"
               loading="lazy"
               decoding="async"
             />
