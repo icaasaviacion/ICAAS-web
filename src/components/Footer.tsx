@@ -29,7 +29,7 @@ export default function Footer({ id }: { id: string }) {
             Formamos sobrecargos y oficiales de operaciones en Cancún. Centro de capacitación aeronáutica con Permiso AFAC F-213.
           </p>
           <div className="flex gap-2.5">
-            <a href="https://www.facebook.com/share/1GbFY4fk4J/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="size-11 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" aria-label="Facebook"><Facebook size={20} /></a>
+            <a href="https://www.facebook.com/share/1EKhWHx9uT/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="size-11 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" aria-label="Facebook"><Facebook size={20} /></a>
             <a href="https://www.instagram.com/icaascancun" target="_blank" rel="noopener noreferrer" className="size-11 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" aria-label="Instagram"><Instagram size={20} /></a>
             <a href="https://maps.app.goo.gl/hC8aT9iViyz498NV7" target="_blank" rel="noopener noreferrer" className="size-11 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" aria-label="Google Maps"><MapPin size={20} /></a>
           </div>

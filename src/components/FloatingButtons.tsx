@@ -77,7 +77,7 @@ export default function FloatingButtons() {
         >
           {/* Facebook Button */}
           <a 
-            href="https://www.facebook.com/profile.php?id=61587870480575&mibextid=wwXIfr" 
+            href="https://www.facebook.com/share/1EKhWHx9uT/?mibextid=wwXIfr" 
             target="_blank" 
             rel="noopener noreferrer"
             onClick={() => handleSocialClick('facebook')}
