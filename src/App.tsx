@@ -9,6 +9,7 @@ import { MotionConfig } from 'motion/react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import FloatingButtons from './components/FloatingButtons';
+import AvisoTemporal from './components/AvisoTemporal';
 
 // Wrapper for lazy imports to handle chunk loading errors (stale cache) by reloading the page
 function withChunkReload(importFn: () => Promise<any>) {
@@ -75,6 +76,7 @@ export default function App() {
     <Router>
       <AnalyticsTracker />
       <div className="flex flex-col min-h-screen">
+        <AvisoTemporal />
         <Navbar id="nav-main" />
         <main className="flex-grow">
           <Suspense fallback={<LoadingFallback />}>

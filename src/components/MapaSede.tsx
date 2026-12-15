@@ -1,4 +1,5 @@
 import { Clock, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { horarioPresencial } from '../data/aviso-temporal';
 import { LazyMap } from './LazyMap';
 
 const MAPA_EMBED =
@@ -31,7 +32,7 @@ export default function MapaSede({ oscuro = true }: { oscuro?: boolean }) {
           </li>
           <li className="flex gap-3">
             <Clock size={20} className={`${icono} shrink-0 mt-0.5`} />
-            Lunes a viernes, 8:00 a 15:00
+            {horarioPresencial()}
           </li>
           <li className="flex gap-3">
             <Phone size={20} className={`${icono} shrink-0 mt-0.5`} />

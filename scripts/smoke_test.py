@@ -2,10 +2,14 @@
 Uso en CI: python scripts/smoke_test.py http://localhost:4173
 """
 import sys
+from datetime import datetime, timezone
 from playwright.sync_api import sync_playwright
 
 BASE = sys.argv[1].rstrip('/')
 fallos = []
+# Aviso temporal de cierre (src/data/aviso-temporal.ts): vigente hasta el 7 ene 2027 00:00 Cancún
+AVISO_VIGENTE = datetime.now(timezone.utc) < datetime(2027, 1, 7, 5, 0, tzinfo=timezone.utc)
+HORARIO = 'Cerrado del 19 de diciembre al 6 de enero' if AVISO_VIGENTE else 'Lunes a viernes, 8:00 a 15:00'
 
 def revisar(page, ruta, debe_contener, errores):
     page.goto(BASE + ruta, wait_until='networkidle')
@@ -27,7 +31,7 @@ with sync_playwright() as p:
         revisar(page, '/sobrecargo', ['Sobrecargo'], errores)
         revisar(page, '/oficial', ['Oficial de Operaciones', 'Permiso F-213', 'Lunes a viernes, 9:00 a 13:00'], errores)
         revisar(page, '/cursos', ['Entrenador sintético de vuelo'], errores)
-        revisar(page, '/contacto', ['Lunes a viernes, 8:00 a 15:00', 'aviso de privacidad'], errores)
+        revisar(page, '/contacto', [HORARIO, 'aviso de privacidad'], errores)
         revisar(page, '/nosotros', ['Laboratorio de cómputo', 'Mockup de cabina', 'Interjet'], errores)
         revisar(page, '/cursos/simulador-de-vuelo-cancun', ['$1,200 MXN'], errores)
         revisar(page, '/cursos/simulador-realidad-virtual-cancun', ['$1,400 MXN'], errores)
@@ -47,6 +51,24 @@ with sync_playwright() as p:
             fallos.append('/: no cargó el bloque de últimos artículos')
         else:
             print('OK inicio: 1 H1 y bloque del blog')
+        # Franja de aviso: visible, sin tapar el menú, y se puede cerrar
+        if AVISO_VIGENTE:
+            page.goto(BASE + '/', wait_until='networkidle')
+            page.wait_for_timeout(800)
+            franja = page.get_by_role('region', name='Aviso')
+            if franja.count() != 1 or 'Instalaciones cerradas' not in franja.inner_text():
+                fallos.append('/: no aparece la franja de aviso')
+            else:
+                fb = franja.bounding_box(); nb = page.locator('#nav-main').bounding_box()
+                if nb['y'] < fb['y'] + fb['height'] - 1:
+                    fallos.append(f'La franja tapa el menú (franja {fb}, menú {nb})')
+                page.screenshot(path=f'aviso-{nombre}.png', full_page=False)
+                page.get_by_role('button', name='Cerrar aviso').click()
+                page.reload(wait_until='networkidle')
+                if page.get_by_role('region', name='Aviso').count() != 0:
+                    fallos.append('La franja vuelve a salir después de cerrarla')
+                else:
+                    print(f'OK franja de aviso (alto {fb["height"]:.0f} px) y se cierra')
         # Abrir una ficha desde la lista cambia la URL
         page.goto(BASE + '/cursos', wait_until='networkidle')
         page.get_by_text('Ver ficha').last.click()

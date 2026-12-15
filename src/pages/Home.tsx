@@ -1,4 +1,5 @@
 import React, { useState, lazy, Suspense } from 'react';
+import { horarioPresencial } from '../data/aviso-temporal';
 import { motion, AnimatePresence } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { useSEO } from '../hooks/useSEO';
@@ -680,7 +681,7 @@ export default function Home({ id }: { id: string }) {
                   icon={<MapPin className="text-primary size-5" />}
                   title="Visítanos"
                   detail="Pabellón Bonampak"
-                  sub="Lunes a viernes, 8:00 a 15:00"
+                  sub={horarioPresencial()}
                   href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
                 />
              </div>

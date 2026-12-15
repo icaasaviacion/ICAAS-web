@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { horarioPresencial } from '../data/aviso-temporal';
 import { useSEO } from '../hooks/useSEO';
 import { Mail, Phone, Send, CheckCircle2, MapPin, ChevronDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -132,7 +133,7 @@ export default function Contacto({ id }: { id: string }) {
               icon={<MapPin className="text-[#FF6B67] size-5" />}
               title="Visítanos"
               detail="Pabellón Bonampak"
-              sub="Lunes a viernes, 8:00 a 15:00"
+              sub={horarioPresencial()}
               href="https://maps.app.goo.gl/hC8aT9iViyz498NV7"
             />
           </div>
