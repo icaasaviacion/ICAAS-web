@@ -47,3 +47,8 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Franja de aviso temporal (AvisoTemporal.tsx): empuja la página hacia abajo */
+body {
+  padding-top: var(--aviso-h, 0px);
+}

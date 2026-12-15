@@ -133,7 +133,8 @@ export default function Navbar({ id }: { id: string }) {
 
       <nav
         id={id}
-        className={`fixed top-3 left-1/2 -translate-x-1/2 w-[95%] max-w-5xl transition-all duration-500 ${
+        style={{ top: 'calc(0.75rem + var(--aviso-h, 0px))' }}
+        className={`fixed left-1/2 -translate-x-1/2 w-[95%] max-w-5xl transition-all duration-500 ${
           isBlogOpen ? 'z-10 pointer-events-none opacity-0 invisible' : 'z-50'
         }`}
       >
