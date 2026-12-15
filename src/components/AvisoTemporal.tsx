@@ -6,7 +6,7 @@ const CLAVE = `aviso-cerrado-${AVISO.id}`;
 
 function leerCerrado(): boolean {
   try {
-    return window.localStorage.getItem(CLAVE) === '1';
+    return window.sessionStorage.getItem(CLAVE) === '1';
   } catch {
     return false;
   }
@@ -15,6 +15,8 @@ function leerCerrado(): boolean {
 /**
  * Franja delgada arriba de toda la página. Empuja el contenido y el menú hacia abajo
  * con la variable CSS --aviso-h, se puede cerrar con la ✕ y desaparece sola en la fecha `hasta`.
+ * Al cerrarla queda oculta solo durante esa visita (sessionStorage): si la persona vuelve otro día
+ * o abre el sitio en otra pestaña, la franja aparece de nuevo.
  */
 export default function AvisoTemporal() {
   const [visible, setVisible] = useState(() => avisoVigente() && !leerCerrado());
@@ -41,7 +43,7 @@ export default function AvisoTemporal() {
 
   const cerrar = () => {
     try {
-      window.localStorage.setItem(CLAVE, '1');
+      window.sessionStorage.setItem(CLAVE, '1');
     } catch {
       /* sin almacenamiento: solo se oculta en esta visita */
     }

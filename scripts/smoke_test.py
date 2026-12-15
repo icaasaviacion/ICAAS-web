@@ -66,9 +66,19 @@ with sync_playwright() as p:
                 page.get_by_role('button', name='Cerrar aviso').click()
                 page.reload(wait_until='networkidle')
                 if page.get_by_role('region', name='Aviso').count() != 0:
-                    fallos.append('La franja vuelve a salir después de cerrarla')
+                    fallos.append('La franja vuelve a salir en la misma visita después de cerrarla')
                 else:
                     print(f'OK franja de aviso (alto {fb["height"]:.0f} px) y se cierra')
+                # En una visita nueva (otra sesión del navegador) debe volver a aparecer
+                ctx = b.new_context(viewport=vp)
+                nueva = ctx.new_page()
+                nueva.goto(BASE + '/', wait_until='networkidle')
+                nueva.wait_for_timeout(800)
+                if nueva.get_by_role('region', name='Aviso').count() != 1:
+                    fallos.append('La franja no vuelve a aparecer en una visita nueva')
+                else:
+                    print('OK la franja reaparece en una visita nueva')
+                ctx.close()
         # Abrir una ficha desde la lista cambia la URL
         page.goto(BASE + '/cursos', wait_until='networkidle')
         page.get_by_text('Ver ficha').last.click()
