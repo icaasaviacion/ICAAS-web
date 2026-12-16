@@ -79,6 +79,19 @@ with sync_playwright() as p:
                 else:
                     print('OK la franja reaparece en una visita nueva')
                 ctx.close()
+        # «Ver requisitos» en las carreras baja a los requisitos y no lleva a Inicio
+        for carrera in ('/sobrecargo', '/oficial'):
+            page.goto(BASE + carrera, wait_until='networkidle')
+            page.wait_for_timeout(800)
+            page.get_by_role('link', name='Ver requisitos').first.click()
+            page.wait_for_timeout(1500)
+            caja = page.locator('#requisitos').bounding_box()
+            if not page.url.split('#')[0].endswith(carrera):
+                fallos.append(f'{carrera}: «Ver requisitos» lleva a {page.url}')
+            elif not caja or caja['y'] < 0 or caja['y'] > vp['height']:
+                fallos.append(f'{carrera}: «Ver requisitos» no muestra los requisitos (y={caja and caja["y"]})')
+            else:
+                print(f'OK {carrera}: «Ver requisitos» baja a los requisitos (y={caja["y"]:.0f})')
         # Abrir una ficha desde la lista cambia la URL
         page.goto(BASE + '/cursos', wait_until='networkidle')
         page.get_by_text('Ver ficha').last.click()

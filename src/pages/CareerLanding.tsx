@@ -353,7 +353,16 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
             Pedir informes por WhatsApp
           </a>
           <a
-            href="#requisitos"
+            href={`/${careerKey}#requisitos`}
+            onClick={(e) => {
+              // <base href="/"> haría que «#requisitos» lleve a Inicio: se desplaza aquí mismo
+              const destino = document.getElementById('requisitos');
+              if (!destino) return;
+              e.preventDefault();
+              const suave = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+              destino.scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'start' });
+              window.history.replaceState(null, '', `/${careerKey}#requisitos`);
+            }}
             className="flex items-center justify-center min-h-[52px] md:min-h-14 px-[30px] bg-white/[0.08] hover:bg-white/[0.14] border border-white/25 text-white rounded-xl text-base font-bold transition-colors"
           >
             Ver requisitos
@@ -463,7 +472,7 @@ export default function CareerLanding({ careerKey }: CareerLandingProps) {
               </div>
             </div>
 
-            <div id="requisitos" className="lg:col-span-5 bg-[#161A25] border border-white/15 rounded-[20px] md:rounded-3xl p-[22px] md:p-7 scroll-mt-24">
+            <div id="requisitos" className="lg:col-span-5 bg-[#161A25] border border-white/15 rounded-[20px] md:rounded-3xl p-[22px] md:p-7 scroll-mt-[calc(7rem+var(--aviso-h,0px))]">
               <h3 className="text-[19px] md:text-[21px] font-bold tracking-normal text-white mb-1.5">Requisitos de inscripción</h3>
               <p className="text-[15px] md:text-base text-gray-300 mb-3.5 md:mb-[18px]">Para inscribirte necesitas entregar:</p>
               <ul className="flex flex-col gap-3 md:gap-3.5">
