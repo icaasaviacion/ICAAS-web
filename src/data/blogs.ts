@@ -210,78 +210,103 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '1',
     slug: 'oficial-de-operaciones-aeronauticas-la-mente-maestra',
-    seoTitle: 'Qué hace un oficial de operaciones (despachador) | ICAAS',
-    seoDescription: 'Qué hace un oficial de operaciones o despachador de vuelo: planeación, meteorología, peso y balance y despacho. Estudia la carrera en Cancún.',
-    title: 'Oficial de Operaciones Aeronáuticas: La mente maestra detrás de cada vuelo',
-    excerpt: 'La seguridad y eficiencia de un vuelo no dependen exclusivamente de la tripulación en cabina. Conoce el papel del Oficial de Operaciones Aeronáuticas (despachador de vuelo).',
-    content: `<h1>Oficial de Operaciones Aeronáuticas: La mente maestra detrás de cada vuelo</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/profesional-en-centro-de-control-de-operaciones-aereas.webp" alt="Profesional en centro de control de operaciones aéreas monitoreando rutas de vuelo y clima en pantallas de alta tecnología"></p>
-<p>La seguridad y eficiencia de un vuelo no dependen exclusivamente de la tripulación en cabina. Detrás de cada despegue existe una figura estratégica fundamental: el <strong>Oficial de Operaciones Aeronáuticas</strong> (OOA), también conocido como despachador de vuelos. Este profesional es responsable de la planificación, el control y el seguimiento técnico que garantizan que una aeronave cumpla con los estándares operativos y legales antes de iniciar su trayecto.</p>
-<p>En <strong>ICAAS</strong>, como <strong>escuela de aviación en Cancún</strong>, formamos especialistas capaces de gestionar la complejidad del entorno aeroportuario bajo normativas nacionales e internacionales.</p>
-<h2>1. Definición y Propósito del Oficial de Operaciones</h2>
-<p>El <strong>Oficial de Operaciones Aeronáuticas</strong> es el personal técnico especializado encargado de auxiliar al comandante de una aeronave en la preparación y ejecución del plan de vuelo. Su función es crítica para la <strong>gestión de riesgos</strong> y la optimización de recursos como el combustible y el tiempo.</p>
-<h3>Funciones Principales en Tierra</h3>
-<p>El desempeño de un OOA se rige por procedimientos técnicos estrictos. Sus responsabilidades incluyen:</p>
+    seoTitle: 'Oficial de operaciones: qué hace y cómo se estudia | ICAAS',
+    seoDescription: 'Qué hace un oficial de operaciones (despachador de vuelo), qué se estudia y qué pide la licencia AFAC. ¿Tienes dudas? Escríbenos por WhatsApp.',
+    title: 'Oficial de operaciones (despachador de vuelo): qué hace y cómo se estudia',
+    keywords: 'oficial de operaciones, despachador de vuelo, oficial de operaciones de aeronaves, licencia oficial de operaciones AFAC, estudiar oficial de operaciones Cancún, escuela de aviación Cancún',
+    excerpt: 'Qué hace un oficial de operaciones o despachador de vuelo, qué materias se estudian, cómo son las 240 horas de práctica y qué pide la licencia AFAC. Explicado por el coordinador académico de ICAAS, escuela de aviación en Cancún.',
+    content: `<h1>Oficial de operaciones (despachador de vuelo): qué hace y cómo se estudia</h1>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/oficial-de-operaciones-en-centro-de-despacho-analizando.webp" alt="Oficial de operaciones analizando el clima y la ruta en un centro de despacho de vuelos"></p>
+<p><em>Por <strong>Andrés Reza</strong>, coordinador académico de ICAAS, instructor y piloto aviador comercial · Actualizado el 16 de diciembre de 2026</em></p>
+<p>Antes de que un avión despegue, el <strong>oficial de operaciones</strong> ya revisó la ruta, el clima, el combustible y el peso de la aeronave. También se le conoce como <strong>despachador de vuelo</strong>, y es una de las carreras de aviación con más trabajo técnico en tierra. Soy Andrés Reza, coordinador académico de <strong>ICAAS, escuela de aviación en Cancún</strong>, instructor y piloto aviador comercial. Como piloto, sé lo importante que es para la tripulación recibir un vuelo bien planeado desde tierra. Aquí te explico qué hace un oficial de operaciones y cómo se estudia la carrera.</p>
+<h2>¿Qué es un oficial de operaciones?</h2>
+<p>En México, la AFAC (Agencia Federal de Aviación Civil) lo define como personal técnico aeronáutico de tierra con una licencia que lo habilita para despachar aeronaves y controlar las operaciones de vuelo. La aerolínea o empresa aérea lo designa para supervisar sus vuelos, y entre sus capacidades está la de radiotelefonista aeronáutico.</p>
+<p>Dicho de forma sencilla: el piloto vuela el avión, y el oficial de operaciones se asegura desde tierra de que el vuelo esté bien planeado y de que el piloto tenga toda la información para salir y llegar con seguridad.</p>
+<h2>¿Qué hace un oficial de operaciones en su día de trabajo?</h2>
 <ul>
-<li><strong>Elaboración del Plan de Vuelo:</strong> Determinación de la ruta más segura y eficiente considerando NOTAMs (Notice to Airmen) y restricciones de espacio aéreo.</li>
-<li><strong>Cálculo de Peso y Balance:</strong> Asegurar que la distribución de la carga, pasajeros y combustible se mantenga dentro de los límites de diseño del avión.</li>
-<li><strong>Análisis Meteorológico:</strong> Interpretación de reportes METAR y TAF para prever condiciones adversas que afecten la seguridad.</li>
-<li><strong>Despacho de Aeronaves:</strong> Autorización técnica del vuelo tras verificar que todos los sistemas y documentos están en orden.</li>
-<li><strong>Seguimiento de Vuelo:</strong> Monitoreo constante de la posición y el progreso de la aeronave desde el centro de control terrestre.</li>
+<li><strong>Planea la ruta:</strong> elige la ruta más conveniente, las altitudes y los aeropuertos alternos.</li>
+<li><strong>Calcula peso y balance:</strong> revisa que pasajeros, carga y combustible queden bien distribuidos y dentro de los límites del avión.</li>
+<li><strong>Vigila el clima:</strong> interpreta reportes y pronósticos meteorológicos para anticipar riesgos en la ruta.</li>
+<li><strong>Revisa los avisos de la ruta:</strong> cierres, restricciones o cambios en aeropuertos y espacio aéreo.</li>
+<li><strong>Despacha el vuelo:</strong> entrega al piloto el plan y la documentación, y juntos confirman que el vuelo puede salir.</li>
+<li><strong>Da seguimiento:</strong> acompaña el vuelo desde tierra y coordina cambios si algo no sale como se planeó.</li>
 </ul>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/personal-operativo-realizando-inspeccion-tecnica-en-plataforma-aeroportuaria.webp" alt="Personal operativo realizando inspección técnica en plataforma aeroportuaria previo al despacho del vuelo"></p>
-<h2>2. Requisitos para Estudiar la Carrera de Oficial de Operaciones</h2>
-<p>Para ingresar al programa de formación profesional en <strong>ICAAS</strong>, el aspirante debe cumplir con una serie de requisitos administrativos y médicos estipulados por la <strong>Agencia Federal de Aviación Civil (AFAC)</strong>.</p>
-<h3>Perfil de Ingreso</h3>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/oficiales-de-operaciones-con-polo-gris-en-simulador.webp" alt="Oficial de operaciones dando seguimiento a vuelos en pantallas de rutas y horarios" loading="lazy"></p>
+<h2>¿La carrera de oficial de operaciones es para ti?</h2>
+<p>Esta carrera va contigo si te identificas con este perfil:</p>
 <ul>
-<li><strong>Edad mínima:</strong> 18 años cumplidos al momento de tramitar la licencia.</li>
-<li><strong>Nivel académico:</strong> Certificado de Bachillerato o equivalente concluido.</li>
-<li><strong>Nacionalidad:</strong> Mexicana por nacimiento.</li>
-<li><strong>Salud:</strong> Obtener la <strong>Constancia de Aptitud Psicofísica Grupo III</strong>, emitida por un médico autorizado por la Secretaría de Infraestructura, Comunicaciones y Transportes (SICT).</li>
+<li>Te gusta planear y calcular.</li>
+<li>Pones atención a los detalles.</li>
+<li>Tomas decisiones con calma cuando hay presión de tiempo.</li>
+<li>Te interesan el clima, los mapas y la tecnología.</li>
+<li>Prefieres trabajar en tierra, en equipo con la tripulación.</li>
 </ul>
-<h3>Aptitudes Técnicas Necesarias</h3>
-<p>El aspirante debe poseer capacidad de <strong>análisis lógico</strong>, habilidades matemáticas básicas para cálculos de rendimiento y una alta resistencia al trabajo bajo presión. El dominio del idioma inglés técnico es un requisito esencial para la interpretación de manuales y cartografía aeronáutica internacional.</p>
-<h2>3. El Proceso de Formación en ICAAS</h2>
-<p><strong>Estudiar aviación en Cancún</strong> ofrece una ventaja estratégica debido al flujo constante de operaciones internacionales en el Caribe Mexicano. El programa educativo se divide en fases teóricas y prácticas diseñadas para cubrir el temario oficial de la AFAC.</p>
-<h3>Módulos de Aprendizaje</h3>
+<p>Si te ves más en la cabina con los pasajeros, revisa también la <a href="/blog/guia-definitiva-para-ser-sobrecargo-en-mexico">ruta para ser sobrecargo</a>.</p>
+<h2>Paso 1: reúne los requisitos para inscribirte</h2>
+<p>Para estudiar la carrera de <strong>Oficial de Operaciones</strong> en ICAAS necesitas:</p>
+<ul>
+<li>Acta de nacimiento.</li>
+<li>Certificado de bachillerato.</li>
+<li>Constancia de aptitud psicofísica Clase 3 vigente.</li>
+<li>4 fotografías tamaño pasaporte.</li>
+</ul>
+<p>Para el examen médico, habla primero con un asesor de ICAAS: te orienta sobre dónde y cómo hacerlo. Más detalles en nuestra <a href="/blog/guia-definitiva-del-examen-medico-aeronautico">guía del examen médico aeronáutico</a>.</p>
+<h2>Paso 2: estudia la carrera</h2>
+<p>En ICAAS, la carrera de Oficial de Operaciones dura <strong>7 meses en modalidad escolarizada</strong> (3 horas al día, de lunes a viernes) o <strong>10 meses en modalidad sabatina</strong> (5 horas los sábados), pensada para quienes trabajan o estudian otra cosa entre semana.</p>
+<p>Entre las materias del plan de estudios están:</p>
+<ul>
+<li>Meteorología I y II.</li>
+<li>Navegación aérea y sistemas de navegación aérea avanzada.</li>
+<li>Operaciones aéreas I y II.</li>
+<li>Comunicaciones aeronáuticas I y II.</li>
+<li>Reglamento de control de tránsito aéreo.</li>
+<li>Transporte de mercancías peligrosas por vía aérea.</li>
+<li>Inglés técnico aeronáutico.</li>
+</ul>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estaciones-de-trabajo-digitales-utilizadas-para-simulaciones-de.webp" alt="Centro de cómputo de ICAAS, escuela de aviación en Cancún, donde se practica la planeación de vuelos" loading="lazy"></p>
+<p>Las clases se complementan con práctica en nuestro <strong>centro de cómputo</strong>, donde trabajas con cartas, reportes del clima y cálculos de peso y balance. Además, manejamos un ingreso semi carrusel: puedes incorporarte al inicio de una nueva materia. <strong>Las inscripciones están abiertas.</strong> Conoce el plan completo en la página de la <a href="/oficial">carrera de Oficial de Operaciones</a>.</p>
+<h2>Paso 3: completa tus 240 horas de práctica</h2>
+<p>Para tramitar la licencia, la AFAC pide al menos <strong>240 horas de práctica</strong> en la especialidad, hechas en un máximo de tres meses, en una oficina de despacho autorizada y bajo la supervisión de un oficial de operaciones con licencia vigente. Es tu primer contacto con la operación real: ves cómo se planea, se despacha y se sigue un vuelo. Conoce cómo son estas <a href="/blog/practicas-de-oficial-de-operaciones-experiencia-real-handler">prácticas de oficial de operaciones</a>.</p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/profesional-en-centro-de-control-de-operaciones-aereas.webp" alt="Personal de operaciones junto a un avión en plataforma durante la preparación de un vuelo" loading="lazy"></p>
+<h2>Paso 4: tramita tu licencia ante la AFAC</h2>
+<p>De acuerdo con los requisitos que publica la AFAC, para la expedición de la licencia de oficial de operaciones de aeronaves se pide, entre otros:</p>
 <ol>
-<li><strong>Navegación Aérea:</strong> Uso de cartas, sistemas de radionavegación y planificación de rutas.</li>
-<li><strong>Meteorología Aeronáutica:</strong> Estudio de fenómenos atmosféricos y su impacto en la aviación comercial.</li>
-<li><strong>Aerodinámica y Sistemas:</strong> Funcionamiento técnico de las aeronaves y limitaciones operativas.</li>
-<li><strong>Telecomunicaciones:</strong> Procedimientos de comunicación por radio y fraseología estándar.</li>
-<li><strong>Reglamentación Aérea:</strong> Marco legal nacional e internacional (OACI).</li>
+<li>Solicitud por escrito, firmada y con fecha reciente.</li>
+<li>Permiso de formación.</li>
+<li>Constancia de aptitud psicofísica vigente.</li>
+<li>Certificado del curso de oficial de operaciones con capacidad de radiotelefonista aeronáutico restringido, emitido dentro de los 2 meses anteriores a la solicitud.</li>
+<li>Las 240 horas de práctica en una oficina de despacho autorizada.</li>
+<li>Haber presentado y aprobado los exámenes teórico-prácticos de la autoridad.</li>
+<li>Ser mayor de 18 años y mexicano por nacimiento.</li>
+<li>Cédulas de registro llenas y comprobante de pago de derechos.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instalaciones-de-aula-moderna-en-icaas-preparadas-para.webp" alt="Instalaciones de aula moderna en ICAAS preparadas para la instrucción teórica en operaciones aeronáuticas"></p>
-<h2>4. Campo Laboral y Sueldos en México (2026)</h2>
-<p>El mercado laboral para un <strong>oficial de operaciones aeronáuticas</strong> es amplio, abarcando desde aerolíneas comerciales de pasajeros hasta empresas de carga y aviación ejecutiva.</p>
-<h3>Perspectiva Salarial</h3>
-<p>En México, el salario de un <strong>Oficial de Operaciones Aeronáuticas</strong> varía desde <strong>$15,000</strong> hasta por encima de <strong>$28,000 mensuales</strong>, dependiendo de la aerolínea y la experiencia del profesional.</p>
-<p>Aerolíneas de bajo costo con bases operativas importantes (como Volaris o Viva Aerobus) suelen ofrecer salarios competitivos, especialmente para personal con certificaciones en equipos específicos como el <strong>Airbus A320</strong>.</p>
-<h2>5. La Importancia de la Tecnología en el Despacho</h2>
-<p>Hoy en día, el oficial de operaciones utiliza sistemas digitales avanzados para el cálculo de performance y monitoreo satelital. En <strong>ICAAS</strong>, integramos herramientas digitales en la formación académica para asegurar que el alumno esté familiarizado con el entorno tecnológico real de un despacho moderno.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estaciones-de-trabajo-digitales-utilizadas-para-simulaciones-de.webp" alt="Estaciones de trabajo digitales utilizadas para simulaciones de despacho y planificación de vuelos en ICAAS"></p>
-<h2>6. ¿Por qué elegir ICAAS como tu Escuela de Aviación en Cancún?</h2>
-<p>Seleccionar el centro de adiestramiento adecuado es determinante para la inserción laboral. <strong>ICAAS</strong> ofrece beneficios exclusivos que nos posicionan como líderes en el sureste mexicano:</p>
-<ol>
-<li><strong>Ubicación Estratégica:</strong> Cancún es uno de los centros de conexión aérea más importantes de América Latina, facilitando prácticas y vinculación profesional.</li>
-<li><strong>Instalaciones de Vanguardia:</strong> Contamos con aulas equipadas y estaciones digitales que replican un entorno operativo real.</li>
-<li><strong>Cuerpo Docente:</strong> Instructores activos en la industria aérea con amplia experiencia en despacho y control.</li>
-<li><strong>Convenios Institucionales:</strong> Alianzas con entidades como Inglés Individual para fortalecer el perfil técnico del alumno.</li>
-</ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/simulador-de-vuelo-avanzado-utilizado-para-comprender-la.webp" alt="Simulador de vuelo avanzado utilizado para comprender la perspectiva de la cabina y optimizar la coordinación entre tierra y aire"></p>
-<h2>7. Instrucciones para Iniciar tu Carrera Profesional</h2>
-<p>Si cumples con los requisitos mencionados y deseas formar parte de la industria aérea como <strong>Oficial de Operaciones Aeronáuticas</strong>, sigue estos pasos:</p>
-<ol>
-<li><strong>Contacto con ICAAS Aviación:</strong> Comunícate primero con nuestro equipo para recibir <strong>asesoría personalizada</strong> sobre el programa, requisitos, documentación y proceso de ingreso.</li>
-<li><strong>Examen Médico:</strong> Realiza el trámite de la <strong>Constancia de Aptitud Psicofísica Grupo III</strong> únicamente después de haber recibido asesoría por parte de <strong>ICAAS Aviación</strong>. Antes de hacer cualquier trámite médico, es necesario hablar con nosotros.</li>
-<li><strong>Verificación de documentos:</strong> Reúne tu certificado de bachillerato original y acta de nacimiento conforme a las indicaciones proporcionadas durante la asesoría.</li>
-<li><strong>Inscripción:</strong> Completa el proceso administrativo para asegurar tu lugar en la próxima promoción.</li>
-</ol>
-<p>El sector aeronáutico demanda profesionales con precisión técnica y compromiso con la seguridad. Inicia tu proceso de formación hoy mismo en el <strong>Centro de Adiestramiento Aeronáutico del Sureste</strong>.</p>
-<p>Para más información sobre nuestros programas de estudio, visita nuestra sección de <a href="/oficial">Carrera de Oficial de Operaciones</a> o consulta nuestro artículo sobre <a href="/sobrecargo">Requisitos para ser Sobrecargo</a> para conocer otras opciones en la industria.</p>`,
-    imageUrl: '/images/blog/profesional-en-centro-de-control-de-operaciones-aereas.webp',
-    date: '09 Jun 2026',
-    category: 'Oficial de operaciones'
+<p>Los trámites pueden cambiar, así que antes de iniciar confirma la versión vigente en gob.mx/afac. En ICAAS te orientamos para que llegues preparado.</p>
+<h2>Checklist: tu ruta para ser oficial de operaciones</h2>
+<ul>
+<li>☐ Revisé si el perfil de oficial de operaciones va conmigo.</li>
+<li>☐ Junté acta de nacimiento, certificado de bachillerato y 4 fotos.</li>
+<li>☐ Hablé con un asesor y tengo mi constancia Clase 3 vigente.</li>
+<li>☐ Elegí modalidad (escolarizada o sabatina) y terminé la carrera.</li>
+<li>☐ Completé mis 240 horas de práctica.</li>
+<li>☐ Tramité mi licencia de oficial de operaciones ante la AFAC.</li>
+</ul>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Es lo mismo oficial de operaciones que despachador de vuelo?</h3>
+<p>Sí. La AFAC usa los dos nombres para la misma función: el oficial de operaciones de aeronaves es el despachador de vuelo.</p>
+<h3>¿Necesito ser muy bueno en matemáticas?</h3>
+<p>Necesitas manejar operaciones básicas con orden. Los cálculos de peso y balance y de combustible se aprenden y se practican en clase, paso a paso.</p>
+<h3>¿Hay modalidad sabatina?</h3>
+<p>Sí. La carrera dura 10 meses en modalidad sabatina, con clases de 5 horas los sábados.</p>
+<h3>¿Necesito hablar inglés para empezar?</h3>
+<p>No es requisito de inscripción. Durante la carrera llevas inglés técnico aeronáutico, porque gran parte de la información de un vuelo está en inglés.</p>
+<h3>¿Cuánto cuesta la carrera?</h3>
+<p>Tenemos planes de pago para distintas necesidades. Un asesor te los explica por WhatsApp.</p>
+<h2>Da el primer paso</h2>
+<p>Ya sabes qué hace un oficial de operaciones y cómo se estudia. Si quieres empezar en Cancún, <a href="https://wa.me/529987510172?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20informaci%C3%B3n%20de%20Oficial%20de%20Operaciones" target="_blank" rel="noopener noreferrer"><strong>escríbenos por WhatsApp al (998) 751-01-72</strong></a> y un asesor te explica cómo inscribirte. Inscripciones abiertas.</p>`,
+    imageUrl: '/images/blog/oficial-de-operaciones-en-centro-de-despacho-analizando.webp',
+    date: '16 Dec 2026',
+    category: 'Oficial de operaciones',
+    categories: ['Oficial de operaciones', 'Aviación', 'Requisitos', 'Licencia']
   },
   {
     id: '2',
