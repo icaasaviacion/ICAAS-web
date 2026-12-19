@@ -1409,6 +1409,84 @@ const ALL_BLOGS: BlogPost[] = [
     date: '13 Aug 2026',
     category: 'Sobrecargo',
     categories: ['Sobrecargo', 'Aviación', 'Entrenamiento', 'Seguridad']
+  },
+  {
+    id: 'blog-estudiar-sabatino',
+    slug: 'estudiar-aviacion-cancun-sabatino',
+    seoTitle: 'Estudiar aviación en Cancún los sábados | ICAAS',
+    seoDescription: 'Estudia Sobrecargo de aviación u Oficial de operaciones en Cancún los sábados, sin dejar tu trabajo. Escríbenos por WhatsApp.',
+    title: 'Estudiar aviación en Cancún mientras trabajas: la opción sabatina',
+    keywords: 'estudiar aviación en Cancún sabatino, sobrecargo sabatino, oficial de operaciones sabatino, estudiar y trabajar, escuela de aviación Cancún',
+    excerpt: 'Cómo funciona la modalidad sabatina de ICAAS, escuela de aviación en Cancún: carreras, horarios, cambio de modalidad y tips para estudiar mientras trabajas.',
+    content: `<h1>Estudiar aviación en Cancún mientras trabajas: la opción sabatina</h1>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiar-aviacion-sabatino-cancun-aula.webp" alt="Clase en un aula de ICAAS, escuela de aviación en Cancún, con alumnos de espaldas"></p>
+<p><em>Por <strong>Andrés Reza</strong>, coordinador académico de ICAAS, instructor y piloto aviador comercial · Actualizado el 30 de diciembre de 2026</em></p>
+<p>¿Trabajas entre semana y quieres <strong>estudiar aviación en Cancún</strong>? No tienes que elegir entre tu empleo y tu sueño de volar. Soy Andrés Reza, coordinador académico de <strong>ICAAS, escuela de aviación en Cancún</strong>, y cada semana hablo con aspirantes que tienen la misma duda. Aquí te explico cómo funciona nuestra modalidad sabatina y cómo organizarte para terminar tu carrera.</p>
+<h2>¿Qué carreras puedes estudiar en sabatino?</h2>
+<p>En ICAAS tienes dos carreras, y las dos se pueden estudiar los sábados:</p>
+<ul>
+<li><strong>Sobrecargo de aviación:</strong> 10 meses en sabatino, con 5 horas los sábados (6 meses en escolarizado, 3 horas de lunes a viernes).</li>
+<li><strong>Oficial de operaciones:</strong> 10 meses en sabatino, con 5 horas los sábados (7 meses en escolarizado, 3 horas de lunes a viernes).</li>
+</ul>
+<p>El plan de estudios es el mismo en las dos modalidades. Lo que cambia es el ritmo: en sabatino estudias un día a la semana y por eso la carrera dura más.</p>
+<h2>Qué estudias en cada carrera</h2>
+<p><strong>Sobrecargo de aviación.</strong> Te preparas para la seguridad a bordo, los procedimientos de emergencia, los primeros auxilios, los factores humanos y el servicio a bordo. Practicas en nuestro mock-up de cabina, con asientos, mascarillas de oxígeno y equipo de emergencia.</p>
+<p><strong>Oficial de operaciones.</strong> Aprendes a planear la ruta, calcular peso y balance, interpretar el clima y revisar la seguridad y los rendimientos de la aeronave. Practicas en nuestro centro de cómputo y conoces el entrenador sintético de vuelo con Garmin GTN 650/750.</p>
+<p>En las dos carreras llevas inglés técnico aeronáutico.</p>
+<h2>Puedes entrar al inicio de cada materia</h2>
+<p>Manejamos un ingreso semi carrusel: te incorporas al inicio de una materia nueva, sin esperar un arranque único al año. <strong>Las inscripciones están abiertas</strong>, y un asesor te dice cuándo empieza la siguiente materia.</p>
+<h2>¿Y si cambia tu horario de trabajo?</h2>
+<p>Puedes cambiarte de modalidad. Si pasas de sabatino a escolarizado, o al revés, te incorporas al inicio de la siguiente materia en la modalidad nueva. Así no pierdes lo que ya avanzaste.</p>
+<h2>Cómo organizarte para estudiar y trabajar</h2>
+<ol>
+<li>Aparta un bloque fijo entre semana para repasar, aunque sea de una hora.</li>
+<li>Anota en un calendario las fechas de tus materias y tus exámenes.</li>
+<li>Avisa en tu trabajo que tus sábados ya tienen dueño.</li>
+<li>Haz tu examen psicofísico Clase 3 antes de inscribirte, para empezar sin pendientes.</li>
+<li>Llega a cada práctica con las dudas anotadas: el tiempo en cabina y en el centro de cómputo se aprovecha más.</li>
+</ol>
+<h2>Requisitos para inscribirte</h2>
+<ul>
+<li>Acta de nacimiento.</li>
+<li>Certificado de bachillerato.</li>
+<li>Examen psicofísico Clase 3 vigente.</li>
+<li>4 fotografías tamaño pasaporte.</li>
+</ul>
+<p>Si te falta el examen médico, revisa nuestra <a href="/blog/guia-definitiva-del-examen-medico-aeronautico">guía del examen psicofísico Clase 3</a>.</p>
+<h2>Beneficios y planes de pago</h2>
+<p>Tenemos beneficios que te ayudan a organizar tu formación:</p>
+<ul>
+<li><strong>Skymedik:</strong> 15 % de descuento en tu examen médico.</li>
+<li><strong>Inglés individual:</strong> 50 % de descuento en el curso completo.</li>
+<li><strong>CTM y CROC:</strong> 50 % para integrantes y sus familiares, en cualquiera de las carreras.</li>
+</ul>
+<p>También tenemos planes de pago. Un asesor te explica las opciones por WhatsApp.</p>
+<h2>Checklist para empezar en sabatino</h2>
+<ul>
+<li>☐ Elegí mi carrera: Sobrecargo de aviación u Oficial de operaciones.</li>
+<li>☐ Revisé que mis sábados estén libres.</li>
+<li>☐ Tengo mi examen psicofísico Clase 3 vigente.</li>
+<li>☐ Junté mis documentos.</li>
+<li>☐ Pregunté cuándo empieza la siguiente materia.</li>
+</ul>
+<h2>Preguntas frecuentes</h2>
+<h3>¿El sabatino tiene las mismas materias que el escolarizado?</h3>
+<p>Sí. El plan de estudios y las prácticas son los mismos; solo cambia el ritmo.</p>
+<h3>¿Cuántas horas son los sábados?</h3>
+<p>Cinco horas cada sábado.</p>
+<h3>¿Puedo cambiarme de modalidad?</h3>
+<p>Sí. Te incorporas al inicio de la siguiente materia en la modalidad nueva.</p>
+<h3>¿Cuándo puedo empezar?</h3>
+<p>Al inicio de cualquier materia nueva. Un asesor te dice cuándo empieza la siguiente.</p>
+<h3>¿Cuánto cuesta?</h3>
+<p>Tenemos planes de pago. Un asesor te los explica por WhatsApp.</p>
+<h2>Da el primer paso</h2>
+<p>Si quieres estudiar aviación sin dejar tu trabajo, <a href="https://wa.me/529987510172?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20informaci%C3%B3n%20de%20la%20modalidad%20sabatina" target="_blank" rel="noopener noreferrer"><strong>escríbenos por WhatsApp al (998) 751-01-72</strong></a> y un asesor te explica cómo empezar. Inscripciones abiertas.</p>
+<p>Más sobre cada carrera: <a href="/sobrecargo">Sobrecargo de aviación</a> · <a href="/oficial">Oficial de operaciones</a>.</p>`,
+    imageUrl: '/images/blog/estudiar-aviacion-sabatino-cancun-aula.webp',
+    date: '30 Dec 2026',
+    category: 'Aviación',
+    categories: ['Aviación', 'Sobrecargo', 'Oficial de operaciones', 'Sabatino']
   }
 ];
 
