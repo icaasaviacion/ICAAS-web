@@ -388,59 +388,76 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '3',
     slug: 'por-que-estudiar-en-una-escuela-de-aviacion-en-cancun',
-    seoTitle: 'Por qué estudiar en una escuela de aviación en Cancún | ICAAS',
-    seoDescription: 'Cancún tiene uno de los principales aeropuertos internacionales del país. Descubre cómo estudiar aviación aquí impulsa tu carrera profesional.',
-    title: 'Por qué estudiar en una escuela de aviación en Cancún cambiará tu futuro profesional',
-    excerpt: 'La industria aeronáutica en México demanda perfiles técnicos con una formación alineada a los estándares internacionales de seguridad y servicio. Seleccionar una escuela de aviación en Cancún es una decisión estratégica.',
-    content: `<h1>Por qué estudiar en una escuela de aviación en Cancún cambiará tu futuro profesional</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="${imgCancun}" alt="Vista aérea de la hermosa ciudad de Cancún, Quintana Roo, con sus playas de agua turquesa y zona hotelera" referrerPolicy="no-referrer"></p>
-<p>La industria aeronáutica en México demanda perfiles técnicos con una formación alineada a los <strong>estándares internacionales de seguridad y servicio</strong>. Seleccionar una <strong>escuela de aviación en Cancún</strong> no es solo una elección geográfica, sino una decisión estratégica fundamentada en la proximidad a uno de los centros de operaciones aéreas más activos de América Latina. <strong>ICAAS Aviación</strong> se posiciona como una institución clave para aquellos que buscan <strong>estudiar aviación en Cancún</strong>, ofreciendo programas diseñados para satisfacer las exigencias de aerolíneas globales y el sector de aviación ejecutiva.</p>
-<h2>Entorno Operativo: Ventajas de la Ubicación en el Caribe Mexicano</h2>
-<p>El Aeropuerto Internacional de Cancún (CUN) registra uno de los mayores volúmenes de tráfico de pasajeros internacionales en el país. Esta densidad operativa proporciona un entorno de aprendizaje real y constante. <strong>Estudiar aviación en Cancún</strong> permite al estudiante familiarizarse con el flujo de trabajo de aerolíneas de diversos continentes, protocolos de seguridad aeroportuaria y la logística de un hub de conexión global.</p>
-<h3>Exposición a la Industria Real</h3>
-<p>La ubicación estratégica de <strong>ICAAS Aviación</strong> facilita que los aspirantes a <strong>Sobrecargo de Aviación</strong> y <strong>Oficial de Operaciones</strong> observen de cerca la dinámica de la aviación comercial y privada. El contacto directo con la operatividad diaria del aeropuerto reduce la curva de aprendizaje al momento de integrarse al mercado laboral, ya que los estudiantes comprenden la infraestructura y los procesos necesarios para el despacho y atención de vuelos internacionales de gran escala.</p>
-<h2>Infraestructura y Tecnología de Entrenamiento en ICAAS</h2>
-<p>La formación técnica requiere de herramientas que repliquen con precisión las condiciones laborales. <strong>ICAAS Aviación</strong> dispone de instalaciones de vanguardia diseñadas para el entrenamiento práctico y teórico de alta exigencia.</p>
-
-<h3>Aulas Especializadas</h3>
-<p>Las aulas de <strong>ICAAS</strong> están equipadas con tecnología audiovisual y mobiliario ergonómico que optimiza la retención de conocimientos técnicos. Cada espacio está diseñado para facilitar la instrucción de materias como <strong>Aerodinámica</strong>, <strong>Reglamentación Aérea</strong>, <strong>Meteorología</strong> y <strong>Procedimientos de emergencia y Servicio a bordo</strong>. La disposición de los espacios promueve la disciplina y el rigor profesional desde el primer día de clases.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instalaciones-de-aula-moderna-en-icaas-preparadas-para.webp" alt="Aula moderna de ICAAS equipada con tecnología para la enseñanza de cursos teóricos de aviación" referrerPolicy="no-referrer"></p>
-<h2>Alianzas Estratégicas: Ventajas Competitivas de los Alumnos</h2>
-<p>La formación integral en aviación va más allá de los conocimientos técnicos; requiere certificaciones de salud y competencias lingüísticas específicas. <strong>ICAAS Aviación</strong> mantiene convenios exclusivos que simplifican y potencian la carrera de sus estudiantes.</p>
-<h3>Convenio con SkyMedik: Aptitud Psicofísica</h3>
-<p>Para ejercer cualquier función técnica en aeronáutica, es imperativo obtener y mantener vigente la <strong>Evaluación de Aptitud Psicofísica Integral</strong>. A través de nuestra alianza con <strong>SkyMedik</strong>, los alumnos acceden a procesos de evaluación médica ágiles y certificados, asegurando que cumplen con los requisitos de salud estipulados por la <strong>Agencia Federal de Aviación Civil (AFAC)</strong>.</p>
-<h3>Convenio con Inglés Individual: Competencia Lingüística</h3>
-<p>El idioma inglés es el estándar universal en la aviación. La colaboración con <strong>Inglés Individual</strong> garantiza que el estudiante desarrolle el nivel de dominio necesario para aprobar los exámenes de competencia lingüística (RTARI) y comunicarse eficientemente en entornos internacionales. Esta formación es fundamental para los interesados en la <strong>Carrera de Sobrecargo de Aviación</strong> y el sector de <strong>Sobrecargo Ejecutivo</strong> (aviación de lujo).</p>
-<h2>Programas Académicos Especializados</h2>
-<p>ICAAS ofrece un catálogo de programas enfocados en la empleabilidad inmediata y la especialización en sectores de alto valor.</p>
-<ol>
-<li><strong>Carrera de Sobrecargo de Aviación</strong>: Formación técnica en seguridad, servicio a bordo y atención de emergencias bajo estándares de aerolíneas comerciales.</li>
-<li><strong>Carrera de Oficial de Operaciones</strong>: Instrucción en despacho de vuelos, cálculo de combustible, peso y balance, y gestión de planes de vuelo.</li>
-<li><strong>Sobrecargo Ejecutivo</strong>: Especialización para el sector de aviación privada de lujo, enfocada en atención VIP y protocolos de alta gama.</li>
-<li><strong>Cursos de Seguridad y Gestión</strong>: Entrenamiento avanzado en <strong>CRM</strong> (Crew Resource Management), <strong>CFIT</strong> (Controlled Flight Into Terrain) y <strong>ALAR</strong> (Approach and Landing Accident Reduction).</li>
-</ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/personal-operativo-realizando-inspeccion-tecnica-en-plataforma-aeroportuaria.webp" alt="Oficial de operaciones realizando inspección técnica en plataforma bajo los estándares de seguridad de ICAAS" referrerPolicy="no-referrer"></p>
-<h2>Estándares Globales y Proyección Profesional</h2>
-<p>La metodología de enseñanza en nuestra <strong>escuela de aviación en Cancún</strong> se basa en manuales y procedimientos de aerolíneas de clase mundial. Este enfoque asegura que el egresado no solo cumpla con los requisitos mínimos legales, sino que posea las competencias necesarias para destacar en procesos de selección competitivos.</p>
-<h3>Vocación de Servicio y Disciplina</h3>
-<p>El perfil de ingreso en <strong>ICAAS Aviación</strong> se centra en jóvenes con una sólida vocación de servicio. La industria aérea premia la resiliencia, la disciplina y la capacidad de resolver problemas bajo presión. Estudiar en un entorno que exige puntualidad estricta y uso correcto del uniforme prepara al estudiante para la cultura organizacional de las grandes compañías aéreas.</p>
-<h3>Desarrollo de Carrera en la Aviación Privada</h3>
-<p>Cancún es uno de los destinos con mayor tráfico de jets privados en México. Esto abre un mercado laboral exclusivo para los egresados de la especialidad en <strong>Aviación Ejecutiva</strong>. Los altos estándares de servicio y discreción enseñados en nuestros programas permiten a los egresados acceder a puestos con remuneraciones superiores a la media del sector comercial.</p>
-<h2>Requisitos para Iniciar la Formación</h2>
-<p>Para integrarse a la industria a través de <strong>ICAAS Aviación</strong>, los aspirantes deben cumplir con los siguientes criterios básicos:</p>
+    seoTitle: 'Cómo elegir tu escuela de aviación en Cancún | ICAAS',
+    seoDescription: '7 cosas que debes revisar antes de elegir tu escuela de aviación en Cancún: permiso, práctica, instructores y más. Escríbenos por WhatsApp.',
+    title: 'Cómo elegir tu escuela de aviación en Cancún: 7 cosas que debes revisar',
+    keywords: 'escuela de aviación en Cancún, cómo elegir escuela de aviación, estudiar aviación en Cancún, escuela de sobrecargo Cancún, oficial de operaciones Cancún',
+    excerpt: 'Permiso de la AFAC, práctica real, instructores, plan de estudios, beneficios, pagos y visita: las 7 cosas que debes revisar antes de elegir tu escuela de aviación en Cancún.',
+    content: `<h1>Cómo elegir tu escuela de aviación en Cancún: 7 cosas que debes revisar</h1>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/escuela-de-aviacion-cancun-entrenador-de-vuelo.webp" alt="Entrenador sintético de vuelo con Garmin GTN de ICAAS, escuela de aviación en Cancún"></p>
+<p><em>Por <strong>Andrés Reza</strong>, coordinador académico de ICAAS, instructor y piloto aviador comercial · Actualizado el 6 de enero de 2027</em></p>
+<p>Elegir tu <strong>escuela de aviación en Cancún</strong> es una de las decisiones más importantes de tu carrera. Ahí vas a aprender, practicar y conocer a las personas que te van a acompañar en tus primeros pasos en la industria. Soy Andrés Reza, coordinador académico de <strong>ICAAS, escuela de aviación en Cancún</strong>, y estas son las 7 cosas que yo revisaría antes de inscribirme en cualquier escuela.</p>
+<h2>1. Que tenga permiso de la autoridad aeronáutica</h2>
+<p>Antes que nada, confirma que la escuela tenga el permiso de la <strong>AFAC</strong> (Agencia Federal de Aviación Civil) para impartir la formación que te ofrece. Pide el número de permiso y verifícalo en la información oficial de la AFAC, en gob.mx/afac.</p>
+<p>En nuestro caso: <strong>somos una escuela con Permiso AFAC F-213</strong>.</p>
+<h2>2. Que puedas practicar, no solo escuchar</h2>
+<p>La aviación se aprende haciendo. Pregunta dónde y con qué equipo vas a practicar.</p>
+<p>En ICAAS tienes:</p>
 <ul>
-<li><strong>Edad</strong>: Ser mayor de 18 años (o estar próximo a cumplirlos).</li>
-<li><strong>Educación</strong>: Certificado de bachillerato concluido.</li>
-<li><strong>Nacionalidad</strong>: Mexicana por nacimiento (según requerimientos de la AFAC para licencias técnicas).</li>
-<li><strong>Salud</strong>: Capacidad para obtener el Examen Médico de Aptitud Psicofísica Clase II o III según corresponda.</li>
+<li><strong>Mock-up de cabina:</strong> asientos, mascarillas de oxígeno que se despliegan y equipo de emergencia, para practicar como sobrecargo antes de subirte a un avión.</li>
+<li><strong>Entrenador sintético de vuelo:</strong> con pantalla táctil Garmin GTN 650/750, la aviónica que se usa en aeronaves reales.</li>
+<li><strong>Centro de cómputo:</strong> para practicar la planeación de vuelos, el clima y los cálculos de peso y balance.</li>
+<li><strong>Aulas</strong> para la parte teórica.</li>
 </ul>
-<h2>Conclusión: El Primer Paso hacia la Profesionalización</h2>
-<p>Elegir dónde formarse es el factor determinante para el éxito en el sector aeronáutico. La combinación de una ubicación privilegiada, instructores con experiencia real en la industria, tecnología de simulación de última generación y alianzas estratégicas convierte a <strong>ICAAS Aviación</strong> en la opción líder para quienes desean <strong>estudiar aviación en Cancún</strong>.</p>
-<p>La industria aérea mexicana se encuentra en una fase de expansión sostenida. Formarse bajo estándares globales en un centro neurálgico como Cancún garantiza que el egresado esté preparado para los retos técnicos y operativos de 2026 y los años venideros.</p>
-<p>Para obtener más información sobre el proceso de inscripción, planes de estudio y costos, visite el sitio oficial de <a href="https://vuela-icaas.com">ICAAS Aviación</a> y comience su proceso de admisión hoy mismo.</p>`,
-    imageUrl: imgCancun,
-    date: '24 Jun 2026',
-    category: 'Cancún'
+<h2>3. Que tus instructores vengan de la industria</h2>
+<p>Pregunta quién te va a dar clase y qué experiencia tiene. Un buen instructor te enseña el reglamento y también cómo se vive el trabajo de verdad.</p>
+<p>En ICAAS, nuestros instructores tienen experiencia como sobrecargos, oficiales de operaciones y pilotos. Puedes conocerlos en una clase muestra.</p>
+<h2>4. Que el plan de estudios sea claro</h2>
+<p>Revisa las materias, la duración y los horarios antes de inscribirte. En ICAAS:</p>
+<ul>
+<li><strong>Sobrecargo de aviación:</strong> 6 meses en escolarizado (3 horas de lunes a viernes) o 10 meses en sabatino (5 horas los sábados).</li>
+<li><strong>Oficial de operaciones:</strong> 7 meses en escolarizado (3 horas de lunes a viernes) o 10 meses en sabatino (5 horas los sábados).</li>
+</ul>
+<p>Además, manejamos un ingreso semi carrusel: entras al inicio de cada materia nueva.</p>
+<h2>5. Que tenga beneficios para sus alumnos</h2>
+<p>Pregunta por convenios y descuentos. En ICAAS tienes:</p>
+<ul>
+<li>15 % de descuento en tu examen médico con Skymedik.</li>
+<li>50 % de descuento en el curso completo de inglés individual.</li>
+<li>50 % para integrantes de la CTM y la CROC y sus familiares, en cualquiera de las carreras.</li>
+</ul>
+<h2>6. Que te expliquen los pagos con claridad</h2>
+<p>Pide que te expliquen todas las opciones de pago antes de inscribirte, sin letras chiquitas. En ICAAS tenemos planes de pago, y un asesor te los explica por WhatsApp o presencial.</p>
+<h2>7. Que puedas conocerla antes de inscribirte</h2>
+<p>Nada se compara con visitar la escuela. Ve las instalaciones, platica con los instructores y resuelve tus dudas en persona. En ICAAS puedes agendar una visita o asistir a una clase muestra gratuita.</p>
+<h2>Checklist para elegir tu escuela</h2>
+<ul>
+<li>☐ Tiene permiso de la AFAC y lo verifiqué.</li>
+<li>☐ Puedo practicar con equipo real.</li>
+<li>☐ Conozco a mis instructores y su experiencia.</li>
+<li>☐ Tengo claros las materias, la duración y los horarios.</li>
+<li>☐ Pregunté por beneficios y convenios.</li>
+<li>☐ Entiendo mis opciones de pago.</li>
+<li>☐ Visité la escuela.</li>
+</ul>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cómo sé si una escuela de aviación tiene permiso?</h3>
+<p>Pide el número de permiso a la escuela y verifícalo en la información oficial de la AFAC.</p>
+<h3>¿Qué carreras puedo estudiar en ICAAS?</h3>
+<p>Sobrecargo de aviación y Oficial de operaciones, en modalidad escolarizada o sabatina.</p>
+<h3>¿Puedo visitar ICAAS antes de inscribirme?</h3>
+<p>Sí. Escríbenos por WhatsApp y agenda tu visita, o pregunta por la próxima clase muestra gratuita.</p>
+<h3>¿Dónde está ICAAS?</h3>
+<p>En Pabellón Bonampak, Cancún, Quintana Roo.</p>
+<h3>¿Necesito hablar inglés para inscribirme?</h3>
+<p>No es requisito de inscripción. Durante la carrera llevas inglés técnico aeronáutico, y como alumno de ICAAS tienes 50 % de descuento en el curso completo de inglés individual.</p>
+<h2>Da el primer paso</h2>
+<p>Si quieres conocer ICAAS, <a href="https://wa.me/529987510172?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20informaci%C3%B3n%20de%20ICAAS" target="_blank" rel="noopener noreferrer"><strong>escríbenos por WhatsApp al (998) 751-01-72</strong></a> y agenda tu visita. Inscripciones abiertas.</p>
+<p>Más sobre cada carrera: <a href="/sobrecargo">Sobrecargo de aviación</a> · <a href="/oficial">Oficial de operaciones</a>.</p>`,
+    imageUrl: '/images/blog/escuela-de-aviacion-cancun-entrenador-de-vuelo.webp',
+    date: '06 Jan 2027',
+    category: 'Cancún',
+    categories: ['Cancún', 'Aviación', 'Sobrecargo', 'Oficial de operaciones']
   },
   {
     id: '4',
