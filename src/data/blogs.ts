@@ -440,71 +440,148 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '4',
     slug: 'por-que-el-ingles-es-tu-pasaporte-al-exito',
-    seoTitle: 'Inglés de aviación para sobrecargos y oficiales | ICAAS',
-    seoDescription: 'Por qué el inglés es un estándar operativo en la aviación y cómo impacta tu carrera como sobrecargo u oficial de operaciones.',
-    title: 'Por qué el inglés es tu pasaporte al éxito como sobrecargo u oficial de operaciones',
-    excerpt: 'En la industria aeronáutica moderna, el dominio del idioma inglés ha dejado de ser un valor agregado para convertirse en un estándar operativo obligatorio. Descubre el impacto de la competencia lingüística.',
-    content: `<h1>Por qué el inglés es tu pasaporte al éxito como sobrecargo u oficial de operaciones</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/futuros-profesionales-de-la-aviacion-en-icaas-recibiendo.webp" alt="Futuros profesionales de la aviación en ICAAS recibiendo formación integral en inglés y procedimientos operativos en Cancún"></p>
-<p>En la industria aeronáutica moderna, el dominio del idioma inglés ha dejado de ser un valor agregado para convertirse en un estándar operativo obligatorio. Si bien el <strong>inglés técnico aeronáutico</strong> es fundamental para la seguridad y el cumplimiento de protocolos estandarizados por la OACI, el <strong>inglés conversacional</strong> es el factor que determina la calidad del servicio, la eficiencia en la resolución de conflictos y, sobre todo, el crecimiento en la carrera profesional.</p>
-<p>Para quienes buscan integrarse a una <a href="https://vuela-icaas.com">escuela de aviación en Cancún</a>, comprender la diferencia entre estos dos niveles de competencia lingüística es el primer paso para asegurar una posición en aerolíneas de alcance global.</p>
-<hr>
-<h2>1. Diferenciación técnica: Inglés Conversacional vs. Inglés Aeronáutico</h2>
-<p>Es imperativo establecer una distinción clara entre los dos tipos de formación que un aspirante a la <strong>carrera de sobrecargo de aviación</strong> o a <strong>oficial de operaciones aeronáuticas</strong> debe dominar:</p>
+    seoTitle: 'Inglés para sobrecargo: nivel y cómo practicar | ICAAS',
+    seoDescription: '¿Necesitas inglés para ser sobrecargo? Qué te piden, qué aprendes en la carrera y cómo practicar en Cancún. Escríbenos por WhatsApp.',
+    title: 'Inglés para sobrecargo: qué nivel necesitas y cómo practicar',
+    keywords: 'inglés para sobrecargo, inglés de aviación, inglés técnico aeronáutico, frases en inglés para sobrecargo, requisitos para ser sobrecargo, escuela de aviación Cancún',
+    excerpt: 'No necesitas hablar inglés para inscribirte. Conoce qué inglés se usa a bordo, 10 frases útiles y una rutina de 15 minutos diarios para practicar mientras estudias en Cancún.',
+    content: `<h1>Inglés para sobrecargo: qué nivel necesitas y cómo practicar</h1>
+<p><em>Por </em><em>Andrés Reza</em><em>, coordinador académico de ICAAS, instructor y piloto aviador comercial · Actualizado el 3 de febrero de 2027</em></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/ingles-para-sobrecargo-aula-icaas-cancun.webp" alt="Carpeta de ICAAS sobre una mesa del aula, en la escuela de aviación en Cancún"></p>
+<p>¿Te detiene el <strong>inglés para ser sobrecargo</strong>? Es una de las dudas que más nos llegan, y la respuesta te va a dar tranquilidad: <strong>no necesitas hablar inglés para inscribirte</strong>. Lo que sí necesitas es empezar a practicarlo, porque las aerolíneas piden que puedas conversar. Soy Andrés Reza, coordinador académico de <strong>ICAAS, escuela de aviación en Cancún</strong>, y aquí te explico qué inglés se usa a bordo y cómo avanzar mientras estudias.</p>
+<h2>La respuesta corta</h2>
 <ul>
-<li><strong>Inglés Técnico Aeronáutico:</strong> Se enfoca en la fraseología estandarizada, terminología de cabina, reportes meteorológicos (METAR/TAF), manuales de operación y comunicaciones con control de tráfico aéreo. Este conocimiento se adquiere directamente en los planes de estudio técnicos de <strong>ICAAS</strong>.  </li>
-<li><strong>Inglés Conversacional (Fluidez General):</strong> Se refiere a la capacidad de mantener diálogos fluidos, comprender diversos acentos, negociar situaciones imprevistas y proyectar confianza al interactuar con pasajeros y colegas de distintas nacionalidades.</li>
+<li><strong>Para inscribirte en ICAAS:</strong> el inglés no es requisito.</li>
+<li><strong>Durante la carrera:</strong> llevas la materia de inglés técnico aeronáutico.</li>
+<li><strong>Para trabajar en una aerolínea:</strong> te van a pedir que puedas conversar. Cada empresa define cómo lo evalúa, así que revisa sus requisitos antes de postularte.</li>
 </ul>
-<p>Dominar el aspecto técnico sin contar con fluidez conversacional limita la capacidad de respuesta ante situaciones no estandarizadas, lo cual es crítico en el entorno dinámico de una aeronave o un centro de control.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/estudiantes-de-aviacion-en-icaas-cancun-enfocados-en.webp" alt="Estudiantes de aviación en ICAAS Cancún enfocados en su formación profesional teórica"></p>
-<hr>
-<h2>2. Impacto en la Carrera de Sobrecargo de Aviación</h2>
-<p>Para los aspirantes a tripulantes de cabina, el inglés es una herramienta de gestión de seguridad y servicio. Los <strong>requisitos para ser sobrecargo</strong> en México incluyen, invariablemente, un nivel de inglés que permita el desempeño de las siguientes funciones críticas:</p>
-<h3>Gestión del servicio y experiencia del pasajero</h3>
-<p>La atención a bordo en rutas internacionales requiere una comunicación que vaya más allá de los comandos de seguridad. Un sobrecargo debe ser capaz de explicar retrasos, gestionar solicitudes especiales de alimentación o resolver quejas de manera diplomática y efectiva. La falta de fluidez conversacional genera barreras que degradan la percepción de la aerolínea.</p>
-<h3>Coordinación en situaciones de emergencia</h3>
-<p>Si bien los comandos de emergencia son frases cortas y directas, la coordinación con la tripulación de mando (pilotos) durante una contingencia técnica requiere una comunicación precisa. La capacidad de describir síntomas de una falla o el estado de la cabina de pasajeros en tiempo real es vital.</p>
-<h3>Superación de procesos de reclutamiento</h3>
-<p>Las entrevistas en las aerolíneas, suelen realizarse parcial o totalmente en inglés. Los reclutadores evalúan no solo el conocimiento técnico, sino la seguridad, la pronunciación y la naturalidad del lenguaje del candidato.</p>
-<hr>
-<h2>3. Impacto en el Oficial de Operaciones Aeronáuticas</h2>
-<p>El <a href="https://vuela-icaas.com/oficial">oficial de operaciones aeronáuticas</a> es el cerebro detrás de cada vuelo. Aunque su trabajo es altamente técnico, la interacción humana es constante.</p>
-<h3>Comunicación con tripulaciones internacionales</h3>
-<p>En un centro de operaciones, el oficial debe realizar briefings de vuelo a pilotos de diversas nacionalidades. Explicar las restricciones de un NOTAM, las condiciones de peso y balance o las alternativas de ruta requiere una fluidez que evite malentendidos operativos.</p>
-<h3>Acceso a documentación y certificaciones</h3>
-<p>La mayor parte de la documentación técnica avanzada de fabricantes como Boeing o Airbus, así como las normativas internacionales de la FAA o EASA, se publica originalmente en inglés. Contar con una base conversacional sólida facilita la comprensión de estos textos complejos y permite al oficial acceder a cursos de actualización internacionales.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/instructor-de-icaas-impartiendo-clase-tecnica-sobre-procedimientos.webp" alt="Instructor de ICAAS impartiendo clase técnica sobre procedimientos operativos en aula moderna"></p>
-<hr>
-<h2>4. Estudiar aviación en Cancún: El beneficio de la ubicación estratégica</h2>
-<p><strong>Estudiar aviación en Cancún</strong> ofrece una ventaja competitiva única: el contacto directo con uno de los aeropuertos con mayor tráfico internacional de América Latina. En este entorno, el uso del inglés es cotidiano. Los alumnos de ICAAS se forman en un hub donde la interacción con aerolíneas de todo el mundo es la norma, no la excepción.</p>
-<p>Esta exposición práctica refuerza la necesidad de una formación lingüística que acompañe a la formación técnica para cumplir con los estándares de las aerolíneas más exigentes.</p>
-<hr>
-<h2>5. El convenio exclusivo: ICAAS + Inglés Individual</h2>
-<p>Reconociendo que la fluidez es un pilar del éxito, <strong>ICAAS Aviación</strong> mantiene una alianza estratégica con <strong>Inglés Individual</strong>. Este convenio está diseñado para que los alumnos desarrollen la confianza necesaria para interactuar en el sector aeronáutico sin las limitaciones de un aprendizaje tradicional.</p>
-<h3>Beneficios del programa para alumnos ICAAS:</h3>
+<p>En pocas palabras: puedes empezar hoy, y el inglés se construye en el camino.</p>
+<h2>Los dos tipos de inglés que usa un sobrecargo</h2>
+<p><strong>1. Inglés técnico aeronáutico.</strong> Son las palabras propias de la aviación: el equipo de emergencia, las partes de la cabina, los procedimientos. Se aprende en clase, porque casi nadie lo usa en la calle.</p>
+<p><strong>2. Inglés para conversar.</strong> Es el que usas con los pasajeros: saludar, explicar un retraso, ayudar a alguien que se siente mal. Se aprende hablando.</p>
+<p>Los dos se complementan. El técnico te ayuda a trabajar con precisión, y el conversacional, a que la gente te entienda y confíe en ti.</p>
+<h2>10 frases en inglés que vas a usar a bordo</h2>
+<table>
+<thead>
+<tr>
+<th>En inglés</th>
+<th>En español</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Welcome aboard.</td>
+<td>Bienvenidos a bordo.</td>
+</tr>
+<tr>
+<td>Please fasten your seat belt.</td>
+<td>Abróchese el cinturón, por favor.</td>
+</tr>
+<tr>
+<td>Please stow your bag.</td>
+<td>Guarde su equipaje, por favor.</td>
+</tr>
+<tr>
+<td>Would you like something to drink?</td>
+<td>¿Gusta algo de beber?</td>
+</tr>
+<tr>
+<td>Please return to your seat.</td>
+<td>Regrese a su asiento, por favor.</td>
+</tr>
+<tr>
+<td>Are you feeling okay?</td>
+<td>¿Se siente bien?</td>
+</tr>
+<tr>
+<td>Do you need medical help?</td>
+<td>¿Necesita ayuda médica?</td>
+</tr>
+<tr>
+<td>Follow me, please.</td>
+<td>Sígame, por favor.</td>
+</tr>
+<tr>
+<td>Leave your bags.</td>
+<td>Deje sus maletas.</td>
+</tr>
+<tr>
+<td>Cabin crew, prepare for landing.</td>
+<td>Tripulación, prepárense para el aterrizaje.</td>
+</tr>
+</tbody>
+</table>
+<p>Apréndelas en voz alta, no solo leyendo. Si puedes decirlas sin pensarlo, ya diste un gran paso.</p>
+<h2>Cómo practicar inglés: 6 ideas</h2>
 <ol>
-<li><strong>Descuento del 50%:</strong> Los estudiantes inscritos en cualquier programa de ICAAS tienen acceso a una beca directa de la mitad del costo en el curso completo de 12 meses.  </li>
-<li><strong>Enfoque en Fluidez y Pronunciación:</strong> El método se centra en que el alumno hable con naturalidad desde las primeras etapas, eliminando el "miedo" a la comunicación oral.  </li>
-<li><strong>Flexibilidad:</strong> El programa de 12 meses es compatible con los horarios de la <strong>carrera de sobrecargo</strong> y el curso de <strong>oficial de operaciones</strong>.</li>
+<li><strong>Quince minutos diarios.</strong> Es mejor un rato corto todos los días que tres horas el domingo.</li>
+<li><strong>Habla en voz alta.</strong> Lee un anuncio de cabina frente al espejo y grábate. Escucharte ayuda a corregir la pronunciación.</li>
+<li><strong>Actúa situaciones.</strong> Con un compañero, uno es pasajero y el otro sobrecargo: un retraso, un mareo, una maleta que no cabe.</li>
+<li><strong>Aprende frases, no palabras sueltas.</strong> “Please return to your seat” te sirve más que memorizar “seat”.</li>
+<li><strong>Escucha acentos distintos.</strong> A bordo vas a atender a personas de muchos países. Videos, series y pódcast son un buen comienzo.</li>
+<li><strong>Aprovecha que estás en Cancún.</strong> Aquí hay visitantes de todo el mundo. Cada conversación cuenta como práctica.</li>
 </ol>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/recepcion-de-icaas-en-cancun-el-punto-de.webp" alt="Recepción de ICAAS en Cancún, el punto de inicio para la formación de futuros líderes aeronáuticos"></p>
-<hr>
-<h2>6. Pasos para garantizar tu inserción laboral</h2>
-<p>Para los interesados en el sector aéreo, se recomienda seguir este flujo de preparación basado en lógica operativa:</p>
-<ol>
-<li><strong>Inscripción:</strong> Iniciar la formación en ICAAS.   </li>
-<li><strong>Evaluación de Nivel:</strong> Realizar el diagnóstico lingüístico para identificar áreas de mejora en fluidez y pronunciación.  </li>
-<li><strong>Activación de Beneficio:</strong> Solicitar el acceso al convenio con <strong>Inglés Individual</strong> para cursar el programa paralelo de 12 meses.</li>
-</ol>
-<p>La combinación de una licencia técnica válida y un inglés fluido reduce significativamente el tiempo de contratación tras el egreso.</p>
-<hr>
-<h2>7. Conclusión: La inversión en comunicación es seguridad</h2>
-<p>En aviación, la ambigüedad es un riesgo. Un sobrecargo que no puede calmar a un pasajero en su idioma o un oficial que no puede explicar un cambio de ruta con claridad son eslabones débiles en la cadena de seguridad.</p>
-<p>Si tu objetivo es formar parte de las mejores aerolíneas, recuerda que el título técnico te da el derecho a operar, pero el inglés es el pasaporte que te permite cruzar las fronteras de tu carrera profesional.</p>
-<p>Para más información sobre nuestros programas y el convenio de inglés, <a href="https://vuela-icaas.com/contacto">contáctanos directamente</a> o visítanos en nuestras instalaciones en Cancún.</p>`,
-    imageUrl: '/images/blog/futuros-profesionales-de-la-aviacion-en-icaas-recibiendo.webp',
-    date: '03 Jul 2026',
-    category: 'Idiomas'
+<h2>Tu rutina de una semana</h2>
+<table>
+<thead>
+<tr>
+<th>Día</th>
+<th>Qué haces en 15 minutos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lunes</td>
+<td>Repasa 5 frases de a bordo en voz alta</td>
+</tr>
+<tr>
+<td>Martes</td>
+<td>Escucha un video corto y repite lo que oyes</td>
+</tr>
+<tr>
+<td>Miércoles</td>
+<td>Actúa una situación con un compañero</td>
+</tr>
+<tr>
+<td>Jueves</td>
+<td>Aprende 5 palabras del equipo de emergencia</td>
+</tr>
+<tr>
+<td>Viernes</td>
+<td>Grábate dando la bienvenida a un vuelo</td>
+</tr>
+<tr>
+<td>Sábado</td>
+<td>Ve una serie en inglés con subtítulos en inglés</td>
+</tr>
+<tr>
+<td>Domingo</td>
+<td>Escucha tu grabación y repite lo que quieras mejorar</td>
+</tr>
+</tbody>
+</table>
+<h2>Qué inglés aprendes en ICAAS</h2>
+<p>En la carrera de <a href="/sobrecargo">Sobrecargo de aviación</a> llevas <strong>inglés técnico aeronáutico</strong> como parte del plan de estudios. Dura 6 meses en modalidad escolarizada o 10 meses en modalidad sabatina.</p>
+<p>Para que avances también en la conversación, como alumno de ICAAS tienes <strong>50 % de descuento en el curso completo de inglés individual</strong>, que dura 12 meses. Así puedes estudiar tu carrera y tu inglés al mismo tiempo.</p>
+<h2>¿Y si voy a estudiar Oficial de operaciones?</h2>
+<p>También te conviene. Un <a href="/oficial">oficial de operaciones</a> consulta reportes del clima, avisos y manuales, y mucha de esa información está en inglés. La carrera también incluye inglés técnico aeronáutico, y el descuento aplica igual.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Puedo estudiar para sobrecargo sin saber inglés?</h3>
+<p>Sí. En ICAAS no es requisito de inscripción.</p>
+<h3>¿Qué nivel de inglés piden las aerolíneas?</h3>
+<p>Piden que puedas conversar, y cada una lo evalúa a su manera. Consulta los requisitos vigentes de la aerolínea que te interesa.</p>
+<h3>¿La AFAC pide un examen de inglés para inscribirme?</h3>
+<p>No. La AFAC no exige un nivel de inglés para inscribirte en la carrera.</p>
+<h3>¿Me da tiempo de estudiar inglés y la carrera?</h3>
+<p>Sí. Con 15 minutos diarios ya avanzas, y el curso de inglés individual se puede llevar al mismo tiempo que la carrera.</p>
+<h3>¿Qué otros requisitos necesito para inscribirme?</h3>
+<p>Acta de nacimiento, certificado de bachillerato, <a href="/blog/guia-definitiva-del-examen-medico-aeronautico">examen psicofísico Clase 3</a> vigente y 4 fotografías tamaño pasaporte.</p>
+<h2>Da el primer paso</h2>
+<p>Que el inglés no te detenga. Si quieres estudiar aviación en Cancún, <a href="https://wa.me/529987510172?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20informaci%C3%B3n%20de%20Sobrecargo" target="_blank" rel="noopener noreferrer"><strong>escríbenos por WhatsApp al (998) 751-01-72</strong></a> y un asesor te explica cómo empezar. Inscripciones abiertas.</p>`,
+    imageUrl: '/images/blog/ingles-para-sobrecargo-aula-icaas-cancun.webp',
+    date: '03 Feb 2027',
+    category: 'Idiomas',
+    categories: ['Idiomas', 'Sobrecargo', 'Oficial de operaciones']
   },
   {
     id: '5',
