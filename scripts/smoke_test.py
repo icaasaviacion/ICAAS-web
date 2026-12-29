@@ -92,6 +92,16 @@ with sync_playwright() as p:
                 fallos.append(f'{carrera}: «Ver requisitos» no muestra los requisitos (y={caja and caja["y"]})')
             else:
                 print(f'OK {carrera}: «Ver requisitos» baja a los requisitos (y={caja["y"]:.0f})')
+        # Logo de Año Nuevo: se ve con ?temporada=anio-nuevo y no tapa el menú
+        page.goto(BASE + '/?temporada=anio-nuevo', wait_until='networkidle')
+        page.wait_for_timeout(600)
+        logo = page.get_by_alt_text('ICAAS 2027 · Feliz año nuevo')
+        if logo.count() != 1 or not logo.is_visible():
+            fallos.append('No aparece el logo de Año Nuevo con ?temporada=anio-nuevo')
+        else:
+            lb = logo.bounding_box()
+            page.screenshot(path=f'anio-nuevo-{nombre}.png', full_page=False)
+            print(f'OK logo de Año Nuevo ({lb["width"]:.0f}×{lb["height"]:.0f} px)')
         # Abrir una ficha desde la lista cambia la URL
         page.goto(BASE + '/cursos', wait_until='networkidle')
         page.get_by_text('Ver ficha').last.click()
