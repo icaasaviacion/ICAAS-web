@@ -330,7 +330,7 @@ const ALL_BLOGS: BlogPost[] = [
 <p>Tu certificado de aptitud psicofísica tiene <strong>dos vigencias</strong>, y conviene conocerlas antes de agendar tu cita:</p>
 <ul>
 <li><strong>Vigencia para trámites: 90 días naturales.</strong> Es el plazo en el que puedes usar tu certificado para hacer un trámite, como tu inscripción o la solicitud de tu licencia.</li>
-<li><strong>Vigencia operacional: 3 años.</strong> Es el tiempo que tu certificado te respalda para desempeñar tus actividades aeronáuticas.</li>
+<li><strong>Vigencia operacional: 3 años si tienes menos de 40, y 1 año a partir de los 40.</strong> Es el tiempo que tu certificado te respalda para desempeñar tus actividades aeronáuticas.</li>
 </ul>
 <p>Planea tu cita para que, cuando presentes tu certificado en un trámite, siga dentro de sus 90 días.</p>
 <h2>¿Dónde se hace el examen?</h2>
@@ -369,7 +369,7 @@ const ALL_BLOGS: BlogPost[] = [
 <h3>¿Cuánto cuesta el examen?</h3>
 <p>El costo lo define el médico o la unidad donde lo haces. En ICAAS tienes 15 % de descuento con Skymedik.</p>
 <h3>¿El certificado tiene vigencia?</h3>
-<p>Sí, tiene dos: 90 días naturales para hacer trámites y 3 años de vigencia operacional.</p>
+<p>Sí, tiene dos: 90 días naturales para hacer trámites y una vigencia operacional, que es de 3 años si tienes menos de 40 y de 1 año a partir de los 40.</p>
 <h3>¿Necesito hablar inglés para inscribirme?</h3>
 <p>No es requisito de inscripción. Durante la carrera llevas inglés técnico aeronáutico, y como alumno de ICAAS tienes 50 % de descuento en el curso completo de inglés individual para estudiar el idioma a tu ritmo.</p>
 <h2>Da el primer paso</h2>
