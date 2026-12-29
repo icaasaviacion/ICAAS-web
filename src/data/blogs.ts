@@ -659,70 +659,85 @@ const ALL_BLOGS: BlogPost[] = [
   {
     id: '7',
     slug: 'azafata-aeromoza-sobrecargo-evolucion-terminos-aviacion',
-    seoTitle: '¿Azafata, aeromoza o sobrecargo? El término correcto | ICAAS',
-    seoDescription: 'Por qué hoy se dice sobrecargo de aviación y no azafata o aeromoza: la evolución de los términos profesionales en la aviación, explicada por ICAAS.',
-    title: '¿Azafata, aeromoza o sobrecargo? La evolución de los términos en la aviación',
-    excerpt: 'El lenguaje de la aviación ha cambiado con los años. Conoce por qué los términos profesionales como sobrecargo de aviación y primer oficial representan mejor la realidad actual de la industria.',
-    content: `<h1>¿Azafata, aeromoza o sobrecargo? La evolución de los términos en la aviación</h1>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="${imgAzafata}" alt="Sobrecargo de aviación moderno en la cabina de pasajeros" title="Sobrecargo de aviación profesional" referrerpolicy="no-referrer"></p>
-<p>El lenguaje de la aviación ha evolucionado a la par de su tecnología y profesionalismo. En los inicios de la aviación comercial, los términos utilizados para referirse a las tripulaciones reflejaban una industria naciente y visiones tradicionales. Hoy en día, la preparación técnica, la seguridad operacional y la equidad de género han redefinido estas profesiones, impulsando el uso de términos más precisos como <strong>Sobrecargo de Aviación</strong> y <strong>Primer Oficial</strong>.</p>
-<h2>¿Por qué “aeromoza” ya no representa la profesión actual?</h2>
-<p>La palabra “aeromoza” suele asociarse con una imagen tradicional de la aviación comercial, especialmente de décadas pasadas. En ese contexto, el trabajo a bordo se relacionaba más con la hospitalidad, la imagen personal y el servicio.</p>
-<p>Sin embargo, la realidad actual es muy diferente.</p>
-<p>Hoy, quienes estudian la carrera de <strong>Sobrecargo de Aviación</strong> reciben formación en temas como:</p>
+    seoTitle: 'Azafata o sobrecargo: ¿cuál es la diferencia? | ICAAS',
+    seoDescription: '¿Azafata o sobrecargo? Conoce la diferencia, qué hace a bordo y cómo estudiar la carrera en Cancún. Escríbenos por WhatsApp.',
+    title: 'Azafata o sobrecargo: ¿cuál es la diferencia en México?',
+    keywords: 'azafata o sobrecargo, sobrecargo de aviación, aeromoza, licencia de sobrecargo, carrera de sobrecargo, escuela de aviación Cancún',
+    excerpt: '¿Azafata o sobrecargo? Qué dice la ley en México, por qué azafata es un término anticuado y qué hace un sobrecargo de aviación, explicado por el coordinador académico de ICAAS.',
+    content: `<h1>Azafata o sobrecargo: ¿cuál es la diferencia en México?</h1>
+<p><em>Por </em><em>Andrés Reza</em><em>, coordinador académico de ICAAS, instructor y piloto aviador comercial · Actualizado el 20 de enero de 2027</em></p>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/azafata-o-sobrecargo-mock-up-cabina-cancun.webp" alt="Pasillo y asientos del mock-up de cabina de ICAAS, escuela de aviación en Cancún"></p>
+<p>¿Se dice <strong>azafata o sobrecargo</strong>? En México las dos palabras hablan de la misma profesión, pero <strong>azafata es un término anticuado</strong> y el nombre oficial es <strong>sobrecargo</strong>. Así aparece en la licencia que expide la autoridad aeronáutica. Soy Andrés Reza, coordinador académico de <strong>ICAAS, escuela de aviación en Cancún</strong>, y aquí te explico de dónde viene la confusión, qué dice la ley y qué hace en realidad un sobrecargo de aviación.</p>
+<h2>La respuesta corta</h2>
 <ul>
-<li>Seguridad aérea.</li>
+<li><strong>Sobrecargo:</strong> es el nombre oficial en México. Sirve igual para mujeres y hombres: la sobrecargo, el sobrecargo.</li>
+<li><strong>Azafata:</strong> es un término anticuado en la aviación mexicana. Todavía se escucha, sobre todo en España.</li>
+<li><strong>Aeromoza:</strong> también es un término anticuado. Todavía se escucha en varios países de América.</li>
+<li><strong>Auxiliar de vuelo o tripulante de cabina:</strong> son nombres más técnicos que vas a encontrar en otros países.</li>
+</ul>
+<p>Si alguien te dice “quiero ser azafata”, en México lo que busca es la <strong>carrera de sobrecargo de aviación</strong>.</p>
+<h2>Qué dice la ley en México</h2>
+<p>No es cuestión de gustos: el nombre está en los documentos oficiales.</p>
+<ul>
+<li><strong>La licencia.</strong> El trámite de la AFAC (Agencia Federal de Aviación Civil) se llama “Licencia de sobrecargo”.</li>
+<li><strong>El reglamento de licencias.</strong> Reconoce al sobrecargo como parte del personal de vuelo. Está bajo las órdenes del comandante, y su función principal es apoyar en la seguridad y en las emergencias dentro de la cabina de pasajeros.</li>
+<li><strong>La Ley Federal del Trabajo.</strong> Su artículo 218 incluye a los sobrecargos entre los miembros de la tripulación, junto con el piloto al mando.</li>
+</ul>
+<p>Por eso, en tu licencia y en tus estudios vas a leer “sobrecargo”, nunca “azafata”.</p>
+<h2>¿Por qué en otros países significa otra cosa?</h2>
+<p>Aquí nace buena parte de la confusión. En España y en otros lugares, el <strong>sobrecargo es el jefe de la tripulación de cabina</strong>, y a los demás se les llama auxiliares de vuelo o tripulantes de cabina.</p>
+<p>En México no funciona así: <strong>todas las personas con esa licencia son sobrecargos</strong>, desde su primer vuelo.</p>
+<p>Tenlo en cuenta cuando busques información en internet. Si una página dice que el sobrecargo es un ascenso, lo más probable es que hable de otro país.</p>
+<h2>Azafata y aeromoza: dos términos anticuados</h2>
+<p>En la aviación mexicana, <strong>azafata y aeromoza son términos anticuados</strong>. No son un insulto, y mucha gente los dice con cariño, pero ya no describen la profesión.</p>
+<p>Durante años se relacionaron solo con servir a los pasajeros, y ese es apenas un pedacito del trabajo. Decir <strong>sobrecargo</strong> reconoce que esa persona estudió, aprobó sus exámenes y tiene una licencia para cuidar de ti a bordo.</p>
+<h2>Qué hace un sobrecargo de aviación</h2>
+<p>El servicio es lo que ves. La seguridad es para lo que se prepara. Un sobrecargo:</p>
+<ul>
+<li>Revisa el equipo de emergencia antes del vuelo.</li>
+<li>Hace la demostración de seguridad: cinturón, mascarilla de oxígeno, chaleco salvavidas y salidas.</li>
+<li>Dirige una evacuación si hace falta.</li>
+<li>Da primeros auxilios cuando un pasajero se siente mal.</li>
+<li>Mantiene la calma y el orden entre los pasajeros.</li>
+<li>Ofrece un servicio cordial y atento durante el vuelo.</li>
+</ul>
+<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="/images/blog/chaleco-salvavidas-bajo-asiento-sobrecargo.webp" alt="Chaleco salvavidas bajo el asiento en el mock-up de cabina de ICAAS, donde practica un sobrecargo"></p>
+<h2>Qué estudias para ser sobrecargo</h2>
+<p>En ICAAS, la carrera de Sobrecargo de aviación dura <strong>6 meses en modalidad escolarizada</strong>, con clases de 3 horas de lunes a viernes, o <strong>10 meses en modalidad sabatina</strong>, con 5 horas los sábados.</p>
+<p>Te preparas en:</p>
+<ul>
+<li>Seguridad a bordo.</li>
 <li>Primeros auxilios.</li>
 <li>Procedimientos de emergencia.</li>
 <li>Factores humanos.</li>
-<li>Comunicación efectiva.</li>
-<li>Reglamentación aeronáutica.</li>
 <li>Servicio a bordo.</li>
-<li>Trabajo en equipo con la tripulación.</li>
 </ul>
-<p>Por eso, usar únicamente términos como “aeromoza” puede quedarse corto frente a todas las responsabilidades que implica esta profesión.</p>
-<p>El sobrecargo moderno es una figura clave en la operación aérea. Su preparación va mucho más allá de servir alimentos o dar la bienvenida a los pasajeros. Es una persona capacitada para responder ante situaciones críticas y mantener el orden, la seguridad y la calma dentro de la cabina.</p>
-<h2>El cambio también refleja una industria más profesional e inclusiva</h2>
-<p>Otra razón por la que términos como “azafata” o “aeromoza” han quedado en desuso es que suelen estar asociados a una visión femenina de la profesión. Durante muchos años, el imaginario popular relacionó este trabajo casi exclusivamente con mujeres.</p>
-<p>Hoy, la carrera de sobrecargo está abierta a mujeres y hombres que deseen desarrollarse profesionalmente en la aviación. Por eso, el término <strong>sobrecargo de aviación</strong> resulta más adecuado: es profesional, incluyente y refleja mejor la realidad de la industria.</p>
-<p>La aviación actual necesita personas preparadas, disciplinadas, empáticas y capaces de tomar decisiones bajo presión, sin importar su género. Lo importante es la formación, la actitud de servicio, la responsabilidad y el compromiso con la seguridad.</p>
-<h2>¿Y qué pasa con la palabra “copiloto”?</h2>
-<p>Otro término que muchas personas usan de forma cotidiana es “copiloto”. Aunque sigue siendo común escucharlo, dentro de la aviación profesional cada vez se prefiere hablar de <strong>primer oficial</strong>.</p>
-<p>El motivo es similar: la palabra “copiloto” puede dar la impresión equivocada de que se trata de alguien secundario o menos importante dentro de la cabina de mando. En realidad, el primer oficial es un piloto profesional, capacitado y certificado, que forma parte activa de la operación del vuelo.</p>
-<p>El comandante o capitán tiene la máxima autoridad a bordo, pero el primer oficial cumple funciones esenciales en la navegación, comunicación, monitoreo de sistemas, toma de decisiones y seguridad del vuelo.</p>
-<p>Por eso, aunque “copiloto” sigue siendo una palabra conocida por el público, “primer oficial” representa mejor el nivel de responsabilidad y profesionalismo de este puesto.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="${imgCopiloto}" alt="Capitán y primer oficial trabajando en equipo dentro de la cabina de vuelo de un avión" title="Primer oficial en aviación" referrerpolicy="no-referrer"></p>
-<p>El primer oficial cumple funciones esenciales dentro de la cabina de mando.</p>
-<h2>La aviación ha cambiado, y el lenguaje también</h2>
-<p>La evolución de estos términos no significa que las palabras antiguas sean ofensivas en todos los contextos ni que las personas las usen con mala intención. Muchas veces se utilizan por costumbre o desconocimiento.</p>
-<p>Sin embargo, aprender el lenguaje correcto de la aviación ayuda a comprender mejor cómo funciona esta industria y cuál es el verdadero valor de cada profesión.</p>
-<p>Decir <strong>sobrecargo de aviación</strong> en lugar de “azafata” o “aeromoza” es reconocer que esta persona está entrenada para mucho más que brindar servicio. Es reconocer su papel en la seguridad del vuelo.</p>
-<p>Decir <strong>primer oficial</strong> en lugar de “copiloto” es entender que se trata de un piloto profesional con responsabilidades reales dentro de la cabina de mando.</p>
-<p>El lenguaje evoluciona porque las profesiones también evolucionan.</p>
-<h2>La evolución del trabajo del sobrecargo</h2>
-<p>En los primeros años de la aviación comercial, el trabajo a bordo estaba muy relacionado con la atención personalizada al pasajero. Con el crecimiento de las aerolíneas, el aumento en la cantidad de vuelos y el desarrollo de aeronaves más grandes, el papel del personal de cabina se volvió cada vez más técnico y especializado.</p>
-<p>Hoy, el sobrecargo de aviación debe estar preparado para actuar en distintos escenarios: desde atender a un pasajero nervioso hasta responder ante una emergencia médica, una evacuación o una situación inesperada durante el vuelo.</p>
-<p>Además, el sobrecargo representa a la aerolínea frente al pasajero. Es una figura que combina seguridad, comunicación, servicio, liderazgo y criterio profesional.</p>
-<p>Por eso, estudiar para ser sobrecargo implica desarrollar habilidades técnicas y humanas. No se trata solamente de conocer procedimientos, sino también de saber comunicarse, trabajar bajo presión, resolver problemas y mantener una actitud profesional en todo momento.</p>
-<p><img class="w-full h-auto rounded-xl shadow-md my-8" src="${imgEntrenamiento}" alt="Estudiantes de sobrecargo de aviación practicando procedimientos de seguridad en una cabina de entrenamiento" title="Formación de sobrecargos de aviación" referrerpolicy="no-referrer"></p>
-<p>La formación profesional permite que los futuros sobrecargos desarrollar habilidades técnicas y humanas.</p>
-<h2>¿Por qué es importante aprender estos términos desde la formación?</h2>
-<p>Para quienes desean iniciar una carrera en aviación, conocer el vocabulario correcto es parte del proceso de profesionalización.</p>
-<p>Desde el primer día de formación, los estudiantes aprenden que la aviación tiene su propio lenguaje, sus propios procedimientos y una cultura basada en la seguridad. Usar los términos adecuados ayuda a integrarse mejor a esta industria y a comprender la responsabilidad que implica cada puesto.</p>
-<p>En ICAAS Escuela de Aviación en Cancún, la formación de futuros sobrecargos y oficiales de operaciones está orientada a preparar profesionales capaces de integrarse a una industria exigente, dinámica y en constante evolución.</p>
-<p>La aviación no solo requiere pasión por volar. También requiere disciplina, preparación y respeto por cada función dentro de la operación aérea.</p>
-<h2>Conclusión</h2>
-<p>Palabras como “azafata”, “aeromoza” o “copiloto” forman parte de la historia de la aviación, pero la industria actual exige términos más precisos y profesionales.</p>
-<p>Hoy hablamos de <strong>sobrecargos de aviación</strong> y <strong>primeros oficiales</strong> porque estas palabras reflejan mejor la preparación, responsabilidad y evolución de cada puesto.</p>
-<p>La forma en que nombramos una profesión también comunica cómo la valoramos. Por eso, usar el lenguaje correcto es una manera de reconocer el papel fundamental que cada profesional tiene en la seguridad y eficiencia de un vuelo.</p>
-<p>Si te apasiona el mundo de la aviación y quieres prepararte para formar parte de esta industria, en ICAAS puedes iniciar tu formación como <strong>Sobrecargo de Aviación</strong> u <strong>Oficial de Operaciones</strong> en Cancún.</p>
-<p><strong>Tu carrera en la aviación puede comenzar hoy.</strong></p>
-<h2>Estudia aviación en Cancún con ICAAS</h2>
-<p>En ICAAS Escuela de Aviación te preparamos para iniciar tu camino profesional en la industria aérea. Conoce nuestras carreras de <strong>Sobrecargo de Aviación</strong> y <strong>Oficial de Operaciones</strong>.</p>
-<p><a href="https://vuela-icaas.com" title="Conoce ICAAS Escuela de Aviación en Cancún">Conoce más sobre ICAAS</a></p>`,
-    imageUrl: imgAzafata,
-    date: '10 Jul 2026',
-    category: 'Sobrecargo'
+<p>Practicas en nuestro <strong>mock-up de cabina</strong>, con asientos de avión, mascarillas de oxígeno y chalecos salvavidas, antes de subirte a un vuelo real. Conoce el plan completo en la página de la <a href="/sobrecargo">carrera de Sobrecargo de aviación</a>.</p>
+<h2>De querer ser azafata a tener tu licencia</h2>
+<ol>
+<li>Reúne tus documentos: acta de nacimiento, certificado de bachillerato y 4 fotografías tamaño pasaporte.</li>
+<li>Haz tu <a href="/blog/guia-definitiva-del-examen-medico-aeronautico">examen psicofísico Clase 3</a>.</li>
+<li>Estudia la carrera en una escuela de aviación con permiso de la AFAC. Somos una escuela con Permiso AFAC F-213.</li>
+<li>Aprueba los exámenes de la autoridad y tramita tu licencia de sobrecargo.</li>
+</ol>
+<p>Para la licencia, la AFAC pide ser mayor de 18 años y mexicano por nacimiento, entre otros requisitos. Te explico cada paso en la guía <a href="/blog/guia-definitiva-para-ser-sobrecargo-en-mexico">cómo ser sobrecargo en México</a>.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿Azafata y sobrecargo hacen algo diferente?</h3>
+<p>En México no son dos puestos: son dos nombres para la misma profesión. El oficial es sobrecargo; azafata es un término anticuado.</p>
+<h3>¿Los hombres pueden ser sobrecargos?</h3>
+<p>Sí. La carrera está abierta a mujeres y hombres, y la palabra es la misma para los dos.</p>
+<h3>¿Sobrecargo y piloto es lo mismo?</h3>
+<p>No. El piloto vuela el avión; el sobrecargo cuida la seguridad y la atención de los pasajeros en la cabina. Cada uno tiene su propia licencia.</p>
+<h3>¿Necesito inglés para estudiar la carrera?</h3>
+<p>No es requisito para inscribirte. Las aerolíneas sí piden que puedas conversar, y como alumno de ICAAS tienes 50 % de descuento en el curso completo de inglés individual.</p>
+<h3>¿Puedo estudiar si trabajo entre semana?</h3>
+<p>Sí, en la modalidad sabatina. Son 5 horas los sábados durante 10 meses.</p>
+<h2>Da el primer paso</h2>
+<p>Ya sabes cómo se llama: ahora falta que lo vivas. Si quieres ser sobrecargo de aviación y estás en Cancún, <a href="https://wa.me/529987510172?text=Hola%2C%20vengo%20del%20blog%20y%20quiero%20informaci%C3%B3n%20de%20Sobrecargo" target="_blank" rel="noopener noreferrer"><strong>escríbenos por WhatsApp al (998) 751-01-72</strong></a> y un asesor te explica cómo inscribirte. Inscripciones abiertas.</p>`,
+    imageUrl: '/images/blog/azafata-o-sobrecargo-mock-up-cabina-cancun.webp',
+    date: '20 Jan 2027',
+    category: 'Sobrecargo',
+    categories: ['Sobrecargo', 'Mundo aviación']
   },
   {
     id: '8',
