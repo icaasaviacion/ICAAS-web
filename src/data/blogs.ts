@@ -461,56 +461,58 @@ const ALL_BLOGS: BlogPost[] = [
 <p><strong>2. Inglés para conversar.</strong> Es el que usas con los pasajeros: saludar, explicar un retraso, ayudar a alguien que se siente mal. Se aprende hablando.</p>
 <p>Los dos se complementan. El técnico te ayuda a trabajar con precisión, y el conversacional, a que la gente te entienda y confíe en ti.</p>
 <h2>10 frases en inglés que vas a usar a bordo</h2>
-<table>
-<thead>
+<div class="overflow-x-auto my-6">
+<table class="w-full text-left border-collapse border border-gray-200">
+<thead class="bg-gray-100">
 <tr>
-<th>En inglés</th>
-<th>En español</th>
+<th class="border border-gray-200 p-3">En inglés</th>
+<th class="border border-gray-200 p-3">En español</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Welcome aboard.</td>
-<td>Bienvenidos a bordo.</td>
+<td class="border border-gray-200 p-3">Welcome aboard.</td>
+<td class="border border-gray-200 p-3">Bienvenidos a bordo.</td>
 </tr>
 <tr>
-<td>Please fasten your seat belt.</td>
-<td>Abróchese el cinturón, por favor.</td>
+<td class="border border-gray-200 p-3">Please fasten your seat belt.</td>
+<td class="border border-gray-200 p-3">Abróchese el cinturón, por favor.</td>
 </tr>
 <tr>
-<td>Please stow your bag.</td>
-<td>Guarde su equipaje, por favor.</td>
+<td class="border border-gray-200 p-3">Please stow your bag.</td>
+<td class="border border-gray-200 p-3">Guarde su equipaje, por favor.</td>
 </tr>
 <tr>
-<td>Would you like something to drink?</td>
-<td>¿Gusta algo de beber?</td>
+<td class="border border-gray-200 p-3">Would you like something to drink?</td>
+<td class="border border-gray-200 p-3">¿Gusta algo de beber?</td>
 </tr>
 <tr>
-<td>Please return to your seat.</td>
-<td>Regrese a su asiento, por favor.</td>
+<td class="border border-gray-200 p-3">Please return to your seat.</td>
+<td class="border border-gray-200 p-3">Regrese a su asiento, por favor.</td>
 </tr>
 <tr>
-<td>Are you feeling okay?</td>
-<td>¿Se siente bien?</td>
+<td class="border border-gray-200 p-3">Are you feeling okay?</td>
+<td class="border border-gray-200 p-3">¿Se siente bien?</td>
 </tr>
 <tr>
-<td>Do you need medical help?</td>
-<td>¿Necesita ayuda médica?</td>
+<td class="border border-gray-200 p-3">Do you need medical help?</td>
+<td class="border border-gray-200 p-3">¿Necesita ayuda médica?</td>
 </tr>
 <tr>
-<td>Follow me, please.</td>
-<td>Sígame, por favor.</td>
+<td class="border border-gray-200 p-3">Follow me, please.</td>
+<td class="border border-gray-200 p-3">Sígame, por favor.</td>
 </tr>
 <tr>
-<td>Leave your bags.</td>
-<td>Deje sus maletas.</td>
+<td class="border border-gray-200 p-3">Leave your bags.</td>
+<td class="border border-gray-200 p-3">Deje sus maletas.</td>
 </tr>
 <tr>
-<td>Cabin crew, prepare for landing.</td>
-<td>Tripulación, prepárense para el aterrizaje.</td>
+<td class="border border-gray-200 p-3">Cabin crew, prepare for landing.</td>
+<td class="border border-gray-200 p-3">Tripulación, prepárense para el aterrizaje.</td>
 </tr>
 </tbody>
 </table>
+</div>
 <p>Apréndelas en voz alta, no solo leyendo. Si puedes decirlas sin pensarlo, ya diste un gran paso.</p>
 <h2>Cómo practicar inglés: 6 ideas</h2>
 <ol>
@@ -522,44 +524,46 @@ const ALL_BLOGS: BlogPost[] = [
 <li><strong>Aprovecha que estás en Cancún.</strong> Aquí hay visitantes de todo el mundo. Cada conversación cuenta como práctica.</li>
 </ol>
 <h2>Tu rutina de una semana</h2>
-<table>
-<thead>
+<div class="overflow-x-auto my-6">
+<table class="w-full text-left border-collapse border border-gray-200">
+<thead class="bg-gray-100">
 <tr>
-<th>Día</th>
-<th>Qué haces en 15 minutos</th>
+<th class="border border-gray-200 p-3">Día</th>
+<th class="border border-gray-200 p-3">Qué haces en 15 minutos</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Lunes</td>
-<td>Repasa 5 frases de a bordo en voz alta</td>
+<td class="border border-gray-200 p-3">Lunes</td>
+<td class="border border-gray-200 p-3">Repasa 5 frases de a bordo en voz alta</td>
 </tr>
 <tr>
-<td>Martes</td>
-<td>Escucha un video corto y repite lo que oyes</td>
+<td class="border border-gray-200 p-3">Martes</td>
+<td class="border border-gray-200 p-3">Escucha un video corto y repite lo que oyes</td>
 </tr>
 <tr>
-<td>Miércoles</td>
-<td>Actúa una situación con un compañero</td>
+<td class="border border-gray-200 p-3">Miércoles</td>
+<td class="border border-gray-200 p-3">Actúa una situación con un compañero</td>
 </tr>
 <tr>
-<td>Jueves</td>
-<td>Aprende 5 palabras del equipo de emergencia</td>
+<td class="border border-gray-200 p-3">Jueves</td>
+<td class="border border-gray-200 p-3">Aprende 5 palabras del equipo de emergencia</td>
 </tr>
 <tr>
-<td>Viernes</td>
-<td>Grábate dando la bienvenida a un vuelo</td>
+<td class="border border-gray-200 p-3">Viernes</td>
+<td class="border border-gray-200 p-3">Grábate dando la bienvenida a un vuelo</td>
 </tr>
 <tr>
-<td>Sábado</td>
-<td>Ve una serie en inglés con subtítulos en inglés</td>
+<td class="border border-gray-200 p-3">Sábado</td>
+<td class="border border-gray-200 p-3">Ve una serie en inglés con subtítulos en inglés</td>
 </tr>
 <tr>
-<td>Domingo</td>
-<td>Escucha tu grabación y repite lo que quieras mejorar</td>
+<td class="border border-gray-200 p-3">Domingo</td>
+<td class="border border-gray-200 p-3">Escucha tu grabación y repite lo que quieras mejorar</td>
 </tr>
 </tbody>
 </table>
+</div>
 <h2>Qué inglés aprendes en ICAAS</h2>
 <p>En la carrera de <a href="/sobrecargo">Sobrecargo de aviación</a> llevas <strong>inglés técnico aeronáutico</strong> como parte del plan de estudios. Dura 6 meses en modalidad escolarizada o 10 meses en modalidad sabatina.</p>
 <p>Para que avances también en la conversación, como alumno de ICAAS tienes <strong>50 % de descuento en el curso completo de inglés individual</strong>, que dura 12 meses. Así puedes estudiar tu carrera y tu inglés al mismo tiempo.</p>
