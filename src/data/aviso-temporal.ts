@@ -25,3 +25,24 @@ export function avisoVigente(ahora: Date = new Date()): boolean {
 export function horarioPresencial(): string {
   return avisoVigente() ? AVISO.horario : HORARIO_PRESENCIAL;
 }
+
+/**
+ * Logo de temporada de Año Nuevo en el menú (el favicon NO cambia).
+ * Se muestra del 31 dic 2026 al 6 ene 2027 y vuelve solo al logo normal el 7 ene.
+ * Para verlo antes de tiempo: agrega ?temporada=anio-nuevo a cualquier dirección.
+ */
+export const TEMPORADA_ANIO_NUEVO = {
+  desde: '2026-12-31T00:00:00-05:00',
+  hasta: '2027-01-07T00:00:00-05:00',
+  saludo: '¡Feliz año nuevo!',
+};
+
+export function anioNuevoVigente(ahora: Date = new Date()): boolean {
+  try {
+    if (new URLSearchParams(window.location.search).get('temporada') === 'anio-nuevo') return true;
+  } catch {
+    /* sin window: solo por fecha */
+  }
+  const t = ahora.getTime();
+  return t >= new Date(TEMPORADA_ANIO_NUEVO.desde).getTime() && t < new Date(TEMPORADA_ANIO_NUEVO.hasta).getTime();
+}

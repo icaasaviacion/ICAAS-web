@@ -3,8 +3,12 @@ import { Menu, X, ChevronDown } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import logoImg from '../assets/images/small/logo-icaas-aviacion-cancun-112.webp';
+import logoAnioNuevo from '../assets/images/small/logo-icaas-2027-anio-nuevo.webp';
+import { anioNuevoVigente, TEMPORADA_ANIO_NUEVO } from '../data/aviso-temporal';
 
 export default function Navbar({ id }: { id: string }) {
+  // Logo de temporada (Año Nuevo): se decide una vez al cargar
+  const [anioNuevo] = useState(() => anioNuevoVigente());
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('inicio');
@@ -150,16 +154,28 @@ export default function Navbar({ id }: { id: string }) {
           onClick={(e) => handleLinkClick(e, '#inicio')}
           className="flex items-center gap-2 lg:gap-3 group shrink-0 relative z-10"
         >
-          <img 
-            src={logoImg} 
-            alt="ICAAS Logo" 
-            className="w-10 h-10 lg:w-[52px] lg:h-[52px] object-contain"
-            fetchPriority="high"
-            decoding="async"
-          />
+          {anioNuevo ? (
+            <img
+              src={logoAnioNuevo}
+              alt="ICAAS 2027 · Feliz año nuevo"
+              width={354}
+              height={168}
+              className="h-11 lg:h-14 w-auto object-contain"
+              fetchPriority="high"
+              decoding="async"
+            />
+          ) : (
+            <img 
+              src={logoImg} 
+              alt="ICAAS Logo" 
+              className="w-10 h-10 lg:w-[52px] lg:h-[52px] object-contain"
+              fetchPriority="high"
+              decoding="async"
+            />
+          )}
           <div className="leading-tight md:hidden lg:block">
             <p className={`font-black tracking-tight text-base lg:text-lg uppercase transition-colors ${solid ? 'text-secondary' : 'text-white'}`}>ICAAS</p>
-            <p className={`text-[11px] tracking-[0.06em] font-semibold uppercase ${solid ? 'text-gray-600' : 'text-white/80'}`}>Escuela de aviación</p>
+            <p className={`text-[11px] tracking-[0.06em] font-semibold uppercase ${solid ? 'text-gray-600' : 'text-white/80'}`}>{anioNuevo ? TEMPORADA_ANIO_NUEVO.saludo : 'Escuela de aviación'}</p>
           </div>
         </a>
 
