@@ -28,11 +28,11 @@ export function horarioPresencial(): string {
 
 /**
  * Logo de temporada de Año Nuevo en el menú (el favicon NO cambia).
- * Se muestra del 31 dic 2026 al 6 ene 2027 y vuelve solo al logo normal el 7 ene.
+ * Se muestra del 29 dic 2026 al 6 ene 2027 y vuelve solo al logo normal el 7 ene.
  * Para verlo antes de tiempo: agrega ?temporada=anio-nuevo a cualquier dirección.
  */
 export const TEMPORADA_ANIO_NUEVO = {
-  desde: '2026-12-31T00:00:00-05:00',
+  desde: '2026-12-29T00:00:00-05:00',
   hasta: '2027-01-07T00:00:00-05:00',
   saludo: '¡Feliz año nuevo!',
 };
