@@ -1453,7 +1453,7 @@ const ALL_BLOGS: BlogPost[] = [
 <ul>
 <li><strong>Skymedik:</strong> 15 % de descuento en tu examen médico.</li>
 <li><strong>Inglés individual:</strong> 50 % de descuento en el curso completo.</li>
-<li><strong>CTM y CROC:</strong> 50 % para integrantes y sus familiares, en cualquiera de las carreras.</li>
+<li><strong>CTM y CROC:</strong> 50 % de descuento en la inscripción para integrantes y sus familiares, en cualquiera de las carreras.</li>
 </ul>
 <p>También tenemos planes de pago. Un asesor te explica las opciones por WhatsApp.</p>
 <h2>Checklist para empezar en sabatino</h2>
